@@ -1,0 +1,211 @@
+[
+  {
+    "label": "资料",
+    "url": "/",
+    "header": "Cherry Studio\n定价\n资料\n文档\n下载\n咨询\n登录\n开通组织\n↗",
+    "dialogs": [
+      [
+        0,
+        "\n      关闭 ×\n      \n    "
+      ]
+    ],
+    "tabs": [
+      "工作 Agent"
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ]
+  },
+  {
+    "label": "咨询",
+    "url": "/",
+    "header": "Cherry Studio\n定价\n资料\n文档\n下载\n咨询\n登录\n开通组织\n↗",
+    "dialogs": [
+      [
+        0,
+        "\n      关闭 ×\n      \n    "
+      ]
+    ],
+    "tabs": [
+      "工作 Agent"
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ]
+  },
+  {
+    "label": "Esc",
+    "url": "/",
+    "header": "Cherry Studio\n定价\n资料\n文档\n下载\n咨询\n登录\n开通组织\n↗",
+    "dialogs": [
+      [
+        0,
+        "\n      关闭 ×\n      \n    "
+      ]
+    ],
+    "tabs": [
+      "工作 Agent"
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ]
+  },
+  {
+    "label": "多模型对话",
+    "url": "/",
+    "header": "Cherry Studio\n定价\n资料\n文档\n下载\n咨询\n登录\n开通组织\n↗",
+    "dialogs": [
+      [
+        0,
+        "\n      关闭 ×\n      \n    "
+      ]
+    ],
+    "tabs": [
+      "多模型对话"
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ]
+  },
+  {
+    "label": "知识库",
+    "url": "/",
+    "header": "Cherry Studio\n定价\n资料\n文档\n下载\n咨询\n登录\n开通组织\n↗",
+    "dialogs": [
+      [
+        0,
+        "\n      关闭 ×\n      \n    "
+      ]
+    ],
+    "tabs": [
+      "知识库"
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ]
+  },
+  {
+    "label": "绘图",
+    "url": "/",
+    "header": "Cherry Studio\n定价\n资料\n文档\n下载\n咨询\n登录\n开通组织\n↗",
+    "dialogs": [
+      [
+        0,
+        "\n      关闭 ×\n      \n    "
+      ]
+    ],
+    "tabs": [
+      "绘图"
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ]
+  },
+  {
+    "label": "编码搭档",
+    "url": "/",
+    "header": "Cherry Studio\n定价\n资料\n文档\n下载\n咨询\n登录\n开通组织\n↗",
+    "dialogs": [
+      [
+        0,
+        "\n      关闭 ×\n      \n    "
+      ]
+    ],
+    "tabs": [
+      "编码搭档"
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ]
+  },
+  {
+    "label": "翻译",
+    "url": "/",
+    "header": "Cherry Studio\n定价\n资料\n文档\n下载\n咨询\n登录\n开通组织\n↗",
+    "dialogs": [
+      [
+        0,
+        "\n      关闭 ×\n      \n    "
+      ]
+    ],
+    "tabs": [
+      "翻译"
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ]
+  },
+  {
+    "label": "定时任务",
+    "url": "/",
+    "header": "Cherry Studio\n定价\n资料\n文档\n下载\n咨询\n登录\n开通组织\n↗",
+    "dialogs": [
+      [
+        0,
+        "\n      关闭 ×\n      \n    "
+      ]
+    ],
+    "tabs": [
+      "定时任务"
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ]
+  },
+  {
+    "label": "工作 Agent",
+    "url": "/",
+    "header": "Cherry Studio\n定价\n资料\n文档\n下载\n咨询\n登录\n开通组织\n↗",
+    "dialogs": [
+      [
+        0,
+        "\n      关闭 ×\n      \n    "
+      ]
+    ],
+    "tabs": [
+      "工作 Agent"
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ]
+  },
+  {
+    "label": "定价",
+    "url": "/#pricing",
+    "header": "Cherry Studio\n定价\n资料\n文档\n下载\n咨询\n登录\n开通组织\n↗",
+    "dialogs": [
+      [
+        0,
+        "\n      关闭 ×\n      \n    "
+      ]
+    ],
+    "tabs": [
+      "工作 Agent"
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ]
+  }
+]

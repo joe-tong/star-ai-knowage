@@ -1,0 +1,238 @@
+[
+  {
+    "action": "press",
+    "label": "Esc",
+    "url": "https://enterprise.cherryai.com.cn/",
+    "buttons": [
+      "",
+      "",
+      "",
+      "工作 Agent",
+      "多模型对话",
+      "知识库",
+      "绘图",
+      "编码搭档",
+      "翻译",
+      "定时任务",
+      "简中",
+      "您好，我是 Cherry Studio 企业 AI 专家",
+      ""
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/",
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ],
+    "image": "escape.png"
+  },
+  {
+    "action": "click",
+    "label": "多模型对话",
+    "url": "https://enterprise.cherryai.com.cn/",
+    "buttons": [
+      "",
+      "",
+      "",
+      "工作 Agent",
+      "多模型对话",
+      "知识库",
+      "绘图",
+      "编码搭档",
+      "翻译",
+      "定时任务",
+      "简中",
+      "您好，我是 Cherry Studio 企业 AI 专家",
+      ""
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/",
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ],
+    "image": "multi.png"
+  },
+  {
+    "action": "click",
+    "label": "知识库",
+    "url": "https://enterprise.cherryai.com.cn/",
+    "buttons": [
+      "",
+      "",
+      "",
+      "工作 Agent",
+      "多模型对话",
+      "知识库",
+      "绘图",
+      "编码搭档",
+      "翻译",
+      "定时任务",
+      "简中",
+      ""
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/",
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ],
+    "image": "knowledge.png"
+  },
+  {
+    "action": "click",
+    "label": "绘图",
+    "url": "https://enterprise.cherryai.com.cn/",
+    "buttons": [
+      "",
+      "",
+      "",
+      "工作 Agent",
+      "多模型对话",
+      "知识库",
+      "绘图",
+      "编码搭档",
+      "翻译",
+      "定时任务",
+      "简中",
+      ""
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/",
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ],
+    "image": "draw.png"
+  },
+  {
+    "action": "click",
+    "label": "编码搭档",
+    "url": "https://enterprise.cherryai.com.cn/",
+    "buttons": [
+      "",
+      "",
+      "",
+      "工作 Agent",
+      "多模型对话",
+      "知识库",
+      "绘图",
+      "编码搭档",
+      "翻译",
+      "定时任务",
+      "简中",
+      ""
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/",
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ],
+    "image": "code.png"
+  },
+  {
+    "action": "click",
+    "label": "翻译",
+    "url": "https://enterprise.cherryai.com.cn/",
+    "buttons": [
+      "",
+      "",
+      "",
+      "工作 Agent",
+      "多模型对话",
+      "知识库",
+      "绘图",
+      "编码搭档",
+      "翻译",
+      "定时任务",
+      "简中",
+      ""
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/",
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ],
+    "image": "translate.png"
+  },
+  {
+    "action": "click",
+    "label": "定时任务",
+    "url": "https://enterprise.cherryai.com.cn/",
+    "buttons": [
+      "",
+      "",
+      "",
+      "工作 Agent",
+      "多模型对话",
+      "知识库",
+      "绘图",
+      "编码搭档",
+      "翻译",
+      "定时任务",
+      "简中",
+      ""
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/",
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ],
+    "image": "schedule.png"
+  },
+  {
+    "action": "click",
+    "label": "工作 Agent",
+    "url": "https://enterprise.cherryai.com.cn/",
+    "buttons": [
+      "",
+      "",
+      "",
+      "工作 Agent",
+      "多模型对话",
+      "知识库",
+      "绘图",
+      "编码搭档",
+      "翻译",
+      "定时任务",
+      "简中",
+      ""
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/",
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ],
+    "image": "work.png"
+  },
+  {
+    "action": "click",
+    "label": "定价",
+    "url": "https://enterprise.cherryai.com.cn/#pricing",
+    "buttons": [
+      "",
+      "",
+      "",
+      "工作 Agent",
+      "多模型对话",
+      "知识库",
+      "绘图",
+      "编码搭档",
+      "翻译",
+      "定时任务",
+      "简中",
+      ""
+    ],
+    "frames": [
+      "https://enterprise.cherryai.com.cn/#pricing",
+      "https://enterprise.cherryai.com.cn/enterprise-content/client-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/models-demo.html",
+      "https://enterprise.cherryai.com.cn/enterprise-content/admin-demo.html"
+    ],
+    "image": "pricing.png"
+  }
+]

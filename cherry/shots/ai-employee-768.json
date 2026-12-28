@@ -1,0 +1,99 @@
+{
+  "text": "Cherry Studio\n\nTeam Agent\n\n让 AI 员工与你的团队一起工作\n\n01\n交代一次，跟到底\n\n每周找信息、问同事进度、写汇报，原本要花数小时。把目标交给 Team Agent，它会在上班前备齐信息，等同事确认后安排分工，持续把事情往前推。\n\n7×24 小时在线，不用每一步都再催一次\n自主拆解任务，按照节点推进\n\nTeam Agent\n\n试点推进的一天\n\n在线\n交代一次“每周帮我跟进试点进度，周会前备好材料。”\n07:30\n\n上班前，信息已收齐\n\n汇总群聊、会议纪要和进度表，找出今天需要确认的2件事。\n\n08:30\n\n把待确认的问题发给同事\n\n“林娜，演示说明今天能完成吗？陈晓，试点客户名单确认了吗？”\n\n09:10\n\n收到确认，安排谁做什么\n\n林娜：“今天可以。” 陈晓：“名单已确认。”\n\n林娜\n完成演示说明 · 今天\n陈晓\n跟进5家试点客户 · 明天完成\nTeam Agent\n准备周会材料 · 下午\n14:00\n\n周会材料，已经备好\n\n生成《试点进展周报》，整理当前进度、风险和下一步，发给王磊确认。\n\n18:00\n\n自动汇总当天进度，未完成的事项接着跟。\n\n已完成\n林娜 · 演示说明已交付\n进行中\n陈晓 · 已回访3/5家，2家待回复，明天继续\n\n下班后，跟进不中断。下一步已经排好。\n\n02\n办公入口全覆盖\n\n企业微信、飞书、钉钉、Cherry Studio 客户端与网页等入口，都能访问同一个 Team Agent。\n\n同一个岗位，不同办公入口\n无需在办公软件与 Cherry Studio 之间反复切换\nTeam Agent\n全入口可用\n\n同一位 AI 同事，接住各处的工作\n\n无需在办公软件与 Cherry Studio 之间反复切换\n\n03\n群聊内即可协作\n\n把 Team Agent 加入工作群，它会自动理解群内上下文，和团队一同工作。\n\n从群聊上下文中接住任务\n交付前可以让负责人快速确认\n\n客户反馈复盘\n\n产品 · 客服 · 负责人 · Team Agent\n\n场景示意\n👩🏻‍💼\n林娜 · 产品\n09:30\n@Team Agent 请汇总本周客户反馈，分类整理，10点前发到产品群。\n👩🏻‍💻\n陈晓 · 客服\n09:31\n在林娜这份简报里，再加上每类问题影响的客户数，方便我们排优先级。\nTeam Agent\nAI\n09:32\n明白，两项要求合在同一份简报里：分类汇总反馈，补充影响客户数，再请王磊确认。\nTeam Agent\nAI\n09:42\n简报已整理32条反馈、4类问题，补齐影响客户数，并标出4条高优问题。@王磊 请确认。\n👨🏻‍💼\n王磊 · 负责人\n09:45\n确认，请发到产品群，附上原始反馈链接。\nTeam Agent\nAI\n09:46\n已发送《本周客户反馈简报》，分类、影响客户数和优先级都在同一份文件里，附有原始链接。\n本周客户反馈简报\n09:46 已交付 · 1 份完整简报\n导入问题 · 14条 / 8家客户\n响应速度 · 9条 / 6家客户\n权限说明 · 6条 / 4家客户\n其他反馈 · 3条 / 2家客户\n04\n搭建者与使用者界面分离\n\n搭建者通过专用界面配置岗位，使用者无需关注配置过程，打开就能开始协作。\n\n岗位规则、权限和边界集中配置\n使用者看到的是清晰、直接的工作入口\n搭建者 · 配置岗位\nTeam Agent\n提示词 / 工作指令\n\n你是客户演示助理。结合客户沟通记录与产品文档，按演示时长准备提纲、业务示例和操作步骤；不确定的功能先向产品同事确认。\n\nSkills\n\n资料检索 · 演示提纲\n\nMCP\n\n群聊检索 · 文档读写\n\n关联知识库：产品使用指南、客户沟通记录\n\n使用者 · 在工作群里协作\n👩🏻‍💼\n林娜 · 产品\n14:00\n明天要给客户演示知识库协作，请帮我准备一份15分钟的演示提纲。\nTeam Agent\nAI\n14:01\n我查了客户沟通记录，重点是跨部门查资料。我会按“建库—分配权限—提问检索”准备，并附操作步骤。\n👩🏻‍💼\n林娜 · 产品\n14:02\n请再加一个销售查产品资料的例子，避免讲得太技术化。\nTeam Agent\nAI\n14:08\n《客户演示提纲》已备好：按15分钟安排，包含销售查资料的示例和逐步操作说明。\n发送消息…\n05\n全量可审计\n\n员工与 Team Agent 的对话、生成文件和关键操作全量留痕，管理者可以随时追溯。\n\n对话轮次、文件数量与文件清单可统计\n办公场景默认留痕，关键节点可回看\nTeam Agent 工作审计\n本周 · 示例数据\n① AI 员工整体工作情况\n\n和谁协作、交流多少、产出多少，一眼可见\n\n3\n协作同事\n42\n交流轮数\n8\n生成文件\n员工 × Team Agent\n交流\n文件\n林娜 · 产品\n18\n3\n陈晓 · 客服\n14\n3\n王磊 · 负责人\n10\n2\n② 业务进度\n\n本周客户反馈简报：已交付到产品群\n\n收集资料\n09:32\n汇总简报\n09:42\n负责人确认\n09:45\n交付结果\n09:46\n③ 详细对话情况\n\n谁在什么时间说了什么，连同交付文件一起回看\n\n09:42\nTeam Agent\n\n简报已整理32条反馈、4类问题，补齐影响客户数，并标出4条高优问题。@王磊 请确认。\n\n09:45\n王磊 · 负责人\n\n确认，请发到产品群，附上原始反馈链接。\n\n09:46\nTeam Agent\n\n已发送《本周客户反馈简报》，分类、影响客户数和优先级都在同一份文件里，附有原始链接。\n\n交付文件：本周客户反馈简报.pdf\n\n06\n创建即上线，即刻了解上下文\n\n创建完成后，不用额外告诉它团队背景；它会直接检索团队历史对话、文档和知识沉淀，理解当前工作的上下文。\n\n不用重复解释团队背景，创建后即可开始协作\n立即检索历史对话、文件和知识沉淀\n上下文已就绪\n已载入\n\n创建即上线，即刻了解上下文\n\n不用额外告诉它团队背景，创建后就能从已有工作开始。\n\n团队知识库\n已载入\n历史对话\n已载入\n团队文件\n已载入\n检索团队历史对话与文档\n已找到 128 条对话 · 46 份文档\n\n立即检索历史对话、文件和知识沉淀\n\n从一个岗位开始，让 AI 进入团队\n\nTeam Agent功能不单独收费，产生的Token消耗按正常规则结算\n\n扫码联系企业AI专家，申请 Team Agent 试用权限。\n\n申请试用 Team Agent\nCherry Studio Enterprise\n\n统一模型接入、共享知识库与团队权限治理，一套平台完成。\n\n快速链接\n文档\n联系我们\n\n商务合作:\nbd@cherry-ai.com\n\nCopyright © 2026 上海千彗科技有限公司\n沪ICP备2021031071号-3\n|\n沪公网安备31011402021679号\n简中\n深色\n浅色\n跟随浏览器",
+  "links": [
+    [
+      "Cherry Studio",
+      "https://enterprise.cherryai.com.cn/"
+    ],
+    [
+      "定价",
+      "https://enterprise.cherryai.com.cn/ai-employee#pricing"
+    ],
+    [
+      "视频教程",
+      "https://www.bilibili.com/video/BV1QmhP6yESY/?spm_id_from=333.1387.homepage.video_card.click"
+    ],
+    [
+      "入门指南",
+      "https://enterprise.cherryai.com.cn/docs/zh/quickstart"
+    ],
+    [
+      "幻灯片与选购建议",
+      "https://mcnnox2fhjfq.feishu.cn/drive/folder/VpnyfbP3XlxsIdddFEPc06WbnPf?from=from_copylink"
+    ],
+    [
+      "文档",
+      "https://enterprise.cherryai.com.cn/docs/zh/"
+    ],
+    [
+      "下载",
+      "https://enterprise.cherryai.com.cn/download"
+    ],
+    [
+      "社区版",
+      "https://www.cherry-ai.com/"
+    ],
+    [
+      "企业版",
+      "https://enterprise.cherryai.com.cn/"
+    ],
+    [
+      "咨询企业方案",
+      "https://enterprise.cherryai.com.cn/ai-employee#contact"
+    ],
+    [
+      "登录",
+      "https://e.cherryai.com.cn/login?ph_did=01a2bd2f-b3d5-7622-93a2-4ffe9a342bde&ph_sid=01a2bd2f-ba28-76f7-a64c-ec0332aaecef"
+    ],
+    [
+      "注册企业版",
+      "https://e.cherryai.com.cn/signup?ph_did=01a2bd2f-b3d5-7622-93a2-4ffe9a342bde&ph_sid=01a2bd2f-ba28-76f7-a64c-ec0332aaecef"
+    ],
+    [
+      "咨询",
+      "https://enterprise.cherryai.com.cn/ai-employee#contact"
+    ],
+    [
+      "登录",
+      "https://e.cherryai.com.cn/login?ph_did=01a2bd2f-b3d5-7622-93a2-4ffe9a342bde&ph_sid=01a2bd2f-ba28-76f7-a64c-ec0332aaecef"
+    ],
+    [
+      "注册",
+      "https://e.cherryai.com.cn/signup?ph_did=01a2bd2f-b3d5-7622-93a2-4ffe9a342bde&ph_sid=01a2bd2f-ba28-76f7-a64c-ec0332aaecef"
+    ],
+    [
+      "Cherry Studio Enterprise",
+      "https://enterprise.cherryai.com.cn/ai-employee#top"
+    ],
+    [
+      "文档",
+      "https://enterprise.cherryai.com.cn/docs/zh/"
+    ],
+    [
+      "bd@cherry-ai.com",
+      "mailto:bd@cherry-ai.com"
+    ],
+    [
+      "沪ICP备2021031071号-3",
+      "https://beian.miit.gov.cn/"
+    ],
+    [
+      "沪公网安备31011402021679号",
+      "https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011402021679"
+    ]
+  ],
+  "headings": [
+    "交代一次，跟到底",
+    "办公入口全覆盖",
+    "群聊内即可协作",
+    "搭建者与使用者界面分离",
+    "全量可审计",
+    "① AI 员工整体工作情况",
+    "② 业务进度",
+    "③ 详细对话情况",
+    "创建即上线，即刻了解上下文",
+    "从一个岗位开始，让 AI 进入团队"
+  ],
+  "width": 753,
+  "height": 8227
+}

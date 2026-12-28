@@ -1,0 +1,361 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Star AI · Cherry Studio 采集</title><style>body{font:16px/1.75 system-ui;margin:5vw auto;width:min(92%,1050px);color:#162a36}summary{padding:10px;cursor:pointer;background:#edf5f2;margin:6px 0}img{max-width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#076853}</style><small>STAR AI / 01</small><h1>Cherry Studio 企业版 · 公开页面</h1><a href="https://enterprise.cherryai.com.cn/">enterprise.cherryai.com.cn</a><p>仅作产品介绍站参考。未登录、未提交咨询。外部工作台、注册、真实后台及素材复用授权待核实。长截图只记录采集时刻，滚动动画和懒加载内容可能不完整。</p><details><summary>flows/flows.md</summary><pre># Cherry Studio 企业版公开入口
+
+Playwright + Chromium 桌面视口 1440 × 900，空白浏览器上下文。云环境首次连接出现 ERR_CERT_AUTHORITY_INVALID，允许证书错误后首页返回 HTTP 200。未确认服务器证书可信性。交互截图关闭了媒体和字体下载，仅用于说明状态。
+
+## 入口与权限
+
+- 无账号可见产品介绍、案例展示、定价入口和咨询入口。首页明确说明客户端交互体验使用内置示例数据与结果，不能据此认定有真实 AI 服务。
+- 登录链接指向 https://e.cherryai.com.cn/login ，开通组织、创建团队与企业组织指向 https://e.cherryai.com.cn/signup 。已去除跟踪参数。未进入登录或注册流程。
+- 个人版指向外站，私有化联系专家入口指向咨询弹窗。邮件链接为 bd@cherry-ai.com。未发送邮件、提交咨询或验证实际订单。
+- 定价 #pricing、产品 #product、组织管理 #governance、员工工作台 #workplace、知识沉淀 #knowledge 为站内锚点。AI 员工链接至 /ai-employee，文档至 /docs/zh/，下载至 /download。
+- 登录后权限、真实后台管理、表单校验及真实业务结果未验证。各入口以 DOM 读取为依据，实际操作另见 states.json。
+
+## 复核结果
+
+- states.json 记录浏览器实际点击，checks.json 复核 DOM 激活状态。默认工作 Agent。逐个切换至多模型对话、知识库、绘图、编码搭档、翻译、定时任务及返回工作 Agent，选中项依次变化，地址保持首页。客户端、模型和管理演示使用三个 iframe，内部操作未全测。
+- 点击定价，地址变为 /#pricing。见 pricing.png。
+- 咨询链接原始 href 含 ?enterprise-modal=contact。通过 DOM 点击后实测页面保持 /，右下角出现企业 AI 专家咨询面板，含问题输入框、添加企业顾问与请勿填写个人信息提示。见 check2.png。Esc 是否收起未核实。
+- 资料悬停后呈现高亮，未确认是否另需点击展开。check1、check2、check5 三张复核图额外关闭图片下载以降低资源负担，缺图与原站视觉无关。
+</pre></details><details><summary>routes/http.md</summary><pre># 文档链接递归复核
+
+静态 HTTP GET，不跟随重定向。页面渲染状态另见浏览器报告。
+
+|路径|状态|标题|
+|---|---|---|
+|/|200|Cherry Studio｜组织智能基建|
+|/docs/zh/|200|产品介绍 · Cherry Studio|
+|/docs/zh/quickstart|200|开通与上手 · Cherry Studio|
+|/?enterprise-modal=contact|200|Cherry Studio｜组织智能基建|
+|/download|200|Cherry Studio｜组织智能基建|
+|/ai-employee|200|Cherry Studio｜组织智能基建|
+|/docs/zh/pricing/|200|定价方案 · Cherry Studio|
+|/docs/zh/quickstart/|200|开通与上手 · Cherry Studio|
+|/?enterprise-modal=pricing|200|Cherry Studio｜组织智能基建|
+|/docs/zh/admin|200|管理后台概览 · Cherry Studio|
+|/docs/zh/client|200|客户端概览 · Cherry Studio|
+|/docs/zh/admin/user-management|200|用户管理 · Cherry Studio|
+|/docs/zh|200|产品介绍 · Cherry Studio|
+|/docs/zh/admin/group-management|200|分组管理 · Cherry Studio|
+|/docs/zh/admin/service-provider|200|模型与服务商 · Cherry Studio|
+|/docs/zh/admin/model-settings|200|默认模型设置 · Cherry Studio|
+|/docs/zh/admin/assistant-library|200|助手库 · Cherry Studio|
+|/docs/zh/admin/assistant-management|200|助手管理 · Cherry Studio|
+|/docs/zh/admin/agent-management|200|智能体管理 · Cherry Studio|
+|/docs/zh/admin/agent-skills|200|智能体技能 · Cherry Studio|
+|/docs/zh/admin/minapp|200|小程序管理 · Cherry Studio|
+|/docs/zh/admin/knowledge-base|200|知识库管理 · Cherry Studio|
+|/docs/zh/admin/mcp-server|200|MCP 服务器 · Cherry Studio|
+|/docs/zh/admin/usage-analytics|200|用量统计 · Cherry Studio|
+|/docs/zh/admin/order-management|200|订单管理 · Cherry Studio|
+|/docs/zh/admin/account-center|200|账号中心 · Cherry Studio|
+|/docs/zh/admin/system-settings|200|系统设置 · Cherry Studio|
+|/docs/zh/admin/about|200|关于我们 · Cherry Studio|
+|/docs/zh/pricing|200|定价方案 · Cherry Studio|
+|/docs/zh/contact|200|联系我们 · Cherry Studio|
+|/docs/zh/admin/user-management/invite-members|200|成员邀请 · Cherry Studio|
+|/docs/zh/admin/order-management/using-discount-code|200|核对订单优惠 · Cherry Studio|
+|/docs/zh/admin/order-management/order-list|200|订单列表 · Cherry Studio|
+|/docs/zh/admin/group-management/create-and-edit-groups|200|创建与编辑分组 · Cherry Studio|
+|/docs/zh/setup?docs=selfhost|200|安装与部署 · Cherry Studio Enterprise|
+|/docs/zh/admin/about/technical-support|200|技术支持 · Cherry Studio|
+|/docs/zh/client/download-and-login|200|下载与登录 · Cherry Studio|
+|/docs/zh/client/runtime-dependencies|200|运行时依赖 · Cherry Studio|
+|/docs/zh/client/chat-and-agents|200|对话与智能体 · Cherry Studio|
+|/docs/zh/client/knowledge-and-tools|200|知识库与工具 · Cherry Studio|
+|/docs/zh/client/customization-and-collaboration|200|个性化与协作 · Cherry Studio|
+|/docs/zh/client/use-cases|200|使用场景 · Cherry Studio|
+|/docs/zh/admin/user-management/overview|200|概览界面 · Cherry Studio|
+|/docs/zh/admin/user-management/edit-and-maintain|200|编辑与维护 · Cherry Studio|
+|/docs/zh/admin/user-management/quota-management|200|配额管理 · Cherry Studio|
+|/docs/zh/admin/user-management/api-key-management|200|API 密钥管理 · Cherry Studio|
+|/docs/zh/admin/user-management/external-app-access|200|外部应用接入（聚合模型） · Cherry Studio|
+|/docs/zh/admin/system-settings/basic-settings|200|基础设置 · Cherry Studio|
+|/docs/zh/admin/usage-analytics/api-call-logs|200|调用日志 · Cherry Studio|
+|/docs/zh/admin/group-management/batch-import|200|批量导入分组 · Cherry Studio|
+|/docs/zh/admin/group-management/invite-links|200|邀请链接管理 · Cherry Studio|
+|/docs/zh/admin/group-management/resource-permissions-configuration|200|资源权限配置 · Cherry Studio|
+|/docs/zh/admin/group-management/faq|200|常见问题 (FAQ) · Cherry Studio|
+|/docs/zh/admin/service-provider/provider-management-express-hosted|200|聚合模型管理 · Cherry Studio|
+|/docs/zh/admin/service-provider/provider-management-standard|200|服务商管理（标准协议） · Cherry Studio|
+|/docs/zh/admin/service-provider/troubleshooting|200|常见问题排查 · Cherry Studio|
+|/docs/zh/admin/model-settings/default-assistant-model|200|默认助手模型 · Cherry Studio|
+|/docs/zh/admin/model-settings/topic-naming-model|200|话题命名模型 · Cherry Studio|
+|/docs/zh/admin/model-settings/translation-model|200|翻译模型 · Cherry Studio|
+|/docs/zh/admin/model-settings/recommended-configurations|200|配置组合推荐方案 · Cherry Studio|
+|/docs/zh/admin/assistant-library/list-management|200|助手列表管理 · Cherry Studio|
+|/docs/zh/admin/assistant-library/create-and-edit-assistants|200|创建与编辑助手 · Cherry Studio|
+|/docs/zh/admin/assistant-library/template-market-import|200|模板市场导入 · Cherry Studio|
+|/docs/zh/admin/assistant-library/grouping-strategy|200|分组策略 · Cherry Studio|
+|/docs/zh/admin/assistant-management/assistant-list-overview|200|助手列表概览 · Cherry Studio|
+|/docs/zh/admin/assistant-management/create-new-assistant|200|创建新助手 · Cherry Studio|
+|/docs/zh/admin/assistant-management/advanced-configuration-details|200|深度配置详解 · Cherry Studio|
+|/docs/zh/admin/assistant-management/validation-and-publishing|200|验证与发布 · Cherry Studio|
+|/docs/zh/admin/agent-management/create-and-configure|200|创建与配置智能体 · Cherry Studio|
+|/docs/zh/admin/minapp/ui-overview-and-system-presets|200|界面概览与系统预设 · Cherry Studio|
+|/docs/zh/admin/minapp/add-custom-mini-program|200|添加自定义小程序 · Cherry Studio|
+|/docs/zh/admin/minapp/edit-and-maintain|200|编辑与维护 · Cherry Studio|
+|/docs/zh/admin/minapp/troubleshooting|200|常见问题排查 · Cherry Studio|
+|/docs/zh/admin/knowledge-base/create-and-basic-configuration|200|创建与基础配置 · Cherry Studio|
+|/docs/zh/admin/knowledge-base/data-source-management|200|数据源管理 · Cherry Studio|
+|/docs/zh/admin/knowledge-base/maintenance-and-tuning|200|维护与调优 · Cherry Studio|
+|/docs/zh/admin/mcp-server/server-list-management|200|服务器列表管理 · Cherry Studio|
+|/docs/zh/admin/mcp-server/common-configuration-templates|200|常用配置模板 · Cherry Studio|
+|/docs/zh/admin/mcp-server/troubleshooting-and-faq|200|故障排查与 FAQ · Cherry Studio|
+|/docs/zh/admin/usage-analytics/filters-and-controls|200|筛选与控制栏 · Cherry Studio|
+|/docs/zh/admin/usage-analytics/core-metrics-dashboard|200|核心指标看板 · Cherry Studio|
+|/docs/zh/admin/usage-analytics/trend-and-distribution-visualization|200|趋势与分布可视化 · Cherry Studio|
+|/docs/zh/admin/usage-analytics/dimension-stats-and-comparison|200|维度统计与对比 · Cherry Studio|
+|/docs/zh/admin/usage-analytics/leaderboard|200|排行榜 · Cherry Studio|
+|/docs/zh/admin/order-management/order-details|200|订单详情 · Cherry Studio|
+|/docs/zh/admin/account-center/account-settings|200|账号设置 · Cherry Studio|
+|/docs/zh/admin/account-center/my-orders|200|我的订单 · Cherry Studio|
+|/docs/zh/admin/account-center/linked-organizations|200|关联组织 · Cherry Studio|
+|/docs/zh/admin/system-settings/network-settings|200|网络设置 · Cherry Studio|
+|/docs/zh/admin/system-settings/search-engine-configuration|200|搜索引擎配置 · Cherry Studio|
+|/docs/zh/admin/system-settings/document-preprocessing-configuration|200|文档预处理配置 · Cherry Studio|
+|/docs/zh/admin/system-settings/cache-management|200|缓存管理 · Cherry Studio|
+|/docs/zh/admin/system-settings/language-settings|200|语言设置 · Cherry Studio|
+|/docs/zh/admin/about/application-information|200|应用信息 · Cherry Studio|
+|/docs/zh/admin/about/release-notes|200|更新日志 · Cherry Studio|
+|/docs/zh/setup/cloud-app?docs=selfhost|200|云应用部署 · Cherry Studio Enterprise|
+|/docs/zh/setup/docker?docs=selfhost|200|Docker 部署 · Cherry Studio Enterprise|
+|/docs/zh/setup/helm?docs=selfhost|200|Helm 部署 · Cherry Studio Enterprise|
+|/docs/zh/setup/advanced?docs=selfhost|200|进阶使用 · Cherry Studio Enterprise|
+|/docs/zh/contact?docs=selfhost|200|联系我们 · Cherry Studio|
+|/docs/zh/setup/advanced/database?docs=selfhost|200|数据库配置 · Cherry Studio Enterprise|
+|/docs/zh/setup/advanced/sso?docs=selfhost|200|单点登录 · Cherry Studio Enterprise|
+|/docs/zh/admin/service-provider/provider-management-aliyun-bailian-qwen|200|服务商管理 (阿里云百炼/Qwen) · Cherry Studio|
+|/docs/zh/setup/advanced/backup?docs=selfhost|200|备份与恢复 · Cherry Studio Enterprise|
+|/docs/zh/setup/advanced/update?docs=selfhost|200|软件更新 · Cherry Studio Enterprise|
+</pre></details><details><summary>routes/routes.md</summary><pre># Cherry Studio 路由与导航
+
+Chromium 1440×900 公开链接采集（屏蔽图片、媒体与字体）。完整 HTTP 补测见 [http.md](http.md)。默认 TLS 校验出现 ERR_CERT_AUTHORITY_INVALID，以下仅在临时浏览器上下文忽略证书错误后观测。HTTP 状态不代表功能验证。未访问外链或登录，链接已移除 ph_ 追踪参数。
+
+|路径|HTTP|标题或错误|
+|---|---|---|
+|/|200|Cherry Studio｜组织智能基建|
+|/docs/zh/quickstart|200|开通与上手 · Cherry Studio|
+|/docs/zh/|200|产品介绍 · Cherry Studio|
+|/download|200|Cherry Studio｜组织智能基建|
+|/?enterprise-modal=contact|200|Cherry Studio｜组织智能基建|
+|/ai-employee|200|Team Agent - Cherry Studio Enterprise|
+|/docs/zh/pricing/|200|定价方案 · Cherry Studio|
+|/docs/zh/quickstart/|200|开通与上手 · Cherry Studio|
+|/?enterprise-modal=pricing|—|Page.goto: Timeout 22000ms exceeded.|
+|/docs/zh/admin|200|管理后台概览 · Cherry Studio|
+|/docs/zh/client|200|客户端概览 · Cherry Studio|
+|/docs/zh|200|产品介绍 · Cherry Studio|
+|/docs/zh/admin/user-management|200|用户管理 · Cherry Studio|
+|/docs/zh/admin/group-management|200|分组管理 · Cherry Studio|
+|/docs/zh/admin/service-provider|200|模型与服务商 · Cherry Studio|
+|/docs/zh/admin/model-settings|200|默认模型设置 · Cherry Studio|
+|/docs/zh/admin/assistant-library|200|助手库 · Cherry Studio|
+|/docs/zh/admin/assistant-management|200|助手管理 · Cherry Studio|
+|/docs/zh/admin/agent-management|200|智能体管理 · Cherry Studio|
+|/docs/zh/admin/agent-skills|200|智能体技能 · Cherry Studio|
+|/docs/zh/admin/minapp|200|小程序管理 · Cherry Studio|
+|/docs/zh/admin/knowledge-base|200|知识库管理 · Cherry Studio|
+|/docs/zh/admin/mcp-server|200|MCP 服务器 · Cherry Studio|
+|/docs/zh/admin/usage-analytics|200|用量统计 · Cherry Studio|
+|/docs/zh/admin/order-management|200|订单管理 · Cherry Studio|
+|/docs/zh/admin/account-center|200|账号中心 · Cherry Studio|
+|/docs/zh/admin/system-settings|200|系统设置 · Cherry Studio|
+|/docs/zh/admin/about|200|关于我们 · Cherry Studio|
+|/docs/zh/pricing|200|定价方案 · Cherry Studio|
+|/docs/zh/contact|200|联系我们 · Cherry Studio|
+|/docs/zh/admin/user-management/invite-members|200|成员邀请 · Cherry Studio|
+|/docs/zh/admin/order-management/using-discount-code|—|浏览器未测|
+|/docs/zh/admin/order-management/order-list|—|浏览器未测|
+|/docs/zh/admin/group-management/create-and-edit-groups|—|浏览器未测|
+|/docs/zh/setup?docs=selfhost|—|浏览器未测|
+|/docs/zh/admin/about/technical-support|—|浏览器未测|
+|/docs/zh/client/download-and-login|—|浏览器未测|
+|/docs/zh/client/runtime-dependencies|—|浏览器未测|
+|/docs/zh/client/chat-and-agents|—|浏览器未测|
+|/docs/zh/client/knowledge-and-tools|—|浏览器未测|
+|/docs/zh/client/customization-and-collaboration|—|浏览器未测|
+|/docs/zh/client/use-cases|—|浏览器未测|
+|/docs/zh/admin/user-management/overview|—|浏览器未测|
+|/docs/zh/admin/user-management/edit-and-maintain|—|浏览器未测|
+|/docs/zh/admin/user-management/quota-management|—|浏览器未测|
+|/docs/zh/admin/user-management/api-key-management|—|浏览器未测|
+|/docs/zh/admin/user-management/external-app-access|—|浏览器未测|
+|/docs/zh/admin/system-settings/basic-settings|—|浏览器未测|
+|/docs/zh/admin/usage-analytics/api-call-logs|—|浏览器未测|
+|/docs/zh/admin/service-provider/provider-management-express-hosted|—|浏览器未测|
+|/docs/zh/admin/service-provider/provider-management-standard|—|浏览器未测|
+|/docs/zh/admin/service-provider/troubleshooting|—|浏览器未测|
+|/docs/zh/admin/group-management/resource-permissions-configuration|—|浏览器未测|
+|/docs/zh/admin/group-management/faq|—|浏览器未测|
+|/docs/zh/admin/group-management/batch-import|—|浏览器未测|
+|/docs/zh/admin/group-management/invite-links|—|浏览器未测|
+|/docs/zh/admin/agent-management/create-and-configure|—|浏览器未测|
+|/docs/zh/admin/assistant-management/validation-and-publishing|—|浏览器未测|
+|/docs/zh/admin/model-settings/default-assistant-model|—|浏览器未测|
+|/docs/zh/admin/model-settings/topic-naming-model|—|浏览器未测|
+|/docs/zh/admin/model-settings/translation-model|—|浏览器未测|
+|/docs/zh/admin/model-settings/recommended-configurations|—|浏览器未测|
+|/docs/zh/admin/assistant-management/assistant-list-overview|—|浏览器未测|
+|/docs/zh/admin/assistant-management/create-new-assistant|—|浏览器未测|
+|/docs/zh/admin/assistant-management/advanced-configuration-details|—|浏览器未测|
+|/docs/zh/admin/assistant-library/grouping-strategy|—|浏览器未测|
+|/docs/zh/admin/assistant-library/list-management|—|浏览器未测|
+|/docs/zh/admin/assistant-library/create-and-edit-assistants|—|浏览器未测|
+|/docs/zh/admin/assistant-library/template-market-import|—|浏览器未测|
+|/docs/zh/admin/minapp/ui-overview-and-system-presets|—|浏览器未测|
+|/docs/zh/admin/minapp/add-custom-mini-program|—|浏览器未测|
+|/docs/zh/admin/minapp/edit-and-maintain|—|浏览器未测|
+|/docs/zh/admin/minapp/troubleshooting|—|浏览器未测|
+|/docs/zh/admin/knowledge-base/create-and-basic-configuration|—|浏览器未测|
+|/docs/zh/admin/knowledge-base/data-source-management|—|浏览器未测|
+|/docs/zh/admin/knowledge-base/maintenance-and-tuning|—|浏览器未测|
+|/docs/zh/admin/mcp-server/server-list-management|—|浏览器未测|
+|/docs/zh/admin/mcp-server/common-configuration-templates|—|浏览器未测|
+|/docs/zh/admin/mcp-server/troubleshooting-and-faq|—|浏览器未测|
+|/docs/zh/admin/usage-analytics/filters-and-controls|—|浏览器未测|
+|/docs/zh/admin/usage-analytics/core-metrics-dashboard|—|浏览器未测|
+|/docs/zh/admin/usage-analytics/trend-and-distribution-visualization|—|浏览器未测|
+|/docs/zh/admin/usage-analytics/dimension-stats-and-comparison|—|浏览器未测|
+|/docs/zh/admin/usage-analytics/leaderboard|—|浏览器未测|
+|/docs/zh/admin/order-management/order-details|—|浏览器未测|
+|/docs/zh/admin/system-settings/network-settings|—|浏览器未测|
+|/docs/zh/admin/system-settings/search-engine-configuration|—|浏览器未测|
+|/docs/zh/admin/system-settings/document-preprocessing-configuration|—|浏览器未测|
+|/docs/zh/admin/system-settings/cache-management|—|浏览器未测|
+|/docs/zh/admin/system-settings/language-settings|—|浏览器未测|
+|/docs/zh/admin/account-center/linked-organizations|—|浏览器未测|
+|/docs/zh/admin/account-center/account-settings|—|浏览器未测|
+|/docs/zh/admin/account-center/my-orders|—|浏览器未测|
+|/docs/zh/admin/about/application-information|—|浏览器未测|
+|/docs/zh/admin/about/release-notes|—|浏览器未测|
+
+## 首页链接（含折叠入口）
+
+- body · 跳转到产品介绍 → `https://enterprise.cherryai.com.cn/#product`
+- header · Cherry Studio → `https://enterprise.cherryai.com.cn/#top`
+- header · 定价 → `https://enterprise.cherryai.com.cn/#pricing`
+- header · 视频教程 ↗ → `https://www.bilibili.com/video/BV1QmhP6yESY/?spm_id_from=333.1387.homepage.video_card.click`
+- header · 入门指南 ↗ → `https://enterprise.cherryai.com.cn/docs/zh/quickstart`
+- header · 幻灯片与选购建议 ↗ → `https://mcnnox2fhjfq.feishu.cn/drive/folder/VpnyfbP3XlxsIdddFEPc06WbnPf?from=from_copylink`
+- header · 文档 → `https://enterprise.cherryai.com.cn/docs/zh/`
+- header · 下载 → `https://enterprise.cherryai.com.cn/download`
+- header · 咨询 → `https://enterprise.cherryai.com.cn/?enterprise-modal=contact`
+- header · 登录 → `https://e.cherryai.com.cn/login`
+- header · 开通组织 ↗ → `https://e.cherryai.com.cn/signup`
+- header · 咨询 → `https://enterprise.cherryai.com.cn/?enterprise-modal=contact`
+- header · 登录 → `https://e.cherryai.com.cn/login`
+- header · 开通组织 ↗ → `https://e.cherryai.com.cn/signup`
+- body · 开通组织 / 创建团队 ↗ → `https://e.cherryai.com.cn/signup`
+- body · 看 AI 如何完成工作 ↓ → `https://enterprise.cherryai.com.cn/#product`
+- body · 比较四档方案 ↗ → `https://enterprise.cherryai.com.cn/#pricing`
+- body · ⌘ 组织管理平台权限 · 用量 · 审计 · 知识共享 → `https://enterprise.cherryai.com.cn/#governance`
+- body · ▣ 员工工作台网页 · 桌面 · 移动端 → `https://enterprise.cherryai.com.cn/#workplace`
+- body · ✳ AI 员工7×24 小时运行 · 自动化 → `https://enterprise.cherryai.com.cn/ai-employee`
+- body · ⛨ 运维安全平台排障 · 更新 · 安全 → `https://enterprise.cherryai.com.cn/#pricing`
+- body · 也可以通过邮件联系 ↗ → `mailto:bd@cherry-ai.com?subject=Cherry%20Studio%20%E4%BC%81%E4%B8%9A%E7%89%88%E6%96%B9%E6%A1%88%E5%92%A8%E8%AF%A2`
+- body · 50K+GitHub Stars ↗ → `https://github.com/CherryHQ/cherry-studio`
+- body · 01工作有交付先看 AI 能完成什么↗ → `https://enterprise.cherryai.com.cn/#product`
+- body · 02经验能复用把业务上下文留在企业↗ → `https://enterprise.cherryai.com.cn/#knowledge`
+- body · 03使用可管理权限、用量与成本看得清↗ → `https://enterprise.cherryai.com.cn/#governance`
+- body · 下载架构图 SVG ↗ → `https://enterprise.cherryai.com.cn/enterprise-content/asset-c3a770b74e86.svg`
+- body · 把团队的好方法，变成好工具 ↗ → `https://enterprise.cherryai.com.cn/?enterprise-modal=contact`
+- body · 找到适合你的 AI 工作方式 ↗ → `https://enterprise.cherryai.com.cn/?enterprise-modal=contact`
+- body · 与 FDE 团队沟通↗ → `https://enterprise.cherryai.com.cn/?enterprise-modal=contact`
+- body · 了解个人版 / 社区版 ↗ → `https://www.cherry-ai.com/`
+- body · 免费创建团队 ↗ → `https://e.cherryai.com.cn/signup`
+- body · 开通企业组织 ↗ → `https://e.cherryai.com.cn/signup`
+- body · 联系企业 AI 专家 ↗ → `https://enterprise.cherryai.com.cn/?enterprise-modal=contact`
+- body · 与专家确认适合的版本 ↗ → `https://enterprise.cherryai.com.cn/?enterprise-modal=contact`
+- body · 查看四档方案与价格 ↗ → `https://enterprise.cherryai.com.cn/#pricing`
+- body · 获取决策者指南资料 ↗ → `https://mcnnox2fhjfq.feishu.cn/drive/folder/CkJzfiKnilNPHXdKx65ceccrnUc`
+- body · 定价方案 → `https://enterprise.cherryai.com.cn/docs/zh/pricing/`
+- body · 开通与上手 → `https://enterprise.cherryai.com.cn/docs/zh/quickstart/`
+- body · 开通组织 / 创建团队 ↗ → `https://e.cherryai.com.cn/signup`
+- body · 与企业 AI 专家沟通 ↗ → `https://enterprise.cherryai.com.cn/?enterprise-modal=contact`
+- footer · Cherry Studio → `https://enterprise.cherryai.com.cn/#top`
+- footer · 个人版 / 社区版 ↗ → `https://www.cherry-ai.com/`
+- footer · 产品文档 ↗ → `https://enterprise.cherryai.com.cn/docs/zh/`
+- footer · 联系我们 ↗ → `mailto:bd@cherry-ai.com`
+</pre></details><details><summary>summary/report.md</summary><pre># Star AI · 参考站切换记录
+采集目标 https://enterprise.cherryai.com.cn/ 。项目范围为轻量产品介绍，旧 WeKnora 资料单独保留。尚未开发或发布。
+ 
+## 证据
+路由组按链接发现 105 个同源 URL，含 100 个文档 URL。静态 GET 均返回 200，合并查询和尾斜杠后共 99 条路径。浏览器路由组检查 31 个 URL，其中定价弹窗直达超时。点击定价锚点已验证。200 不能证明页面内容独立，下载入口呈现与首页相似的结构。
+ 
+首页案例的七个标签可切换。另有三个独立内嵌演示，工作台、模型和管理页均以隔离 Chromium 会话直接读取到 200 与页面内容。示例仅供体验。详见 shots/demo-*。开通组织与登录指向 e.cherryai.com.cn，未进入。咨询可打开面板，未发送消息。
+ 
+## 采集限制
+部分子任务在临时浏览器上下文忽略证书错误。主截图使用仅导入云环境已有 CA 的临时 Chromium 配置。首页长图启用减少动态效果。设备宽度模拟不代表真机；截图可能遗漏异步加载、浮层和动画。未逐篇验证文档交互，未验证外部应用、业务权限、注册、下载完成、付费、真实模型调用、异常表单、素材复用权或生产服务。资源清单记录访问结果，未下载全站素材。未使用尚未安装的 Website Replica 等技能，实际采集工具为 Playwright、Chromium 和 HTTP。
+</pre></details><details><summary>visual/visual.md</summary><pre># Cherry 公开页面视觉实测
+Chromium 首次访问提示证书信任失败。仅为公开页面采集忽略此错误，未登录。每页使用同一桌面浏览器切换八个 CSS 视口宽度，未测试触摸设备。JSON 包含关键元素计算样式、布局尺寸、CSS 媒体查询及动画声明、图片尺寸和网络资源响应。媒体查询与动画声明不能证明触发效果。图片在尺寸记录后尝试主动加载，资源清单限观察窗口内，未验证授权。
+
+## /docs/zh/
+
+[docs-zh-.json](docs-zh-.json) · HTTP 200 · 7 条资源响应 · 53 条动效声明。
+
+|宽度|文档宽度|首个页头高度|H1 字号|H1 行高|菜单显示|
+|---:|---:|---:|---:|---:|---|
+|320|320|59|28px|42px|—|
+|375|375|59|28px|42px|—|
+|390|390|59|28px|42px|—|
+|768|797|59|28px|42px|—|
+|1024|1024|59|28px|42px|—|
+|1280|1280|61|28px|42px|—|
+|1440|1440|61|28px|42px|—|
+|1920|1920|61|28px|42px|—|
+
+1440px 视口 H1 字体栈为 system-ui, sans-serif，字重 600，颜色 rgb(10, 10, 10)。
+
+## /docs/zh/quickstart
+
+[docs-zh-quickstart.json](docs-zh-quickstart.json) · HTTP 200 · 5 条资源响应 · 53 条动效声明。
+
+|宽度|文档宽度|首个页头高度|H1 字号|H1 行高|菜单显示|
+|---:|---:|---:|---:|---:|---|
+|320|320|59|28px|42px|—|
+|375|375|59|28px|42px|—|
+|390|390|59|28px|42px|—|
+|768|768|59|28px|42px|—|
+|1024|1024|59|28px|42px|—|
+|1280|1280|61|28px|42px|—|
+|1440|1440|61|28px|42px|—|
+|1920|1920|61|28px|42px|—|
+
+1440px 视口 H1 字体栈为 system-ui, sans-serif，字重 600，颜色 rgb(10, 10, 10)。
+
+## /download
+
+[download.json](download.json) · HTTP 200 · 27 条资源响应 · 112 条动效声明。
+
+|宽度|文档宽度|首个页头高度|H1 字号|H1 行高|菜单显示|
+|---:|---:|---:|---:|---:|---|
+|320|320|66|36px|43.2px|block|
+|375|375|66|36px|43.2px|block|
+|390|390|66|36px|43.2px|block|
+|768|768|66|55px|66px|block|
+|1024|1024|78|72px|86.4px|block|
+|1280|1280|78|72px|86.4px|block|
+|1440|1440|78|72px|86.4px|none|
+|1920|1920|78|72px|86.4px|none|
+
+1440px 视口 H1 字体栈为 -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, sans-serif，字重 550，颜色 rgb(10, 10, 10)。
+
+## /
+
+[home.json](home.json) · HTTP 200 · 28 条资源响应 · 112 条动效声明。
+
+|宽度|文档宽度|首个页头高度|H1 字号|H1 行高|菜单显示|
+|---:|---:|---:|---:|---:|---|
+|320|320|66|36px|43.2px|block|
+|375|375|66|36px|43.2px|block|
+|390|390|66|36px|43.2px|block|
+|768|768|66|55px|66px|block|
+|1024|1024|78|72px|86.4px|block|
+|1280|1280|78|72px|86.4px|block|
+|1440|1440|78|72px|86.4px|none|
+|1920|1920|78|72px|86.4px|none|
+
+1440px 视口 H1 字体栈为 -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, sans-serif，字重 550，颜色 rgb(10, 10, 10)。
+
+/download 的可见结构含首页 hero 与 product 模块，未将其判定为独立下载页面。
+</pre></details><a href="flows/checks.json">checks</a>　<a href="flows/states.json">states</a>　<a href="routes/http.json">http</a>　<a href="routes/routes.json">routes</a>　<a href="shots/ai-employee-1440.json">ai-employee-1440</a>　<a href="shots/ai-employee-390.json">ai-employee-390</a>　<a href="shots/ai-employee-768.json">ai-employee-768</a>　<a href="shots/demo-admin.json">demo-admin</a>　<a href="shots/demo-client.json">demo-client</a>　<a href="shots/demo-models.json">demo-models</a>　<a href="shots/docs-zh-pricing-1440.json">docs-zh-pricing-1440</a>　<a href="shots/docs-zh-pricing-390.json">docs-zh-pricing-390</a>　<a href="shots/docs-zh-pricing-768.json">docs-zh-pricing-768</a>　<a href="shots/docs-zh-quickstart-1440.json">docs-zh-quickstart-1440</a>　<a href="shots/docs-zh-quickstart-390.json">docs-zh-quickstart-390</a>　<a href="shots/docs-zh-quickstart-768.json">docs-zh-quickstart-768</a>　<a href="shots/download-1440.json">download-1440</a>　<a href="shots/download-390.json">download-390</a>　<a href="shots/download-768.json">download-768</a>　<a href="shots/home-1024.json">home-1024</a>　<a href="shots/home-1280.json">home-1280</a>　<a href="shots/home-1440.json">home-1440</a>　<a href="shots/home-1920.json">home-1920</a>　<a href="shots/home-320.json">home-320</a>　<a href="shots/home-375.json">home-375</a>　<a href="shots/home-390.json">home-390</a>　<a href="shots/home-768.json">home-768</a>　<a href="visual/docs-zh-.json">docs-zh-</a>　<a href="visual/docs-zh-quickstart.json">docs-zh-quickstart</a>　<a href="visual/download.json">download</a>　<a href="visual/home.json">home</a>　<details><summary>check1</summary><img loading=lazy src="flows/check1.png"></details><details><summary>check2</summary><img loading=lazy src="flows/check2.png"></details><details><summary>check5</summary><img loading=lazy src="flows/check5.png"></details><details><summary>code</summary><img loading=lazy src="flows/code.png"></details><details><summary>draw</summary><img loading=lazy src="flows/draw.png"></details><details><summary>escape</summary><img loading=lazy src="flows/escape.png"></details><details><summary>knowledge</summary><img loading=lazy src="flows/knowledge.png"></details><details><summary>multi</summary><img loading=lazy src="flows/multi.png"></details><details><summary>pricing</summary><img loading=lazy src="flows/pricing.png"></details><details><summary>schedule</summary><img loading=lazy src="flows/schedule.png"></details><details><summary>translate</summary><img loading=lazy src="flows/translate.png"></details><details><summary>work</summary><img loading=lazy src="flows/work.png"></details><details><summary>ai-employee-1440-top</summary><img loading=lazy src="shots/ai-employee-1440-top.png"></details><details><summary>ai-employee-1440</summary><img loading=lazy src="shots/ai-employee-1440.png"></details><details><summary>ai-employee-390-top</summary><img loading=lazy src="shots/ai-employee-390-top.png"></details><details><summary>ai-employee-390</summary><img loading=lazy src="shots/ai-employee-390.png"></details><details><summary>ai-employee-768-top</summary><img loading=lazy src="shots/ai-employee-768-top.png"></details><details><summary>ai-employee-768</summary><img loading=lazy src="shots/ai-employee-768.png"></details><details><summary>demo-admin</summary><img loading=lazy src="shots/demo-admin.png"></details><details><summary>demo-client</summary><img loading=lazy src="shots/demo-client.png"></details><details><summary>demo-models</summary><img loading=lazy src="shots/demo-models.png"></details><details><summary>docs-zh-pricing-1440-top</summary><img loading=lazy src="shots/docs-zh-pricing-1440-top.png"></details><details><summary>docs-zh-pricing-1440</summary><img loading=lazy src="shots/docs-zh-pricing-1440.png"></details><details><summary>docs-zh-pricing-390-top</summary><img loading=lazy src="shots/docs-zh-pricing-390-top.png"></details><details><summary>docs-zh-pricing-390</summary><img loading=lazy src="shots/docs-zh-pricing-390.png"></details><details><summary>docs-zh-pricing-768-top</summary><img loading=lazy src="shots/docs-zh-pricing-768-top.png"></details><details><summary>docs-zh-pricing-768</summary><img loading=lazy src="shots/docs-zh-pricing-768.png"></details><details><summary>docs-zh-quickstart-1440-top</summary><img loading=lazy src="shots/docs-zh-quickstart-1440-top.png"></details><details><summary>docs-zh-quickstart-1440</summary><img loading=lazy src="shots/docs-zh-quickstart-1440.png"></details><details><summary>docs-zh-quickstart-390-top</summary><img loading=lazy src="shots/docs-zh-quickstart-390-top.png"></details><details><summary>docs-zh-quickstart-390</summary><img loading=lazy src="shots/docs-zh-quickstart-390.png"></details><details><summary>docs-zh-quickstart-768-top</summary><img loading=lazy src="shots/docs-zh-quickstart-768-top.png"></details><details><summary>docs-zh-quickstart-768</summary><img loading=lazy src="shots/docs-zh-quickstart-768.png"></details><details><summary>download-1440-top</summary><img loading=lazy src="shots/download-1440-top.png"></details><details><summary>download-1440</summary><img loading=lazy src="shots/download-1440.png"></details><details><summary>download-390-top</summary><img loading=lazy src="shots/download-390-top.png"></details><details><summary>download-390</summary><img loading=lazy src="shots/download-390.png"></details><details><summary>download-768-top</summary><img loading=lazy src="shots/download-768-top.png"></details><details><summary>download-768</summary><img loading=lazy src="shots/download-768.png"></details><details><summary>home-1024-top</summary><img loading=lazy src="shots/home-1024-top.png"></details><details><summary>home-1024</summary><img loading=lazy src="shots/home-1024.jpg"></details><details><summary>home-1280-top</summary><img loading=lazy src="shots/home-1280-top.png"></details><details><summary>home-1280</summary><img loading=lazy src="shots/home-1280.jpg"></details><details><summary>home-1440-top</summary><img loading=lazy src="shots/home-1440-top.png"></details><details><summary>home-1440</summary><img loading=lazy src="shots/home-1440.jpg"></details><details><summary>home-1920-top</summary><img loading=lazy src="shots/home-1920-top.png"></details><details><summary>home-1920</summary><img loading=lazy src="shots/home-1920.jpg"></details><details><summary>home-320-top</summary><img loading=lazy src="shots/home-320-top.png"></details><details><summary>home-320</summary><img loading=lazy src="shots/home-320.jpg"></details><details><summary>home-375-top</summary><img loading=lazy src="shots/home-375-top.png"></details><details><summary>home-375</summary><img loading=lazy src="shots/home-375.jpg"></details><details><summary>home-390-top</summary><img loading=lazy src="shots/home-390-top.png"></details><details><summary>home-390</summary><img loading=lazy src="shots/home-390.jpg"></details><details><summary>home-768-top</summary><img loading=lazy src="shots/home-768-top.png"></details><details><summary>home-768</summary><img loading=lazy src="shots/home-768.jpg"></details>

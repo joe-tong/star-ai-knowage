@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-28T14:05:25.688672+00:00",
+  "url": "https://weknora.weixin.qq.com/",
+  "browser": "156.0.8078.79",
+  "events": [
+    [
+      "https://weknora.weixin.qq.com/",
+      "net::ERR_TUNNEL_CONNECTION_FAILED"
+    ]
+  ],
+  "error": "Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://weknora.weixin.qq.com/\nCall log:\n  - navigating to \"https://weknora.weixin.qq.com/\", waiting until \"domcontentloaded\"\n",
+  "status": "BLOCKED",
+  "features": null,
+  "interactions": null,
+  "permissions": null
+}

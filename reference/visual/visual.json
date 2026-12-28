@@ -1,0 +1,44 @@
+[
+  {
+    "time": "2026-12-28T14:05:32.693938+00:00",
+    "browser": "156.0.8078.79",
+    "url": "https://weknora.weixin.qq.com/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "error": "Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://weknora.weixin.qq.com/",
+    "document": "chrome-error://chromewebdata/",
+    "title": "weknora.weixin.qq.com",
+    "text": "This site can’t be reached\n\nThe webpage at https://weknora.weixin.qq.com/ might be temporarily down or it may have moved permanently to a new web address.\n\nERR_TUNNEL_CONNECTION_FAILED",
+    "file": "error-1440.png"
+  },
+  {
+    "time": "2026-12-28T14:05:34.297723+00:00",
+    "browser": "156.0.8078.79",
+    "url": "https://weknora.weixin.qq.com/",
+    "viewport": [
+      768,
+      1024
+    ],
+    "error": "Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://weknora.weixin.qq.com/",
+    "document": "chrome-error://chromewebdata/",
+    "title": "weknora.weixin.qq.com",
+    "text": "This site can’t be reached\n\nThe webpage at https://weknora.weixin.qq.com/ might be temporarily down or it may have moved permanently to a new web address.\n\nERR_TUNNEL_CONNECTION_FAILED",
+    "file": "error-768.png"
+  },
+  {
+    "time": "2026-12-28T14:05:36.003832+00:00",
+    "browser": "156.0.8078.79",
+    "url": "https://weknora.weixin.qq.com/",
+    "viewport": [
+      390,
+      844
+    ],
+    "error": "Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://weknora.weixin.qq.com/",
+    "document": "chrome-error://chromewebdata/",
+    "title": "weknora.weixin.qq.com",
+    "text": "This site can’t be reached\n\nThe webpage at https://weknora.weixin.qq.com/ might be temporarily down or it may have moved permanently to a new web address.\n\nERR_TUNNEL_CONNECTION_FAILED",
+    "file": "error-390.png"
+  }
+]

@@ -1,0 +1,73 @@
+
+> weknora-docs-site@0.9.3 build
+> node scripts/build-site.mjs
+
+
+> weknora_home_page@0.1.0 prebuild
+> node scripts/sync-product-screenshots.mjs
+
+Synchronized 34 product screenshots from documentation sources.
+
+> weknora_home_page@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 7.8s
+  Running TypeScript ...
+  Finished TypeScript in 7.1s ...
+  Collecting page data using 2 workers ...
+  Generating static pages using 2 workers (0/4) ...
+  Generating static pages using 2 workers (1/4) 
+  Generating static pages using 2 workers (2/4) 
+  Generating static pages using 2 workers (3/4) 
+✓ Generating static pages using 2 workers (4/4) in 273ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+└ ○ /docs/models
+
+
+○  (Static)  prerendered as static content
+
+
+> weknora-docs-site@0.9.3 check:docs
+> npm run check:links && npm run check:mermaid
+
+
+> weknora-docs-site@0.9.3 check:links
+> node scripts/check-links.mjs
+
+检查 86 篇文档的 456 个内部链接，失效 0 个
+
+> weknora-docs-site@0.9.3 check:mermaid
+> node scripts/check-mermaid.mjs
+
+检查 60 个 mermaid 图，失败 0 个
+
+> weknora-docs-site@0.9.3 build:docs
+> vitepress build
+
+
+  vitepress v1.6.4
+
+- building client + server bundles...
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+[32m✓[0m building client + server bundles...
+- rendering pages...
+[32m✓[0m rendering pages...
+build complete in 46.28s.
+
+> weknora_home_page@0.1.0 audit:content
+> node scripts/audit-content.mjs
+
+Homepage audit passed: product content, release-first video selection, navigation anchors, 111 local assets, and retired design choices.
+Unified site check passed: 89 pages, 474 local routes/assets, fragment targets, screenshot dimensions, same-tab homepage links and documentation logos.
+Unified site ready: static-site/ (homepage + /docs/).

@@ -1,0 +1,234 @@
+<!doctype html><html lang=zh><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Star AI · 开源版采集</title><style>body{margin:5vw auto;width:min(92%,1080px);font:16px/1.75 system-ui;color:#192945}a{color:#076982}summary{cursor:pointer;padding:10px;background:#edf4fa;margin:8px 0}img{max-width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><small>STAR AI　/　01　参考资料</small><h1>WeKnora 官网与文档</h1><p>开源版 0.9.3 · 本地采集，线上版本未验证。截图可在解压后浏览。</p><details open><summary>report</summary><pre># Star AI · 开源参考版采集
+来源 https://github.com/Tencent/WeKnora/tree/ace8175a4a50e46a7eec35e2a8bc7892ace72f86/website-docs
+VERSION 0.9.3。腾讯将官网与文档放在 website-docs，应用控制台另在 frontend。官网源码可独立构建。云端连接线上域名仍失败，未核实部署版本、线上登录策略、第三方跳转和真实服务。此包只记录上游版本，未开发 Star AI。
+ 
+## 构建与验证
+使用 Node 24，将文档依赖镜像改为 npm 官方源，保留锁定版本和完整性检查。原始源码包未改动。官方构建检查了 456 个内部链接、60 个 Mermaid 图和 474 个本地路由或资源。详见 build.log。
+本地逐一请求 89 个 HTML 文件，响应均为 200 且字节与构建文件相同，包括 404 模板、别名和样例，不能折算成 89 项独立功能。routes.md 的四个样例候选均已在本地确认，详见 local-http.json。
+ 
+## 使用边界
+MIT 要求保留版权与许可声明。第三方组件按 LICENSE，标志和商标归各自权利人，详见 BRAND-ASSETS.md。原版素材仅作参考，发布前需核实品牌替换及各项授权。
+
+## 浏览器证据
+首页、快速上手、模型评测各采集 8 个宽度，24 张全页截图。browser.json 记录可见控件，未逐个点击。官方集成脚本仅调整本机 Chromium 路径，在本地通过导航、搜索、主题、视频切换、移动控件和 404 等检查，详见 integration.log。其余文档只核对文件响应，未逐页完成交互验收。线上截图、差异比对、全部业务和后台能力仍未验证。
+</pre></details><details ><summary>routes</summary><pre># 官网开源版路由清单
+
+依据 Tencent/WeKnora 的 website-docs 目录，VERSION 为 0.9.3。全部为源码证据，线上路径、版本与权限尚未验证。共 79 篇侧栏文档、首页、模型评测页和文档跳转入口。另列 4 个未入侧栏的 Markdown 样例，需核验构建结果。
+
+## 导航与重定向
+
+shared/header.ts 定义如下导航，另有仓库地址 https://github.com/Tencent/WeKnora 。
+
+- 产品能力 → `/#capabilities`
+- v0.9.3 → `/#release`
+- 企业案例 → `/#adopters`
+- 生态集成 → `/#ecosystem`
+- 企业部署 → `/#enterprise`
+- 文档 → `/docs/`
+- 模型评测 → `/docs/models`
+  - LLM → `/docs/models#llm`
+  - Embed → `/docs/models#embed`
+  - Rerank → `/docs/models#rerank`
+  - 数据集 → `/docs/models#dataset`
+
+`/docs` → `/docs/`，HTTP 308，依据 deploy/nginx.conf。
+
+`/docs/` → `/docs/01-getting-started/03-quickstart.html`，meta refresh + location.replace（JS 保留查询及锚点），依据 index.md。
+ 
+.vitepress/config.mts 定义七组侧栏及无扩展名链接。deploy/nginx.conf 对文档依次查找路径、.html 文件和目录，错误页分别为 /docs/404.html 和 /404.html。
+
+## 路由与文件
+
+|分组|页面|路径|源码|
+|---|---|---|---|
+|首页||`/`|`homepage/app/page.tsx`|
+|模型评测||`/docs/models`|`homepage/app/docs/models/page.tsx`|
+|文档入口||`/docs/`|`index.md`|
+|快速开始|WeKnora 产品介绍|`/docs/01-getting-started/01-introduction`|`01-getting-started/01-introduction.md`|
+|快速开始|安装部署|`/docs/01-getting-started/02-installation`|`01-getting-started/02-installation.md`|
+|快速开始|快速上手|`/docs/01-getting-started/03-quickstart`|`01-getting-started/03-quickstart.md`|
+|快速开始|配置详解|`/docs/01-getting-started/04-configuration`|`01-getting-started/04-configuration.md`|
+|快速开始|常见问题与升级排障|`/docs/01-getting-started/05-troubleshooting`|`01-getting-started/05-troubleshooting.md`|
+|快速开始|ParadeDB 存量库升级|`/docs/01-getting-started/06-paradedb-upgrade`|`01-getting-started/06-paradedb-upgrade.md`|
+|架构|总体架构|`/docs/02-architecture/01-overview`|`02-architecture/01-overview.md`|
+|架构|Go 后端设计|`/docs/02-architecture/02-backend-design`|`02-architecture/02-backend-design.md`|
+|架构|文档入库流程（Document Ingestion Pipeline）|`/docs/02-architecture/03-document-pipeline`|`02-architecture/03-document-pipeline.md`|
+|架构|检索问答全流程（RAG Pipeline）|`/docs/02-architecture/04-rag-pipeline`|`02-architecture/04-rag-pipeline.md`|
+|架构|异步任务系统|`/docs/02-architecture/05-async-tasks`|`02-architecture/05-async-tasks.md`|
+|功能模块|租户、用户与认证授权|`/docs/03-features/01-tenant-auth`|`03-features/01-tenant-auth.md`|
+|功能模块|知识库与知识管理|`/docs/03-features/02-knowledge-base`|`03-features/02-knowledge-base.md`|
+|功能模块|文档解析服务 docreader|`/docs/03-features/03-document-parsing`|`03-features/03-document-parsing.md`|
+|功能模块|分块机制（Chunking）|`/docs/03-features/04-chunking`|`03-features/04-chunking.md`|
+|功能模块|检索引擎与向量存储（Retrieval Engines）|`/docs/03-features/05-retrieval-engines`|`03-features/05-retrieval-engines.md`|
+|功能模块|模型管理|`/docs/03-features/06-models`|`03-features/06-models.md`|
+|功能模块|Agent 引擎|`/docs/03-features/07-agent`|`03-features/07-agent.md`|
+|功能模块|MCP（Model Context Protocol）集成|`/docs/03-features/08-mcp`|`03-features/08-mcp.md`|
+|功能模块|知识图谱|`/docs/03-features/09-knowledge-graph`|`03-features/09-knowledge-graph.md`|
+|功能模块|数据源导入（Data Source）|`/docs/03-features/10-datasource`|`03-features/10-datasource.md`|
+|功能模块|网络搜索与网页抓取|`/docs/03-features/11-web-search`|`03-features/11-web-search.md`|
+|功能模块|IM 集成（IM Integration）|`/docs/03-features/12-im-integration`|`03-features/12-im-integration.md`|
+|功能模块|网页嵌入（Embed Channel）|`/docs/03-features/13-embed-channel`|`03-features/13-embed-channel.md`|
+|功能模块|Wiki 能力|`/docs/03-features/14-wiki`|`03-features/14-wiki.md`|
+|功能模块|评估能力（Evaluation）|`/docs/03-features/15-evaluation`|`03-features/15-evaluation.md`|
+|功能模块|可观测性与审计|`/docs/03-features/16-observability`|`03-features/16-observability.md`|
+|功能模块|FAQ 能力|`/docs/03-features/17-faq`|`03-features/17-faq.md`|
+|功能模块|会话与对话体验|`/docs/03-features/18-chat-experience`|`03-features/18-chat-experience.md`|
+|功能模块|存储后端（Storage Backends）|`/docs/03-features/19-storage-backends`|`03-features/19-storage-backends.md`|
+|功能模块|平台管理与系统管理员|`/docs/03-features/20-platform-admin`|`03-features/20-platform-admin.md`|
+|功能模块|图片与文件的对外访问|`/docs/03-features/21-file-access`|`03-features/21-file-access.md`|
+|功能模块|RAG 效果调优手册：从问题样本到可验证改进|`/docs/03-features/22-rag-quality-playbook`|`03-features/22-rag-quality-playbook.md`|
+|功能模块|技能目录与沙箱|`/docs/03-features/22-skills-sandbox`|`03-features/22-skills-sandbox.md`|
+|功能模块|跨会话长期记忆|`/docs/03-features/23-memory`|`03-features/23-memory.md`|
+|功能模块|飞书云盘接入|`/docs/03-features/24-feishu-drive`|`03-features/24-feishu-drive.md`|
+|功能模块|Seafile 接入|`/docs/03-features/25-seafile`|`03-features/25-seafile.md`|
+|功能模块|Nextcloud 数据源|`/docs/03-features/26-nextcloud`|`03-features/26-nextcloud.md`|
+|功能模块|WeKnora 助手|`/docs/03-features/26-weknora-assistant`|`03-features/26-weknora-assistant.md`|
+|功能模块|自动化|`/docs/03-features/27-automations`|`03-features/27-automations.md`|
+|功能模块|执行权限与审批|`/docs/03-features/28-agent-permissions`|`03-features/28-agent-permissions.md`|
+|功能模块|钉钉云盘团队文件接入|`/docs/03-features/29-dingtalk-drive`|`03-features/29-dingtalk-drive.md`|
+|API 参考|API 总览|`/docs/04-api/01-api-overview`|`04-api/01-api-overview.md`|
+|API 参考|API 参考：Agent、MCP 与技能|`/docs/04-api/02-api-agent-mcp`|`04-api/02-api-agent-mcp.md`|
+|API 参考|API 参考：认证与用户|`/docs/04-api/02-api-auth`|`04-api/02-api-auth.md`|
+|API 参考|API 参考：自动化与通知|`/docs/04-api/02-api-automations`|`04-api/02-api-automations.md`|
+|API 参考|API 参考：IM、Embed 与文件服务|`/docs/04-api/02-api-channels`|`04-api/02-api-channels.md`|
+|API 参考|API 参考：会话、消息与聊天|`/docs/04-api/02-api-chat`|`04-api/02-api-chat.md`|
+|API 参考|API 参考：分块与标签|`/docs/04-api/02-api-chunks`|`04-api/02-api-chunks.md`|
+|API 参考|API 参考：FAQ 与 Wiki|`/docs/04-api/02-api-faq-wiki`|`04-api/02-api-faq-wiki.md`|
+|API 参考|API 参考：基础设施与数据源|`/docs/04-api/02-api-infra`|`04-api/02-api-infra.md`|
+|API 参考|API 参考：知识库与知识|`/docs/04-api/02-api-knowledge`|`04-api/02-api-knowledge.md`|
+|API 参考|API 参考：长期记忆|`/docs/04-api/02-api-memory`|`04-api/02-api-memory.md`|
+|API 参考|API 参考：模型与初始化|`/docs/04-api/02-api-model-system`|`04-api/02-api-model-system.md`|
+|API 参考|API 参考：组织与共享|`/docs/04-api/02-api-org`|`04-api/02-api-org.md`|
+|API 参考|API 参考：沙箱、技能与个人变量|`/docs/04-api/02-api-sandbox-skills`|`04-api/02-api-sandbox-skills.md`|
+|API 参考|API 参考：系统与平台管理|`/docs/04-api/02-api-system`|`04-api/02-api-system.md`|
+|API 参考|API 参考：租户（空间）与成员|`/docs/04-api/02-api-tenant`|`04-api/02-api-tenant.md`|
+|客户端|Web 前端（frontend/）|`/docs/05-clients/01-frontend`|`05-clients/01-frontend.md`|
+|客户端|WeKnora CLI（weknora 命令行工具）|`/docs/05-clients/02-cli`|`05-clients/02-cli.md`|
+|客户端|Go SDK|`/docs/05-clients/03-go-sdk`|`05-clients/03-go-sdk.md`|
+|客户端|微信小程序客户端|`/docs/05-clients/04-miniprogram`|`05-clients/04-miniprogram.md`|
+|客户端|桌面客户端（WeKnora Lite Desktop）|`/docs/05-clients/05-desktop`|`05-clients/05-desktop.md`|
+|客户端|Chrome 插件（知识管理助手）|`/docs/05-clients/06-chrome-extension`|`05-clients/06-chrome-extension.md`|
+|客户端|Claw Skill|`/docs/05-clients/07-claw-skill`|`05-clients/07-claw-skill.md`|
+|客户端|DeepSeek Harness 插件|`/docs/05-clients/08-deepseek-harness`|`05-clients/08-deepseek-harness.md`|
+|客户端|本机浏览器接入与部署|`/docs/05-clients/09-local-browser`|`05-clients/09-local-browser.md`|
+|开发指南|开发指南|`/docs/06-development/01-dev-guide`|`06-development/01-dev-guide.md`|
+|开发指南|数据库与迁移|`/docs/06-development/02-database-schema`|`06-development/02-database-schema.md`|
+|开发指南|扩展点指南|`/docs/06-development/03-extension-points`|`06-development/03-extension-points.md`|
+|开发指南|沙箱部署与排障|`/docs/06-development/04-sandbox-deployment`|`06-development/04-sandbox-deployment.md`|
+|开发指南|对话提示词拼装与可编辑范围|`/docs/06-development/05-agent-prompts`|`06-development/05-agent-prompts.md`|
+|开发指南|WeMM Transformers 部署|`/docs/06-development/06-wemm-transformers`|`06-development/06-wemm-transformers.md`|
+|版本发布|v0.9.3 版本说明|`/docs/07-releases/v0.9.3`|`07-releases/v0.9.3.md`|
+|版本发布|v0.9.1 版本说明|`/docs/07-releases/v0.9.1`|`07-releases/v0.9.1.md`|
+|版本发布|v0.9.0 版本说明|`/docs/07-releases/v0.9.0`|`07-releases/v0.9.0.md`|
+|版本发布|v0.8.3 版本说明|`/docs/07-releases/v0.8.3`|`07-releases/v0.8.3.md`|
+|版本发布|v0.8.2 版本说明|`/docs/07-releases/v0.8.2`|`07-releases/v0.8.2.md`|
+|版本发布|v0.8.0 版本说明|`/docs/07-releases/v0.8.0`|`07-releases/v0.8.0.md`|
+|样例候选，未入侧栏|智能家居中控 Pro 产品手册|`/docs/sample-data/01-产品手册-智能家居中控`|`sample-data/01-产品手册-智能家居中控.md`|
+|样例候选，未入侧栏|产品会议纪要 · 2024 Q1 规划|`/docs/sample-data/02-会议纪要-Q1产品规划`|`sample-data/02-会议纪要-Q1产品规划.md`|
+|样例候选，未入侧栏|员工手册（节选）· 报销与休假|`/docs/sample-data/03-员工手册-报销与休假`|`sample-data/03-员工手册-报销与休假.md`|
+|样例候选，未入侧栏|技术方案 · 售后知识库 POC|`/docs/sample-data/04-技术方案-售后知识库POC`|`sample-data/04-技术方案-售后知识库POC.md`|
+</pre></details><details ><summary>flows</summary><pre># 公开源码中的功能与权限
+
+依据 WeKnora website-docs 0.9.3 源码静态检查，路径相对于 website-docs/。部署版本、运行结果、登录及注册行为均未在线验证。
+
+## OSS-01 主导航
+
+桌面悬停或焦点进入展示下拉。移动菜单切换展开，点击导航收起，Esc 关闭并返回按钮。
+
+`shared/header.css:24-31` · `homepage/app/interactive.tsx:48-70`
+
+## OSS-02 外观
+
+默认跟随系统。切换浅色或深色，跨标签同步，存储禁用时仍可切换当前页。与文档共享 vitepress-theme-appearance。
+
+`homepage/app/theme.ts:1-39` · `.vitepress/config.mts:94`
+
+## OSS-03 首页锚点
+
+跳至正文、版本发布和开始使用。各功能展示链接至指南或外部资源。页脚提供首页、文档、GitHub 和更新日志。
+
+`homepage/app/page.tsx:167-269`
+
+## OSS-04 演示视频
+
+默认 v0.9.0 发布，可选产品全览。点击封面加载并聚焦原生播放器。换片暂停并重置，加载失败提示前往 GitHub。
+
+`homepage/app/interactive.tsx:8-33` · `homepage/app/interactive.tsx:75-108`
+
+## OSS-05 展示画廊
+
+从首项首图开始，进入视野后每 4 秒换图，最多两轮。聚焦暂停、手选停止、减少动态效果时禁用自动轮播。支持切换子视图和查看原图。
+
+`homepage/app/product-gallery.tsx:21-105`
+
+## OSS-06 使用案例
+
+鼠标进入或键盘聚焦查看详情，点击切换，Esc 关闭。分享实践跳至外部页面。
+
+`homepage/app/adopter-showcase.tsx:39-68`
+
+## OSS-07 模型榜单
+
+分组独立切换智能推理与快速问答、召回率与召回排序。默认各组首项，指标条按组缩放。
+
+`homepage/app/model-leaderboard.tsx:5-49` · `homepage/app/model-leaderboard.tsx:83-84` · `homepage/app/model-leaderboard.tsx:218-219`
+
+## OSS-08 文档导航
+
+菜单、主题、当前栏目、侧栏当前页定位、上一篇和下一篇、回顶部以及 GitHub 编辑链接。
+
+`.vitepress/theme/SiteHeader.vue:25-40` · `.vitepress/theme/SidebarNavigationSync.vue:1-30` · `.vitepress/config.mts:145-160`
+
+## OSS-09 文档搜索
+
+本地索引，前缀匹配，模糊系数 0.2。配置展开详情、清除、返回和没有找到结果等中文提示。
+
+`.vitepress/config.mts:162-185`
+
+## OSS-10 文档图表
+
+点击 Mermaid 图进入弹层，锁定页面滚动。拖动平移，滚轮按 1.12 倍、按钮按 1.35 倍缩放，范围 0.3 至 8。0 重置，Esc 关闭。
+
+`.vitepress/theme/MermaidZoom.vue:4-128`
+
+## OSS-11 文档截图
+
+尺寸信息缺失时提示截图待补充，加载错误时提示图片加载失败。路径改变后清除失败状态。
+
+`.vitepress/theme/Screenshot.vue:14-41`
+
+## OSS-12 静态站权限
+
+仓库 Nginx 配置中首页和文档按静态文件提供，未见登录校验。/docs 以 308 转向 /docs/，文件不存在返回 404。线上网关权限未知。
+
+`deploy/nginx.conf:21-28`
+
+## OSS-13 外部服务权限
+
+进入平台新窗口访问 https://chatbot.weixin.qq.com/login ，另有腾讯云部署和站内安装指南。外部身份验证条件未测。
+
+`homepage/app/page.tsx:252-264`
+
+## OSS-14 产品后端权限
+
+账号管理、空间角色、API Key 与 OIDC 为产品介绍。不能据此认定官网提供对应管理界面。
+
+`homepage/app/page.tsx:243`</pre></details><details ><summary>visual</summary><pre># 官网与文档视觉基线
+
+依据 website-docs 源码整理。线上版本、实际字体加载和交互均待验证。[完整 CSS 关键声明与素材清单](visual.json)保留源文件路径、行号、媒体查询和 SHA256。
+
+| 项目 | 浅色 | 深色 |
+|---|---|---|
+| 正文 | #101f38 | #e6ecf5 |
+| 背景 | #fdfcfa | #0b1220 |
+| 强调 | #b8863b | #d9a94f |
+
+- shared/brand.css 声明 Inter、Iowan Old Style、JetBrains Mono 三套字体栈。标志宽 164px，480px 及以下缩至 148px，深色模式反相并旋转色相。
+- homepage/app/home.module.css 正文 16px，行高 1.75。主标题 clamp(42px, 4.5vw, 80px)，字重 500。主按钮最小高度 49px，圆角 3px，悬停上移 2px，过渡 200ms。视频区 16∶9，外框圆角 7px。减少动态效果模式关闭标签进度动画与截图切换过渡。
+- 首页容器最大 1600px，默认两侧各留 56px。1100px 及以下各 32px，480px 及以下各 20px。首屏双栏比例从 1.2∶1 调至 1.1∶1，800px 及以下单栏。
+- .vitepress/theme/style.css 文档布局最大宽度 100vw，导航变量 64px，侧栏变量 288px。
+
+## 公共目录
+
+共 173 个文件，按内容去重后 139 项。{&#x27;ico&#x27;: 6, &#x27;png&#x27;: 139, &#x27;mp4&#x27;: 1, &#x27;srt&#x27;: 1, &#x27;svg&#x27;: 24, &#x27;license&#x27;: 2}。仅统计 public 和 homepage/public，未核验线上请求或外部资源。品牌标识归各自权利人所有，来源说明见 JSON 内 brand_notes。发布前需核对许可。
+</pre></details><details><summary>docs-1024</summary><img loading=lazy src="docs-1024.png"></details><details><summary>docs-1280</summary><img loading=lazy src="docs-1280.png"></details><details><summary>docs-1440</summary><img loading=lazy src="docs-1440.png"></details><details><summary>docs-1920</summary><img loading=lazy src="docs-1920.png"></details><details><summary>docs-320</summary><img loading=lazy src="docs-320.png"></details><details><summary>docs-375</summary><img loading=lazy src="docs-375.png"></details><details><summary>docs-390</summary><img loading=lazy src="docs-390.png"></details><details><summary>docs-768</summary><img loading=lazy src="docs-768.png"></details><details><summary>home-1024</summary><img loading=lazy src="home-1024.png"></details><details><summary>home-1280</summary><img loading=lazy src="home-1280.png"></details><details><summary>home-1440</summary><img loading=lazy src="home-1440.png"></details><details><summary>home-1920</summary><img loading=lazy src="home-1920.png"></details><details><summary>home-320</summary><img loading=lazy src="home-320.png"></details><details><summary>home-375</summary><img loading=lazy src="home-375.png"></details><details><summary>home-390</summary><img loading=lazy src="home-390.png"></details><details><summary>home-768</summary><img loading=lazy src="home-768.png"></details><details><summary>models-1024</summary><img loading=lazy src="models-1024.png"></details><details><summary>models-1280</summary><img loading=lazy src="models-1280.png"></details><details><summary>models-1440</summary><img loading=lazy src="models-1440.png"></details><details><summary>models-1920</summary><img loading=lazy src="models-1920.png"></details><details><summary>models-320</summary><img loading=lazy src="models-320.png"></details><details><summary>models-375</summary><img loading=lazy src="models-375.png"></details><details><summary>models-390</summary><img loading=lazy src="models-390.png"></details><details><summary>models-768</summary><img loading=lazy src="models-768.png"></details>

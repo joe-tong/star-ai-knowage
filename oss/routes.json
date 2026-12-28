@@ -1,0 +1,589 @@
+{
+  "source": "Tencent/WeKnora/website-docs VERSION 0.9.3",
+  "onlineVerified": false,
+  "navigation": [
+    {
+      "label": "产品能力",
+      "href": "/#capabilities"
+    },
+    {
+      "label": "v0.9.3",
+      "href": "/#release"
+    },
+    {
+      "label": "企业案例",
+      "href": "/#adopters"
+    },
+    {
+      "label": "生态集成",
+      "href": "/#ecosystem"
+    },
+    {
+      "label": "企业部署",
+      "href": "/#enterprise"
+    },
+    {
+      "label": "文档",
+      "href": "/docs/"
+    },
+    {
+      "label": "模型评测",
+      "href": "/docs/models",
+      "children": [
+        {
+          "label": "LLM",
+          "href": "/docs/models#llm"
+        },
+        {
+          "label": "Embed",
+          "href": "/docs/models#embed"
+        },
+        {
+          "label": "Rerank",
+          "href": "/docs/models#rerank"
+        },
+        {
+          "label": "数据集",
+          "href": "/docs/models#dataset"
+        }
+      ]
+    }
+  ],
+  "navSource": "shared/header.ts",
+  "sidebarSource": ".vitepress/config.mts",
+  "redirects": [
+    {
+      "path": "/docs",
+      "target": "/docs/",
+      "type": "HTTP 308",
+      "source": "deploy/nginx.conf"
+    },
+    {
+      "path": "/docs/",
+      "target": "/docs/01-getting-started/03-quickstart.html",
+      "type": "meta refresh + location.replace（JS 保留查询及锚点）",
+      "source": "index.md"
+    }
+  ],
+  "routes": [
+    {
+      "path": "/",
+      "source": "homepage/app/page.tsx",
+      "group": "首页"
+    },
+    {
+      "path": "/docs/models",
+      "source": "homepage/app/docs/models/page.tsx",
+      "group": "模型评测"
+    },
+    {
+      "path": "/docs/",
+      "source": "index.md",
+      "group": "文档入口"
+    },
+    {
+      "path": "/docs/01-getting-started/01-introduction",
+      "source": "01-getting-started/01-introduction.md",
+      "group": "快速开始",
+      "title": "WeKnora 产品介绍"
+    },
+    {
+      "path": "/docs/01-getting-started/02-installation",
+      "source": "01-getting-started/02-installation.md",
+      "group": "快速开始",
+      "title": "安装部署"
+    },
+    {
+      "path": "/docs/01-getting-started/03-quickstart",
+      "source": "01-getting-started/03-quickstart.md",
+      "group": "快速开始",
+      "title": "快速上手"
+    },
+    {
+      "path": "/docs/01-getting-started/04-configuration",
+      "source": "01-getting-started/04-configuration.md",
+      "group": "快速开始",
+      "title": "配置详解"
+    },
+    {
+      "path": "/docs/01-getting-started/05-troubleshooting",
+      "source": "01-getting-started/05-troubleshooting.md",
+      "group": "快速开始",
+      "title": "常见问题与升级排障"
+    },
+    {
+      "path": "/docs/01-getting-started/06-paradedb-upgrade",
+      "source": "01-getting-started/06-paradedb-upgrade.md",
+      "group": "快速开始",
+      "title": "ParadeDB 存量库升级"
+    },
+    {
+      "path": "/docs/02-architecture/01-overview",
+      "source": "02-architecture/01-overview.md",
+      "group": "架构",
+      "title": "总体架构"
+    },
+    {
+      "path": "/docs/02-architecture/02-backend-design",
+      "source": "02-architecture/02-backend-design.md",
+      "group": "架构",
+      "title": "Go 后端设计"
+    },
+    {
+      "path": "/docs/02-architecture/03-document-pipeline",
+      "source": "02-architecture/03-document-pipeline.md",
+      "group": "架构",
+      "title": "文档入库流程（Document Ingestion Pipeline）"
+    },
+    {
+      "path": "/docs/02-architecture/04-rag-pipeline",
+      "source": "02-architecture/04-rag-pipeline.md",
+      "group": "架构",
+      "title": "检索问答全流程（RAG Pipeline）"
+    },
+    {
+      "path": "/docs/02-architecture/05-async-tasks",
+      "source": "02-architecture/05-async-tasks.md",
+      "group": "架构",
+      "title": "异步任务系统"
+    },
+    {
+      "path": "/docs/03-features/01-tenant-auth",
+      "source": "03-features/01-tenant-auth.md",
+      "group": "功能模块",
+      "title": "租户、用户与认证授权"
+    },
+    {
+      "path": "/docs/03-features/02-knowledge-base",
+      "source": "03-features/02-knowledge-base.md",
+      "group": "功能模块",
+      "title": "知识库与知识管理"
+    },
+    {
+      "path": "/docs/03-features/03-document-parsing",
+      "source": "03-features/03-document-parsing.md",
+      "group": "功能模块",
+      "title": "文档解析服务 docreader"
+    },
+    {
+      "path": "/docs/03-features/04-chunking",
+      "source": "03-features/04-chunking.md",
+      "group": "功能模块",
+      "title": "分块机制（Chunking）"
+    },
+    {
+      "path": "/docs/03-features/05-retrieval-engines",
+      "source": "03-features/05-retrieval-engines.md",
+      "group": "功能模块",
+      "title": "检索引擎与向量存储（Retrieval Engines）"
+    },
+    {
+      "path": "/docs/03-features/06-models",
+      "source": "03-features/06-models.md",
+      "group": "功能模块",
+      "title": "模型管理"
+    },
+    {
+      "path": "/docs/03-features/07-agent",
+      "source": "03-features/07-agent.md",
+      "group": "功能模块",
+      "title": "Agent 引擎"
+    },
+    {
+      "path": "/docs/03-features/08-mcp",
+      "source": "03-features/08-mcp.md",
+      "group": "功能模块",
+      "title": "MCP（Model Context Protocol）集成"
+    },
+    {
+      "path": "/docs/03-features/09-knowledge-graph",
+      "source": "03-features/09-knowledge-graph.md",
+      "group": "功能模块",
+      "title": "知识图谱"
+    },
+    {
+      "path": "/docs/03-features/10-datasource",
+      "source": "03-features/10-datasource.md",
+      "group": "功能模块",
+      "title": "数据源导入（Data Source）"
+    },
+    {
+      "path": "/docs/03-features/11-web-search",
+      "source": "03-features/11-web-search.md",
+      "group": "功能模块",
+      "title": "网络搜索与网页抓取"
+    },
+    {
+      "path": "/docs/03-features/12-im-integration",
+      "source": "03-features/12-im-integration.md",
+      "group": "功能模块",
+      "title": "IM 集成（IM Integration）"
+    },
+    {
+      "path": "/docs/03-features/13-embed-channel",
+      "source": "03-features/13-embed-channel.md",
+      "group": "功能模块",
+      "title": "网页嵌入（Embed Channel）"
+    },
+    {
+      "path": "/docs/03-features/14-wiki",
+      "source": "03-features/14-wiki.md",
+      "group": "功能模块",
+      "title": "Wiki 能力"
+    },
+    {
+      "path": "/docs/03-features/15-evaluation",
+      "source": "03-features/15-evaluation.md",
+      "group": "功能模块",
+      "title": "评估能力（Evaluation）"
+    },
+    {
+      "path": "/docs/03-features/16-observability",
+      "source": "03-features/16-observability.md",
+      "group": "功能模块",
+      "title": "可观测性与审计"
+    },
+    {
+      "path": "/docs/03-features/17-faq",
+      "source": "03-features/17-faq.md",
+      "group": "功能模块",
+      "title": "FAQ 能力"
+    },
+    {
+      "path": "/docs/03-features/18-chat-experience",
+      "source": "03-features/18-chat-experience.md",
+      "group": "功能模块",
+      "title": "会话与对话体验"
+    },
+    {
+      "path": "/docs/03-features/19-storage-backends",
+      "source": "03-features/19-storage-backends.md",
+      "group": "功能模块",
+      "title": "存储后端（Storage Backends）"
+    },
+    {
+      "path": "/docs/03-features/20-platform-admin",
+      "source": "03-features/20-platform-admin.md",
+      "group": "功能模块",
+      "title": "平台管理与系统管理员"
+    },
+    {
+      "path": "/docs/03-features/21-file-access",
+      "source": "03-features/21-file-access.md",
+      "group": "功能模块",
+      "title": "图片与文件的对外访问"
+    },
+    {
+      "path": "/docs/03-features/22-rag-quality-playbook",
+      "source": "03-features/22-rag-quality-playbook.md",
+      "group": "功能模块",
+      "title": "RAG 效果调优手册：从问题样本到可验证改进"
+    },
+    {
+      "path": "/docs/03-features/22-skills-sandbox",
+      "source": "03-features/22-skills-sandbox.md",
+      "group": "功能模块",
+      "title": "技能目录与沙箱"
+    },
+    {
+      "path": "/docs/03-features/23-memory",
+      "source": "03-features/23-memory.md",
+      "group": "功能模块",
+      "title": "跨会话长期记忆"
+    },
+    {
+      "path": "/docs/03-features/24-feishu-drive",
+      "source": "03-features/24-feishu-drive.md",
+      "group": "功能模块",
+      "title": "飞书云盘接入"
+    },
+    {
+      "path": "/docs/03-features/25-seafile",
+      "source": "03-features/25-seafile.md",
+      "group": "功能模块",
+      "title": "Seafile 接入"
+    },
+    {
+      "path": "/docs/03-features/26-nextcloud",
+      "source": "03-features/26-nextcloud.md",
+      "group": "功能模块",
+      "title": "Nextcloud 数据源"
+    },
+    {
+      "path": "/docs/03-features/26-weknora-assistant",
+      "source": "03-features/26-weknora-assistant.md",
+      "group": "功能模块",
+      "title": "WeKnora 助手"
+    },
+    {
+      "path": "/docs/03-features/27-automations",
+      "source": "03-features/27-automations.md",
+      "group": "功能模块",
+      "title": "自动化"
+    },
+    {
+      "path": "/docs/03-features/28-agent-permissions",
+      "source": "03-features/28-agent-permissions.md",
+      "group": "功能模块",
+      "title": "执行权限与审批"
+    },
+    {
+      "path": "/docs/03-features/29-dingtalk-drive",
+      "source": "03-features/29-dingtalk-drive.md",
+      "group": "功能模块",
+      "title": "钉钉云盘团队文件接入"
+    },
+    {
+      "path": "/docs/04-api/01-api-overview",
+      "source": "04-api/01-api-overview.md",
+      "group": "API 参考",
+      "title": "API 总览"
+    },
+    {
+      "path": "/docs/04-api/02-api-agent-mcp",
+      "source": "04-api/02-api-agent-mcp.md",
+      "group": "API 参考",
+      "title": "API 参考：Agent、MCP 与技能"
+    },
+    {
+      "path": "/docs/04-api/02-api-auth",
+      "source": "04-api/02-api-auth.md",
+      "group": "API 参考",
+      "title": "API 参考：认证与用户"
+    },
+    {
+      "path": "/docs/04-api/02-api-automations",
+      "source": "04-api/02-api-automations.md",
+      "group": "API 参考",
+      "title": "API 参考：自动化与通知"
+    },
+    {
+      "path": "/docs/04-api/02-api-channels",
+      "source": "04-api/02-api-channels.md",
+      "group": "API 参考",
+      "title": "API 参考：IM、Embed 与文件服务"
+    },
+    {
+      "path": "/docs/04-api/02-api-chat",
+      "source": "04-api/02-api-chat.md",
+      "group": "API 参考",
+      "title": "API 参考：会话、消息与聊天"
+    },
+    {
+      "path": "/docs/04-api/02-api-chunks",
+      "source": "04-api/02-api-chunks.md",
+      "group": "API 参考",
+      "title": "API 参考：分块与标签"
+    },
+    {
+      "path": "/docs/04-api/02-api-faq-wiki",
+      "source": "04-api/02-api-faq-wiki.md",
+      "group": "API 参考",
+      "title": "API 参考：FAQ 与 Wiki"
+    },
+    {
+      "path": "/docs/04-api/02-api-infra",
+      "source": "04-api/02-api-infra.md",
+      "group": "API 参考",
+      "title": "API 参考：基础设施与数据源"
+    },
+    {
+      "path": "/docs/04-api/02-api-knowledge",
+      "source": "04-api/02-api-knowledge.md",
+      "group": "API 参考",
+      "title": "API 参考：知识库与知识"
+    },
+    {
+      "path": "/docs/04-api/02-api-memory",
+      "source": "04-api/02-api-memory.md",
+      "group": "API 参考",
+      "title": "API 参考：长期记忆"
+    },
+    {
+      "path": "/docs/04-api/02-api-model-system",
+      "source": "04-api/02-api-model-system.md",
+      "group": "API 参考",
+      "title": "API 参考：模型与初始化"
+    },
+    {
+      "path": "/docs/04-api/02-api-org",
+      "source": "04-api/02-api-org.md",
+      "group": "API 参考",
+      "title": "API 参考：组织与共享"
+    },
+    {
+      "path": "/docs/04-api/02-api-sandbox-skills",
+      "source": "04-api/02-api-sandbox-skills.md",
+      "group": "API 参考",
+      "title": "API 参考：沙箱、技能与个人变量"
+    },
+    {
+      "path": "/docs/04-api/02-api-system",
+      "source": "04-api/02-api-system.md",
+      "group": "API 参考",
+      "title": "API 参考：系统与平台管理"
+    },
+    {
+      "path": "/docs/04-api/02-api-tenant",
+      "source": "04-api/02-api-tenant.md",
+      "group": "API 参考",
+      "title": "API 参考：租户（空间）与成员"
+    },
+    {
+      "path": "/docs/05-clients/01-frontend",
+      "source": "05-clients/01-frontend.md",
+      "group": "客户端",
+      "title": "Web 前端（frontend/）"
+    },
+    {
+      "path": "/docs/05-clients/02-cli",
+      "source": "05-clients/02-cli.md",
+      "group": "客户端",
+      "title": "WeKnora CLI（weknora 命令行工具）"
+    },
+    {
+      "path": "/docs/05-clients/03-go-sdk",
+      "source": "05-clients/03-go-sdk.md",
+      "group": "客户端",
+      "title": "Go SDK"
+    },
+    {
+      "path": "/docs/05-clients/04-miniprogram",
+      "source": "05-clients/04-miniprogram.md",
+      "group": "客户端",
+      "title": "微信小程序客户端"
+    },
+    {
+      "path": "/docs/05-clients/05-desktop",
+      "source": "05-clients/05-desktop.md",
+      "group": "客户端",
+      "title": "桌面客户端（WeKnora Lite Desktop）"
+    },
+    {
+      "path": "/docs/05-clients/06-chrome-extension",
+      "source": "05-clients/06-chrome-extension.md",
+      "group": "客户端",
+      "title": "Chrome 插件（知识管理助手）"
+    },
+    {
+      "path": "/docs/05-clients/07-claw-skill",
+      "source": "05-clients/07-claw-skill.md",
+      "group": "客户端",
+      "title": "Claw Skill"
+    },
+    {
+      "path": "/docs/05-clients/08-deepseek-harness",
+      "source": "05-clients/08-deepseek-harness.md",
+      "group": "客户端",
+      "title": "DeepSeek Harness 插件"
+    },
+    {
+      "path": "/docs/05-clients/09-local-browser",
+      "source": "05-clients/09-local-browser.md",
+      "group": "客户端",
+      "title": "本机浏览器接入与部署"
+    },
+    {
+      "path": "/docs/06-development/01-dev-guide",
+      "source": "06-development/01-dev-guide.md",
+      "group": "开发指南",
+      "title": "开发指南"
+    },
+    {
+      "path": "/docs/06-development/02-database-schema",
+      "source": "06-development/02-database-schema.md",
+      "group": "开发指南",
+      "title": "数据库与迁移"
+    },
+    {
+      "path": "/docs/06-development/03-extension-points",
+      "source": "06-development/03-extension-points.md",
+      "group": "开发指南",
+      "title": "扩展点指南"
+    },
+    {
+      "path": "/docs/06-development/04-sandbox-deployment",
+      "source": "06-development/04-sandbox-deployment.md",
+      "group": "开发指南",
+      "title": "沙箱部署与排障"
+    },
+    {
+      "path": "/docs/06-development/05-agent-prompts",
+      "source": "06-development/05-agent-prompts.md",
+      "group": "开发指南",
+      "title": "对话提示词拼装与可编辑范围"
+    },
+    {
+      "path": "/docs/06-development/06-wemm-transformers",
+      "source": "06-development/06-wemm-transformers.md",
+      "group": "开发指南",
+      "title": "WeMM Transformers 部署"
+    },
+    {
+      "path": "/docs/07-releases/v0.9.3",
+      "source": "07-releases/v0.9.3.md",
+      "group": "版本发布",
+      "title": "v0.9.3 版本说明"
+    },
+    {
+      "path": "/docs/07-releases/v0.9.1",
+      "source": "07-releases/v0.9.1.md",
+      "group": "版本发布",
+      "title": "v0.9.1 版本说明"
+    },
+    {
+      "path": "/docs/07-releases/v0.9.0",
+      "source": "07-releases/v0.9.0.md",
+      "group": "版本发布",
+      "title": "v0.9.0 版本说明"
+    },
+    {
+      "path": "/docs/07-releases/v0.8.3",
+      "source": "07-releases/v0.8.3.md",
+      "group": "版本发布",
+      "title": "v0.8.3 版本说明"
+    },
+    {
+      "path": "/docs/07-releases/v0.8.2",
+      "source": "07-releases/v0.8.2.md",
+      "group": "版本发布",
+      "title": "v0.8.2 版本说明"
+    },
+    {
+      "path": "/docs/07-releases/v0.8.0",
+      "source": "07-releases/v0.8.0.md",
+      "group": "版本发布",
+      "title": "v0.8.0 版本说明"
+    }
+  ],
+  "sampleCandidates": [
+    {
+      "path": "/docs/sample-data/01-产品手册-智能家居中控",
+      "source": "sample-data/01-产品手册-智能家居中控.md",
+      "group": "样例候选，未入侧栏",
+      "title": "智能家居中控 Pro 产品手册"
+    },
+    {
+      "path": "/docs/sample-data/02-会议纪要-Q1产品规划",
+      "source": "sample-data/02-会议纪要-Q1产品规划.md",
+      "group": "样例候选，未入侧栏",
+      "title": "产品会议纪要 · 2024 Q1 规划"
+    },
+    {
+      "path": "/docs/sample-data/03-员工手册-报销与休假",
+      "source": "sample-data/03-员工手册-报销与休假.md",
+      "group": "样例候选，未入侧栏",
+      "title": "员工手册（节选）· 报销与休假"
+    },
+    {
+      "path": "/docs/sample-data/04-技术方案-售后知识库POC",
+      "source": "sample-data/04-技术方案-售后知识库POC.md",
+      "group": "样例候选，未入侧栏",
+      "title": "技术方案 · 售后知识库 POC"
+    }
+  ],
+  "errorPages": [
+    "/404.html",
+    "/docs/404.html"
+  ]
+}

@@ -1,0 +1,2 @@
+1dbcf33cfee8265a608fc217b0b3d5ddaf8bbbe97f5edf764910a640841e329b  star-ai-know-v1-05-reference-oss.zip
+77d69680342ed3423fc987bd948ca69fd7ec8a46df5b56c3540d40f2bbba80f6  star-ai-know-v1-upstream.zip

@@ -1,0 +1,2980 @@
+{
+  "scope": "website-docs 源码，线上部署未核验",
+  "styles": {
+    "shared/brand.css": {
+      "media": [
+        "(max-width: 480px) "
+      ],
+      "declarations": [
+        {
+          "line": 4,
+          "css": "--wk-ink: #101f38;"
+        },
+        {
+          "line": 5,
+          "css": "--wk-ink-deep: #0a1526;"
+        },
+        {
+          "line": 6,
+          "css": "--wk-ink-soft: #40536f;"
+        },
+        {
+          "line": 7,
+          "css": "--wk-ink-mute: #6d7d94;"
+        },
+        {
+          "line": 8,
+          "css": "--wk-gold: #b8863b;"
+        },
+        {
+          "line": 9,
+          "css": "--wk-gold-light: #d9a94f;"
+        },
+        {
+          "line": 10,
+          "css": "--wk-paper: #fdfcfa;"
+        },
+        {
+          "line": 11,
+          "css": "--wk-paper-2: #f5f3ee;"
+        },
+        {
+          "line": 12,
+          "css": "--wk-paper-3: #edeae2;"
+        },
+        {
+          "line": 13,
+          "css": "--wk-rule: rgba(16, 31, 56, .12);"
+        },
+        {
+          "line": 14,
+          "css": "--wk-rule-soft: rgba(16, 31, 56, .07);"
+        },
+        {
+          "line": 15,
+          "css": "--wk-surface: #fff;"
+        },
+        {
+          "line": 16,
+          "css": "--wk-header: rgba(253, 252, 250, .96);"
+        },
+        {
+          "line": 17,
+          "css": "--wk-button-hover: #24395a;"
+        },
+        {
+          "line": 18,
+          "css": "--wk-accent-text: #886025;"
+        },
+        {
+          "line": 19,
+          "css": "--wk-accent-border: #dfd1b9;"
+        },
+        {
+          "line": 20,
+          "css": "--wk-logo-ground: #fff;"
+        },
+        {
+          "line": 21,
+          "css": "--wk-font-sans: \"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"HarmonyOS Sans SC\", \"Source Han Sans SC\", \"Noto Sans CJK SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif;"
+        },
+        {
+          "line": 22,
+          "css": "--wk-font-serif: \"Iowan Old Style\", \"Palatino Linotype\", Palatino, \"Book Antiqua\", Georgia, \"Songti SC\", \"Source Han Serif SC\", \"Noto Serif CJK SC\", \"STSong\", serif;"
+        },
+        {
+          "line": 23,
+          "css": "--wk-font-mono: \"JetBrains Mono\", ui-monospace, SFMono-Regular, \"SF Mono\", Menlo, Consolas, \"Liberation Mono\", monospace;"
+        },
+        {
+          "line": 27,
+          "css": "--wk-ink: #e6ecf5;"
+        },
+        {
+          "line": 28,
+          "css": "--wk-ink-soft: #a9b6c9;"
+        },
+        {
+          "line": 29,
+          "css": "--wk-ink-mute: #9aaac0;"
+        },
+        {
+          "line": 30,
+          "css": "--wk-gold: #d9a94f;"
+        },
+        {
+          "line": 31,
+          "css": "--wk-gold-light: #e8c176;"
+        },
+        {
+          "line": 32,
+          "css": "--wk-paper: #0b1220;"
+        },
+        {
+          "line": 33,
+          "css": "--wk-paper-2: #101a2b;"
+        },
+        {
+          "line": 34,
+          "css": "--wk-paper-3: #16233a;"
+        },
+        {
+          "line": 35,
+          "css": "--wk-rule: rgba(190, 208, 232, .14);"
+        },
+        {
+          "line": 36,
+          "css": "--wk-rule-soft: rgba(190, 208, 232, .08);"
+        },
+        {
+          "line": 37,
+          "css": "--wk-surface: #101a2b;"
+        },
+        {
+          "line": 38,
+          "css": "--wk-header: rgba(11, 18, 32, .96);"
+        },
+        {
+          "line": 39,
+          "css": "--wk-button-hover: #c3d0e2;"
+        },
+        {
+          "line": 40,
+          "css": "--wk-accent-text: #e8c176;"
+        },
+        {
+          "line": 41,
+          "css": "--wk-accent-border: #685638;"
+        }
+      ]
+    },
+    "shared/header.css": {
+      "media": [
+        "(max-width: 1100px) ",
+        "(max-width: 480px) ",
+        "(max-width: 800px) "
+      ],
+      "declarations": [
+        {
+          "line": 9,
+          "css": ".wk-navigation a { min-height: 44px; display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 400; color: var(--wk-ink-soft); transition: color .2s; }"
+        },
+        {
+          "line": 13,
+          "css": ".wk-new-label { font-size: 12px; font-weight: 650; color: var(--wk-accent-text); letter-spacing: .03em; border: 1px solid var(--wk-accent-border); padding: 0 4px; line-height: 1.6; }"
+        },
+        {
+          "line": 14,
+          "css": ".wk-header-github { font-size: 14px; display: flex; align-items: center; gap: 9px; color: var(--wk-ink); padding-left: 28px; border-left: 1px solid var(--wk-rule); min-height: 30px; }"
+        },
+        {
+          "line": 17,
+          "css": ".wk-header .wk-theme-toggle { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 40px; height: 40px; border: 1px solid var(--wk-rule); border-radius: 20px; background: var(--wk-paper-2); color: var(--wk-ink-soft); }"
+        },
+        {
+          "line": 22,
+          "css": ".wk-nav-caret svg { width: 14px; height: 14px; transition: transform .2s; }"
+        },
+        {
+          "line": 27,
+          "css": ".wk-nav-dropdown { display: none; position: absolute; z-index: 5; top: calc(100% + 6px); right: 0; min-width: 128px; padding: 6px 0; background: var(--wk-surface); border: 1px solid var(--wk-rule); box-shadow: 0 8px 24px rgba(16, 31, 56, .06); flex-direction: column; }"
+        },
+        {
+          "line": 33,
+          "css": "html.dark .wk-nav-dropdown { box-shadow: 0 8px 24px rgba(0, 0, 0, .35); }"
+        },
+        {
+          "line": 40,
+          "css": ".wk-navigation a { font-size: 13px; }"
+        },
+        {
+          "line": 50,
+          "css": ".wk-navigation.is-open { display: flex; position: absolute; left: 0; top: 63px; max-height: calc(100dvh - 64px); overflow-y: auto; right: 0; padding: 20px 32px 26px; background: var(--wk-paper); border-bottom: 1px solid var(--wk-rule); flex-direction: column; align-items: stretch; gap: 4px; box-shadow: 0 15px 20px #101f380a; }"
+        },
+        {
+          "line": 51,
+          "css": ".wk-navigation a { font-size: 16px; }"
+        },
+        {
+          "line": 55,
+          "css": ".wk-nav-dropdown { display: flex; position: static; min-width: 0; padding: 0 0 4px 18px; border: 0; box-shadow: none; background: transparent; }"
+        },
+        {
+          "line": 57,
+          "css": ".wk-nav-dropdown a { min-height: 40px; padding: 0; font-size: 15px; }"
+        }
+      ]
+    },
+    "homepage/app/adopters.module.css": {
+      "media": [
+        "(hover: hover) ",
+        "(max-width: 700px) ",
+        "(prefers-reduced-motion: reduce) "
+      ],
+      "declarations": [
+        {
+          "line": 4,
+          "css": ".heading h2 { margin: 0; color: var(--wk-ink); font-family: var(--wk-font-serif); font-size: clamp(24px, 2.2vw, 32px); font-weight: 600; line-height: 1.35; letter-spacing: -.025em; }"
+        },
+        {
+          "line": 5,
+          "css": ".join { display: inline-flex; align-items: center; gap: 8px; color: var(--wk-ink-soft); font-size: 13px; }"
+        },
+        {
+          "line": 9,
+          "css": ".track { display: flex; width: max-content; animation: drift 60s linear infinite; }"
+        },
+        {
+          "line": 12,
+          "css": ".logo { display: flex; align-items: center; justify-content: center; width: max-content; min-width: 136px; height: 64px; padding: 8px 16px; text-align: center; background: var(--wk-logo-ground); border: 1px solid rgba(16, 31, 56, .12); border-radius: 4px; }"
+        },
+        {
+          "line": 13,
+          "css": ".logoMark { display: flex; flex-shrink: 0; align-items: center; justify-content: center; height: 46px; max-width: 224px; padding: 2px; overflow: hidden; border-radius: 3px; }"
+        },
+        {
+          "line": 17,
+          "css": ".logoName { color: var(--wk-ink-deep); font-size: 14px; font-weight: 600; line-height: 1.4; white-space: nowrap; }"
+        },
+        {
+          "line": 20,
+          "css": "@keyframes drift { to { transform: translateX(-50%); } }"
+        },
+        {
+          "line": 21,
+          "css": ".details { position: absolute; z-index: 2; top: calc(100% + 4px); width: min(340px, 100%); padding: 16px; overflow: hidden; border: 1px solid var(--wk-rule); border-radius: 8px; background: var(--wk-surface); box-shadow: 0 10px 28px -8px #07101f44; }"
+        },
+        {
+          "line": 22,
+          "css": ".details h3 { display: flex; align-items: center; gap: 8px; margin: 0; color: var(--wk-ink); font-size: 18px; font-weight: 650; line-height: 1.4; letter-spacing: -.02em; }"
+        },
+        {
+          "line": 23,
+          "css": ".detailLink { display: inline-flex; flex-shrink: 0; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 4px; color: var(--wk-ink-soft); }"
+        },
+        {
+          "line": 27,
+          "css": ".description { margin: 0; color: var(--wk-ink-soft); font-size: 13px; line-height: 1.65; }"
+        },
+        {
+          "line": 29,
+          "css": ".tags li { padding: 3px 8px; background: color-mix(in srgb, var(--wk-gold) 10%, transparent); border-radius: 4px; color: var(--wk-accent-text); font-size: 12px; line-height: 1.5; }"
+        },
+        {
+          "line": 31,
+          "css": ":global(.dark) .details { background: var(--wk-paper-3); box-shadow: 0 12px 32px -8px #0009; }"
+        },
+        {
+          "line": 34,
+          "css": ".showcase[data-manual=\"true\"] .track { animation: none; }"
+        },
+        {
+          "line": 43,
+          "css": ".logoName { font-size: 13px; }"
+        },
+        {
+          "line": 44,
+          "css": ".heading h2 { font-size: 24px; }"
+        },
+        {
+          "line": 48,
+          "css": ".track { animation: none; }"
+        }
+      ]
+    },
+    "homepage/app/model-leaderboard.css": {
+      "media": [
+        "(max-width: 1100px) ",
+        "(max-width: 760px) "
+      ],
+      "declarations": [
+        {
+          "line": 6,
+          "css": "font-size: 16px;"
+        },
+        {
+          "line": 17,
+          "css": "font-size: .86em;"
+        },
+        {
+          "line": 20,
+          "css": "border-radius: 3px;"
+        },
+        {
+          "line": 59,
+          "css": "border-radius: 2px;"
+        },
+        {
+          "line": 62,
+          "css": "font-size: 11.5px;"
+        },
+        {
+          "line": 70,
+          "css": "border-radius: 50%;"
+        },
+        {
+          "line": 77,
+          "css": "font-size: clamp(34px, 4.2vw, 52px);"
+        },
+        {
+          "line": 93,
+          "css": "font-size: clamp(16px, 1.2vw, 18px);"
+        },
+        {
+          "line": 100,
+          "css": "grid-template-columns: repeat(auto-fit, minmax(168px, 1fr));"
+        },
+        {
+          "line": 122,
+          "css": "font-size: 26px;"
+        },
+        {
+          "line": 130,
+          "css": "font-size: 12.5px;"
+        },
+        {
+          "line": 136,
+          "css": "font-size: 13px;"
+        },
+        {
+          "line": 155,
+          "css": "font-size: 12px;"
+        },
+        {
+          "line": 163,
+          "css": "font-size: clamp(26px, 2.4vw, 36px);"
+        },
+        {
+          "line": 171,
+          "css": "font-size: 14px;"
+        },
+        {
+          "line": 183,
+          "css": "border-radius: 5px;"
+        },
+        {
+          "line": 203,
+          "css": "font-size: 17px;"
+        },
+        {
+          "line": 208,
+          "css": "font-size: 12px;"
+        },
+        {
+          "line": 212,
+          "css": "border-radius: 3px;"
+        },
+        {
+          "line": 230,
+          "css": "--card-pad: 24px;"
+        },
+        {
+          "line": 246,
+          "css": "font-size: 14.5px;"
+        },
+        {
+          "line": 253,
+          "css": "transition: color .15s, border-color .15s;"
+        },
+        {
+          "line": 294,
+          "css": "font-size: 14px;"
+        },
+        {
+          "line": 301,
+          "css": "font-size: 12px;"
+        },
+        {
+          "line": 343,
+          "css": "font-size: 13px;"
+        },
+        {
+          "line": 361,
+          "css": "font-size: 12.5px;"
+        },
+        {
+          "line": 365,
+          "css": "border-radius: 3px;"
+        },
+        {
+          "line": 392,
+          "css": "border-radius: 2px;"
+        },
+        {
+          "line": 406,
+          "css": "grid-template-columns: 1fr;"
+        },
+        {
+          "line": 425,
+          "css": "font-size: 14px;"
+        },
+        {
+          "line": 432,
+          "css": "font-size: 13px;"
+        },
+        {
+          "line": 450,
+          "css": "grid-template-columns: 1fr;"
+        },
+        {
+          "line": 457,
+          "css": "grid-template-columns: 108px minmax(0, 1fr);"
+        },
+        {
+          "line": 470,
+          "css": "font-size: 13px;"
+        },
+        {
+          "line": 481,
+          "css": "font-size: 14px;"
+        },
+        {
+          "line": 510,
+          "css": "border-radius: 3px;"
+        },
+        {
+          "line": 513,
+          "css": "font-size: 13px;"
+        },
+        {
+          "line": 519,
+          "css": "font-size: 13px;"
+        },
+        {
+          "line": 533,
+          "css": "grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));"
+        },
+        {
+          "line": 542,
+          "css": "border-radius: 4px;"
+        },
+        {
+          "line": 548,
+          "css": "font-size: 13px;"
+        },
+        {
+          "line": 556,
+          "css": "font-size: 14px;"
+        },
+        {
+          "line": 570,
+          "css": "border-radius: 4px;"
+        },
+        {
+          "line": 574,
+          "css": "font-size: 15px;"
+        },
+        {
+          "line": 588,
+          "css": "font-size: 13.5px;"
+        },
+        {
+          "line": 613,
+          "css": "border-radius: 0 4px 4px 0;"
+        },
+        {
+          "line": 615,
+          "css": "font-size: 14px;"
+        },
+        {
+          "line": 665,
+          "css": "font-size: 13px;"
+        },
+        {
+          "line": 692,
+          "css": "font-size: 30px;"
+        },
+        {
+          "line": 696,
+          "css": "--card-pad: 16px;"
+        },
+        {
+          "line": 717,
+          "css": "font-size: 12px;"
+        },
+        {
+          "line": 721,
+          "css": "grid-template-columns: 1fr;"
+        }
+      ]
+    },
+    "homepage/app/home.module.css": {
+      "media": [
+        "(max-width: 1100px) ",
+        "(max-width: 480px) ",
+        "(max-width: 700px) ",
+        "(max-width: 800px) ",
+        "(min-width: 1800px) ",
+        "(prefers-reduced-motion: reduce) "
+      ],
+      "declarations": [
+        {
+          "line": 2,
+          "css": "--ink: var(--wk-ink);"
+        },
+        {
+          "line": 3,
+          "css": "--soft: var(--wk-ink-soft);"
+        },
+        {
+          "line": 4,
+          "css": "--mute: var(--wk-ink-mute);"
+        },
+        {
+          "line": 5,
+          "css": "--gold: var(--wk-gold);"
+        },
+        {
+          "line": 6,
+          "css": "--paper: var(--wk-paper);"
+        },
+        {
+          "line": 7,
+          "css": "--paper2: var(--wk-paper-2);"
+        },
+        {
+          "line": 8,
+          "css": "--rule: var(--wk-rule);"
+        },
+        {
+          "line": 9,
+          "css": "--serif: var(--wk-font-serif);"
+        },
+        {
+          "line": 12,
+          "css": "font-size: 16px;"
+        },
+        {
+          "line": 23,
+          "css": ".releaseLink { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 13px; color: var(--soft); font-size: 14px; }"
+        },
+        {
+          "line": 24,
+          "css": ".releaseLink > span { border: 1px solid var(--wk-accent-border); padding: 3px 10px; color: var(--wk-accent-text); font-family: ui-monospace, monospace; font-size: 12px; }"
+        },
+        {
+          "line": 25,
+          "css": ".releaseLink svg { width: 17px; height: 17px; transition: transform .2s; }"
+        },
+        {
+          "line": 27,
+          "css": ".heroGrid { display: grid; grid-template-columns: 1.2fr 1fr; align-items: end; gap: 6vw; margin: 28px 0 50px; }"
+        },
+        {
+          "line": 28,
+          "css": ".hero h1 { font-family: var(--serif); font-size: clamp(42px, 4.5vw, 80px); font-weight: 500; line-height: 1.17; letter-spacing: -.045em; margin: 0; }"
+        },
+        {
+          "line": 31,
+          "css": ".eyebrow { font-family: ui-monospace, \"SF Mono\", monospace; color: var(--gold); font-size: 12px; letter-spacing: .14em; font-weight: 500; margin: 0 0 20px; }"
+        },
+        {
+          "line": 36,
+          "css": ".heroDescription { font-size: clamp(16px, 1.32vw, 21px); line-height: 1.85; color: var(--soft); margin: 0; max-width: 550px; }"
+        },
+        {
+          "line": 38,
+          "css": ".primary, .secondary { display: inline-flex; align-items: center; justify-content: center; gap: 28px; font-size: 15px; font-weight: 550; min-height: 49px; padding: 12px 23px; border: 1px solid var(--ink); border-radius: 3px; transition: background .2s, color .2s, transform .2s; }"
+        },
+        {
+          "line": 44,
+          "css": ".heroNote { color: var(--mute); font-size: 13px; margin: 19px 0 0; letter-spacing: .02em; }"
+        },
+        {
+          "line": 45,
+          "css": ".videoFigure { margin: 0; border: 1px solid var(--rule); border-radius: 7px; overflow: hidden; box-shadow: 0 22px 55px -35px rgba(16, 31, 56, .28); background: var(--wk-surface); }"
+        },
+        {
+          "line": 47,
+          "css": ".videoChoices > button { min-height: 32px; padding: 5px 12px; border: 1px solid transparent; border-radius: 4px; background: transparent; color: var(--soft); font: inherit; font-size: 13px; line-height: 1.5; white-space: nowrap; transition: background .2s, border-color .2s; }"
+        },
+        {
+          "line": 55,
+          "css": ".videoCover { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; background: linear-gradient(180deg, rgba(18,22,26,.24), rgba(18,22,26,.6)); transition: background .2s; }"
+        },
+        {
+          "line": 56,
+          "css": ".playCircle { width: 82px; height: 82px; display: flex; align-items: center; justify-content: center; background: #fdfcfa; color: #101f38; border-radius: 50%; box-shadow: 0 4px 24px #0002; transition: transform .2s; }"
+        },
+        {
+          "line": 59,
+          "css": ".videoCoverHint { font-size: 12px; margin-top: 14px; color: #eee8dc; }"
+        },
+        {
+          "line": 63,
+          "css": ".videoCaption { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 14px 22px; font-size: 13px; color: var(--soft); }"
+        },
+        {
+          "line": 66,
+          "css": ".trustBar { display: flex; justify-content: center; align-items: center; gap: 7vw; padding: 30px 0; font-size: 13px; color: var(--soft); border-bottom: 1px solid var(--rule); }"
+        },
+        {
+          "line": 71,
+          "css": ".sectionHeading h2, .closing h2 { font-family: var(--serif); font-size: clamp(32px, 3.1vw, 50px); font-weight: 500; line-height: 1.35; letter-spacing: -.03em; margin: 0; }"
+        },
+        {
+          "line": 72,
+          "css": ".sectionHeading > p { font-size: 16px; color: var(--soft); line-height: 1.9; margin: 0 0 3px; }"
+        },
+        {
+          "line": 73,
+          "css": ".modeGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--rule); }"
+        },
+        {
+          "line": 80,
+          "css": ".modeTop > span { font-family: ui-monospace, monospace; font-size: 12px; letter-spacing: .11em; color: var(--gold); }"
+        },
+        {
+          "line": 81,
+          "css": ".mode h3 { font-size: clamp(20px, 1.7vw, 26px); font-weight: 550; line-height: 1.5; margin: 0 0 15px; }"
+        },
+        {
+          "line": 82,
+          "css": ".mode > p { font-size: 16px; line-height: 1.85; color: var(--soft); margin: 0 0 23px; }"
+        },
+        {
+          "line": 84,
+          "css": ".tags li { color: var(--soft); background: var(--paper2); padding: 3px 9px; font-size: 12px; border-radius: 2px; }"
+        },
+        {
+          "line": 85,
+          "css": ".textLink { display: inline-flex; gap: 10px; align-items: center; color: var(--ink); font-size: 14px; min-height: 32px; width: fit-content; }"
+        },
+        {
+          "line": 86,
+          "css": ".textLink svg { width: 17px; height: 17px; transition: transform .2s; }"
+        },
+        {
+          "line": 90,
+          "css": ".shotPlaceholder > span { font-size: 15px; color: var(--soft); }"
+        },
+        {
+          "line": 91,
+          "css": ".shotPlaceholder > code { font-size: 12px; word-break: break-all; }"
+        },
+        {
+          "line": 93,
+          "css": ".mcpEntry h4 { font-size: 16px; font-weight: 550; margin: 0 0 10px; }"
+        },
+        {
+          "line": 94,
+          "css": ".mcpEntry p { font-size: 14px; line-height: 1.85; color: var(--soft); margin: 0 0 12px; }"
+        },
+        {
+          "line": 97,
+          "css": ".artifactFigure { margin: 0; min-width: 0; background: var(--paper); border: 1px solid var(--rule); border-radius: 5px; box-shadow: 0 18px 45px -35px #101f3844; overflow: hidden; }"
+        },
+        {
+          "line": 98,
+          "css": ".artifactHeading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 16px 20px; font-size: 13px; border-bottom: 1px solid var(--rule); }"
+        },
+        {
+          "line": 100,
+          "css": ".artifactHeading > span:last-child { font-family: ui-monospace, monospace; letter-spacing: .07em; font-size: 12px; color: var(--mute); }"
+        },
+        {
+          "line": 103,
+          "css": ".artifactFigure figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 14px 20px; font-size: 12px; color: var(--soft); border-top: 1px solid var(--rule); }"
+        },
+        {
+          "line": 105,
+          "css": ".releaseExtras { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; padding-top: 29px; margin-top: 48px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--soft); }"
+        },
+        {
+          "line": 111,
+          "css": ".showcase { display: grid; grid-template-columns: minmax(280px, 360px) minmax(0, 1fr); gap: 48px; align-items: start; }"
+        },
+        {
+          "line": 114,
+          "css": ".showcaseItem::before { content: \"\"; position: absolute; left: 0; top: 20px; bottom: 22px; width: 2px; background: transparent; transition: background .25s; }"
+        },
+        {
+          "line": 119,
+          "css": ".showcaseName { display: inline-flex; align-items: center; gap: 8px; color: var(--mute); font-size: 12px; letter-spacing: .06em; }"
+        },
+        {
+          "line": 121,
+          "css": ".showcaseTitle { color: var(--soft); font-size: 19px; font-weight: 550; line-height: 1.5; transition: color .2s; }"
+        },
+        {
+          "line": 126,
+          "css": ".showcaseDetail p { margin: 0; color: var(--mute); font-size: 15px; line-height: 1.85; transition: color .25s; }"
+        },
+        {
+          "line": 128,
+          "css": ".showcaseFigure { box-shadow: none; }"
+        },
+        {
+          "line": 130,
+          "css": ".showcaseFigure .artifactHeading .textLink { font-size: 12px; min-height: 24px; color: var(--soft); }"
+        },
+        {
+          "line": 132,
+          "css": ".showcase { grid-template-columns: 1fr; gap: 24px; }"
+        },
+        {
+          "line": 133,
+          "css": ".showcaseTitle { font-size: 18px; }"
+        },
+        {
+          "line": 139,
+          "css": ".viewChips button { position: relative; display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 0 12px; overflow: hidden; border: 1px solid var(--rule); border-radius: 999px; color: var(--soft); background: var(--paper); font-size: 13px; cursor: pointer; transition: color .2s, border-color .2s; }"
+        },
+        {
+          "line": 145,
+          "css": ".tabProgress { position: absolute; left: 0; bottom: 0; width: 100%; height: 2px; background: var(--gold); transform-origin: left; animation: tabProgress var(--step-ms, 4s) linear forwards; animation-play-state: paused; }"
+        },
+        {
+          "line": 147,
+          "css": "@keyframes tabProgress { from { transform: scaleX(0); } to { transform: scaleX(1); } }"
+        },
+        {
+          "line": 148,
+          "css": "@media (prefers-reduced-motion: reduce) { .tabProgress { animation: none; } }"
+        },
+        {
+          "line": 150,
+          "css": ".shotLayer { grid-area: 1 / 1; opacity: 0; pointer-events: none; transition: opacity .45s ease; }"
+        },
+        {
+          "line": 152,
+          "css": "@media (prefers-reduced-motion: reduce) { .shotLayer { transition: none; } }"
+        },
+        {
+          "line": 153,
+          "css": ".pendingLabel { color: var(--mute); font-size: 12px; }"
+        },
+        {
+          "line": 155,
+          "css": ".externalLink img { display: block; width: 20px; height: 20px; border-radius: 5px; }"
+        },
+        {
+          "line": 158,
+          "css": ".ecosystem { display: grid; grid-template-columns: 1fr .85fr 1fr; gap: 48px; padding: 38px 0 46px; border-block: 1px solid var(--rule); }"
+        },
+        {
+          "line": 160,
+          "css": ".ecosystemColumn h3 { font-size: 23px; font-weight: 550; margin: 18px 0 7px; }"
+        },
+        {
+          "line": 161,
+          "css": ".ecosystemColumn > p { color: var(--soft); font-size: 15px; margin: 0 0 20px; }"
+        },
+        {
+          "line": 163,
+          "css": ".integrations span { display: inline-flex; align-items: center; gap: 8px; padding: 8px 11px; border: 1px solid var(--rule); font-size: 13px; background: var(--wk-surface); border-radius: 3px; }"
+        },
+        {
+          "line": 166,
+          "css": ".ecosystemCore > strong { font-size: 28px; margin-top: 10px; font-weight: 550; letter-spacing: -.03em; }"
+        },
+        {
+          "line": 167,
+          "css": ".ecosystemCore > span:not(:global(.wk-logo)) { font-size: 14px; color: var(--soft); }"
+        },
+        {
+          "line": 168,
+          "css": ".ecosystemCore > div { font-size: 12px; color: var(--gold); margin-top: 18px; }"
+        },
+        {
+          "line": 170,
+          "css": ".models > span { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-basis: 100%; color: var(--mute); font-size: 13px; }"
+        },
+        {
+          "line": 171,
+          "css": ".models > span .textLink { font-size: 13px; }"
+        },
+        {
+          "line": 172,
+          "css": ".models > p { display: inline-flex; align-items: center; gap: 9px; font-size: 16px; color: var(--soft); font-weight: 550; margin: 0; }"
+        },
+        {
+          "line": 175,
+          "css": ".enterpriseGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 50px; border-top: 1px solid var(--rule); padding-top: 37px; }"
+        },
+        {
+          "line": 177,
+          "css": ".enterpriseGrid h3 { margin: 22px 0 12px; font-size: 22px; font-weight: 550; }"
+        },
+        {
+          "line": 178,
+          "css": ".enterpriseGrid p { margin: 0; color: var(--soft); font-size: 16px; line-height: 1.9; }"
+        },
+        {
+          "line": 180,
+          "css": ".closing h2 { font-size: clamp(30px, 2.8vw, 43px); }"
+        },
+        {
+          "line": 181,
+          "css": ".startGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }"
+        },
+        {
+          "line": 182,
+          "css": ".startCard { display: flex; flex-direction: column; align-items: flex-start; padding: 30px; border: 1px solid var(--rule); border-radius: 5px; background: var(--paper); }"
+        },
+        {
+          "line": 183,
+          "css": ".startLabel { display: flex; align-items: center; gap: 14px; min-height: 34px; color: var(--soft); font-size: 13px; }"
+        },
+        {
+          "line": 186,
+          "css": ".startCard h3 { margin: 24px 0 12px; font-size: clamp(19px, 1.6vw, 24px); font-weight: 600; }"
+        },
+        {
+          "line": 187,
+          "css": ".startCard p { margin: 0 0 28px; color: var(--soft); font-size: 15px; line-height: 1.9; }"
+        },
+        {
+          "line": 190,
+          "css": ".footer > p { color: var(--mute); font-size: 12px; margin: 0; }"
+        },
+        {
+          "line": 192,
+          "css": ".footer nav a { display: flex; align-items: center; gap: 4px; min-height: 44px; color: var(--soft); font-size: 13px; }"
+        },
+        {
+          "line": 196,
+          "css": ".heroGrid { gap: 32px; grid-template-columns: 1.1fr 1fr; }"
+        },
+        {
+          "line": 197,
+          "css": ".hero h1 { font-size: clamp(36px, 4.2vw, 48px); }"
+        },
+        {
+          "line": 198,
+          "css": ".heroDescription { font-size: 16px; }"
+        },
+        {
+          "line": 201,
+          "css": ".sectionHeading > p { max-width: 370px; font-size: 15px; }"
+        },
+        {
+          "line": 203,
+          "css": ".mode h3 { font-size: 20px; }"
+        },
+        {
+          "line": 204,
+          "css": ".ecosystem { gap: 28px; grid-template-columns: 1fr .7fr 1fr; }"
+        },
+        {
+          "line": 207,
+          "css": ".navigationOpen { display: flex; position: absolute; left: 0; top: 72px; right: 0; padding: 20px 32px 26px; background: var(--paper); border-bottom: 1px solid var(--rule); flex-direction: column; align-items: stretch; gap: 4px; box-shadow: 0 15px 20px #101f380a; }"
+        },
+        {
+          "line": 208,
+          "css": ".navigationOpen a { font-size: 16px; }"
+        },
+        {
+          "line": 210,
+          "css": ".heroGrid { align-items: start; grid-template-columns: 1fr; gap: 28px; margin-top: 26px; margin-bottom: 35px; }"
+        },
+        {
+          "line": 211,
+          "css": ".hero h1 { font-size: clamp(38px, 6.2vw, 68px); }"
+        },
+        {
+          "line": 217,
+          "css": ".videoCaption a { font-size: 12px; }"
+        },
+        {
+          "line": 221,
+          "css": ".modeGrid { grid-template-columns: 1fr; }"
+        },
+        {
+          "line": 225,
+          "css": ".mode h3 { font-size: 24px; }"
+        },
+        {
+          "line": 232,
+          "css": ".ecosystem { grid-template-columns: 1fr 1fr; gap: 32px; }"
+        },
+        {
+          "line": 234,
+          "css": ".ecosystemColumn h3 { font-size: 22px; }"
+        },
+        {
+          "line": 236,
+          "css": ".enterpriseGrid { grid-template-columns: 1fr; gap: 32px; }"
+        },
+        {
+          "line": 239,
+          "css": ".startGrid { grid-template-columns: 1fr; gap: 16px; }"
+        },
+        {
+          "line": 247,
+          "css": ".wiki .sectionHeading h2 { font-size: 28px; }"
+        },
+        {
+          "line": 249,
+          "css": ".hero h1 { font-size: clamp(28px, 7.9vw, 38px); }"
+        },
+        {
+          "line": 250,
+          "css": ".releaseLink { font-size: 12px; gap: 8px; }"
+        },
+        {
+          "line": 252,
+          "css": ".videoChoices > button { padding-inline: 9px; font-size: 12px; }"
+        },
+        {
+          "line": 257,
+          "css": ".trustBar { font-size: 12px; gap: 13px; }"
+        },
+        {
+          "line": 260,
+          "css": ".sectionHeading h2 { font-size: 32px; }"
+        },
+        {
+          "line": 261,
+          "css": ".eyebrow { font-size: 12px; letter-spacing: .09em; margin-bottom: 15px; }"
+        },
+        {
+          "line": 262,
+          "css": ".ecosystem { grid-template-columns: 1fr; padding-top: 28px; }"
+        },
+        {
+          "line": 267,
+          "css": ".models > p { font-size: 15px; }"
+        },
+        {
+          "line": 269,
+          "css": ".artifactHeading > span:last-child { font-size: 12px; }"
+        },
+        {
+          "line": 271,
+          "css": ".closing h2 { font-size: 30px; }"
+        },
+        {
+          "line": 272,
+          "css": ".footer > p { font-size: 12px; }"
+        },
+        {
+          "line": 275,
+          "css": ":global(.dark) .integrations img, :global(.dark) .models img { background: var(--wk-logo-ground); padding: 2px; border-radius: 3px; }"
+        },
+        {
+          "line": 283,
+          "css": ".showcaseCompact { grid-template-columns: minmax(260px, 320px) minmax(0, 1fr); gap: 32px; }"
+        },
+        {
+          "line": 286,
+          "css": ".showcaseCompact .showcaseTitle { font-size: 16px; }"
+        },
+        {
+          "line": 288,
+          "css": ".showcaseCompact .showcaseDetail p { font-size: 14px; line-height: 1.7; }"
+        },
+        {
+          "line": 293,
+          "css": ".showcaseCompact { grid-template-columns: minmax(220px, 280px) minmax(0, 1fr); gap: 24px; }"
+        },
+        {
+          "line": 296,
+          "css": ".showcaseCompact { grid-template-columns: minmax(0, 1fr); }"
+        }
+      ]
+    },
+    "homepage/app/globals.css": {
+      "media": [
+        "(prefers-reduced-motion: reduce) "
+      ],
+      "declarations": [
+        {
+          "line": 13,
+          "css": "@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }"
+        }
+      ]
+    },
+    ".vitepress/theme/style.css": {
+      "media": [
+        "(max-width: 640px) ",
+        "(max-width: 800px) ",
+        "(max-width: 959px) ",
+        "(min-width: 1280px) ",
+        "(min-width: 1440px) ",
+        "(min-width: 801px) and (max-width: 1280px) ",
+        "(min-width: 960px) ",
+        "(min-width: 960px) and (max-width: 1279px) "
+      ],
+      "declarations": [
+        {
+          "line": 13,
+          "css": "--vp-font-family-base: var(--wk-font-sans);"
+        },
+        {
+          "line": 14,
+          "css": "--vp-font-family-mono: var(--wk-font-mono);"
+        },
+        {
+          "line": 16,
+          "css": "--vp-c-brand-1: var(--wk-ink);"
+        },
+        {
+          "line": 17,
+          "css": "--vp-c-brand-2: #24395a;"
+        },
+        {
+          "line": 18,
+          "css": "--vp-c-brand-3: var(--wk-gold);"
+        },
+        {
+          "line": 19,
+          "css": "--vp-c-brand-soft: rgba(184, 134, 59, 0.14);"
+        },
+        {
+          "line": 21,
+          "css": "--vp-c-bg: var(--wk-paper);"
+        },
+        {
+          "line": 22,
+          "css": "--vp-c-bg-alt: var(--wk-paper-2);"
+        },
+        {
+          "line": 23,
+          "css": "--vp-c-bg-soft: var(--wk-paper-2);"
+        },
+        {
+          "line": 24,
+          "css": "--vp-c-bg-elv: #ffffff;"
+        },
+        {
+          "line": 26,
+          "css": "--vp-c-text-1: var(--wk-ink);"
+        },
+        {
+          "line": 27,
+          "css": "--vp-c-text-2: var(--wk-ink-soft);"
+        },
+        {
+          "line": 28,
+          "css": "--vp-c-text-3: var(--wk-ink-mute);"
+        },
+        {
+          "line": 30,
+          "css": "--vp-c-divider: var(--wk-rule);"
+        },
+        {
+          "line": 31,
+          "css": "--vp-c-gutter: var(--wk-rule);"
+        },
+        {
+          "line": 32,
+          "css": "--vp-c-border: var(--wk-rule);"
+        },
+        {
+          "line": 38,
+          "css": "--vp-layout-max-width: 100vw;"
+        },
+        {
+          "line": 39,
+          "css": "--vp-nav-height: 64px;"
+        },
+        {
+          "line": 40,
+          "css": "--vp-sidebar-width: 288px;"
+        },
+        {
+          "line": 41,
+          "css": "--vp-code-block-bg: #fbf9f5;"
+        },
+        {
+          "line": 43,
+          "css": "--vp-home-hero-name-color: var(--wk-ink);"
+        },
+        {
+          "line": 44,
+          "css": "--vp-code-copy-copied-text-content: \"已复制\";"
+        },
+        {
+          "line": 49,
+          "css": "--vp-c-brand-1: #e6ecf5;"
+        },
+        {
+          "line": 50,
+          "css": "--vp-c-brand-2: #c3d0e2;"
+        },
+        {
+          "line": 51,
+          "css": "--vp-c-brand-3: var(--wk-gold);"
+        },
+        {
+          "line": 52,
+          "css": "--vp-c-bg-elv: #101a2b;"
+        },
+        {
+          "line": 53,
+          "css": "--vp-code-block-bg: #0d1626;"
+        },
+        {
+          "line": 162,
+          "css": "font-size: 11px !important;"
+        },
+        {
+          "line": 179,
+          "css": "font-size: 13.5px;"
+        },
+        {
+          "line": 182,
+          "css": "transition: color 0.2s ease;"
+        },
+        {
+          "line": 193,
+          "css": "border-radius: 5px;"
+        },
+        {
+          "line": 213,
+          "css": "border-radius: 2px;"
+        },
+        {
+          "line": 236,
+          "css": "font-size: 15.5px;"
+        },
+        {
+          "line": 251,
+          "css": "font-size: 42px;"
+        },
+        {
+          "line": 260,
+          "css": "font-size: 27px;"
+        },
+        {
+          "line": 269,
+          "css": "font-size: 18.5px;"
+        },
+        {
+          "line": 276,
+          "css": "font-size: 15.5px;"
+        },
+        {
+          "line": 303,
+          "css": "transition: border-color 0.2s ease, background-color 0.2s ease;"
+        },
+        {
+          "line": 332,
+          "css": "font-size: 14.5px;"
+        },
+        {
+          "line": 345,
+          "css": "font-size: 0.86em;"
+        },
+        {
+          "line": 349,
+          "css": "border-radius: 3px;"
+        },
+        {
+          "line": 355,
+          "css": "border-radius: 4px;"
+        },
+        {
+          "line": 366,
+          "css": "font-size: 13px;"
+        },
+        {
+          "line": 377,
+          "css": "border-radius: 2px;"
+        },
+        {
+          "line": 383,
+          "css": "transition: opacity 0.2s ease, transform 0.2s ease, border-color 0.2s ease,"
+        },
+        {
+          "line": 410,
+          "css": "border-radius: 2px;"
+        },
+        {
+          "line": 413,
+          "css": "font-size: 10.5px;"
+        },
+        {
+          "line": 421,
+          "css": "font-size: 10.5px;"
+        },
+        {
+          "line": 443,
+          "css": "font-size: 13.5px;"
+        },
+        {
+          "line": 453,
+          "css": "border-radius: 3px;"
+        },
+        {
+          "line": 458,
+          "css": "font-size: 10.5px;"
+        },
+        {
+          "line": 492,
+          "css": "border-radius: 3px;"
+        },
+        {
+          "line": 496,
+          "css": "font-size: 14px;"
+        },
+        {
+          "line": 506,
+          "css": "font-size: 10.5px;"
+        },
+        {
+          "line": 518,
+          "css": "border-radius: 4px;"
+        },
+        {
+          "line": 523,
+          "css": "transition: border-color 0.2s ease;"
+        },
+        {
+          "line": 536,
+          "css": "font-size: 10px;"
+        },
+        {
+          "line": 540,
+          "css": "transition: opacity 0.2s ease;"
+        },
+        {
+          "line": 558,
+          "css": "font-size: 10.5px;"
+        },
+        {
+          "line": 565,
+          "css": "border-radius: 3px;"
+        },
+        {
+          "line": 581,
+          "css": "font-size: 10.5px !important;"
+        },
+        {
+          "line": 588,
+          "css": "font-size: 12.8px;"
+        },
+        {
+          "line": 618,
+          "css": "font-size: 12.5px;"
+        },
+        {
+          "line": 625,
+          "css": "font-size: 11px !important;"
+        },
+        {
+          "line": 631,
+          "css": "font-size: 32px;"
+        },
+        {
+          "line": 634,
+          "css": "font-size: 23px;"
+        },
+        {
+          "line": 640,
+          "css": ":root, .hide-nav, .hide-nav .VPSidebar { --vp-nav-height: 64px; }"
+        },
+        {
+          "line": 643,
+          "css": ".wk-docs-label { margin: 0; padding: 24px 0 16px; color: var(--wk-ink-mute); font-size: 12px; letter-spacing: .08em; }"
+        },
+        {
+          "line": 645,
+          "css": ".wk-header-search .DocSearch-Button { width: 160px; height: 36px; padding: 0 10px; justify-content: space-between; border: 1px solid var(--wk-rule); border-radius: 4px; background: var(--wk-paper-2); }"
+        },
+        {
+          "line": 646,
+          "css": ".wk-header-search .DocSearch-Button-Placeholder { display: inline-block; padding: 0 8px; font-size: 12px; }"
+        },
+        {
+          "line": 662,
+          "css": "@media (max-width: 800px) { :root, .hide-nav, .hide-nav .VPSidebar { --vp-nav-height: 64px; } }"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "path": "public/favicon.ico",
+      "bytes": 5558,
+      "sha256": "bed4c794c3a4e9242c810f693a5e0d9e7a46c2e1abb615cbdde5ae4fb7c658a0",
+      "kind": "ico",
+      "dimensions": [
+        32,
+        32
+      ]
+    },
+    {
+      "path": "public/screenshots/agent-chat.png",
+      "bytes": 616430,
+      "sha256": "8cdcfe211e10a8856dc1470210010f17e59e8fd318feb98e1ffcfec009d48ce2",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/agent-collaboration.png",
+      "bytes": 519371,
+      "sha256": "803fdbdf5ab846d9fb104290a7191959dda5d0d453acafa9ebf8838cf139c788",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/agent-editor.png",
+      "bytes": 539017,
+      "sha256": "6fdf80dc8dee38ff5f2d90a47f965b6119ff84632fd74fbc7ea4943f9087c270",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/artifacts-library.png",
+      "bytes": 314081,
+      "sha256": "c9a25e657d327adec2d68748f63ea27c4f09ca196467f58cad58cabddc23e8f5",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/assistant-overview.png",
+      "bytes": 404727,
+      "sha256": "b0f51eb5261414a21befcd4d65653fadbb571407b65ae59172afc36fa3b6b6cf",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/assistant-permissions.png",
+      "bytes": 321457,
+      "sha256": "06293e0b042379715e240f5828209b2d811c6965ba188e43d5d12bfc09b7d2b7",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/assistant-release-guide.png",
+      "bytes": 515964,
+      "sha256": "5bb39be35e2aa4a8048ec463672237090ad752af4792736421015f37e2ca42df",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/automation-conversation.png",
+      "bytes": 220565,
+      "sha256": "8eaa59430b34e80af3cb5c818148dec845b9f96db43d089e259487d165f63cf9",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/automation-setup.png",
+      "bytes": 158679,
+      "sha256": "cfba2b2349a8b37db724dc0081cae8f1833a05260902e63f934d5ab2e38811e2",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/browser-connection.png",
+      "bytes": 552799,
+      "sha256": "9240735379f6d53ccebdfd7d338e76ee675dff2cd5db45d7c98f1e0767ad3643",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/chat-attachment-read.png",
+      "bytes": 677882,
+      "sha256": "a462a767cee509d9c76b9ba3dae92f0563487e2d358d734287b6bf16ad5ef46a",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/chat-history-clear.png",
+      "bytes": 109352,
+      "sha256": "b2b2f6fc1101133363b0d9dbecb51ef6b632fd0330f92a6bece1fc1c3dbc3f1b",
+      "kind": "png",
+      "dimensions": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "path": "public/screenshots/chat-mention-selector.png",
+      "bytes": 415988,
+      "sha256": "6ba79cfd07f106e17cf3f15a34525474ddd042e93650cb60b0000c629adfb5e4",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/chat-references-drawer.png",
+      "bytes": 922242,
+      "sha256": "18d49c93b1e34e1dafffe2204a8922668fcd943977b9395c392d1e183bd3e9a3",
+      "kind": "png",
+      "dimensions": [
+        3838,
+        2110
+      ]
+    },
+    {
+      "path": "public/screenshots/chat-save-answer-editor.png",
+      "bytes": 1152007,
+      "sha256": "3013de7f2430b4f285066c2f449e8f08b8e2f97f3a2aec080cf4ff7b5f223ba8",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/chat-source-location.png",
+      "bytes": 1272527,
+      "sha256": "5e5d44eea67f3428a16501ddb57ddbe0a260565bfc6dbd0faaa878e87e79f292",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/chat-steer-queue.png",
+      "bytes": 634189,
+      "sha256": "ec5d2041c22bd620a6f1336c0e85dc7b2024980779fa68914c4fa9c2ed3b7e47",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/chrome-extension.png",
+      "bytes": 825558,
+      "sha256": "bc3e6bde6d6d80b088dc5ed1eee64d147497751ea08779e002ee78e1bbf0343b",
+      "kind": "png",
+      "dimensions": [
+        3830,
+        2020
+      ]
+    },
+    {
+      "path": "public/screenshots/datasource-confluence-pat.png",
+      "bytes": 57097,
+      "sha256": "9c02f3e9de920ce5a179b85856919653e767cea251e43f3b7fc87a2a0425cfff",
+      "kind": "png",
+      "dimensions": [
+        1200,
+        1000
+      ]
+    },
+    {
+      "path": "public/screenshots/datasource-confluence.png",
+      "bytes": 557891,
+      "sha256": "7c385d8012870f706a9321c6a549cd39b7daff94a8d355aff489c8880ef6e115",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/datasource-nextcloud-resources.png",
+      "bytes": 26609,
+      "sha256": "be44126d8acdc9bed365dc8fa1ecf53ef4d594aa707ab5f546f32a5407678a73",
+      "kind": "png",
+      "dimensions": [
+        640,
+        1100
+      ]
+    },
+    {
+      "path": "public/screenshots/datasource-nextcloud.png",
+      "bytes": 68033,
+      "sha256": "f08d9b3643de2468bfbee4acbad910adc9feec564a0e86345731bedcff8ac83b",
+      "kind": "png",
+      "dimensions": [
+        640,
+        1100
+      ]
+    },
+    {
+      "path": "public/screenshots/datasource-seafile.png",
+      "bytes": 562917,
+      "sha256": "cbb710c3284aca2509c07af2043d04efde2b8bbbacc6335ed3b6200538fab8b2",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/datasource-sync.png",
+      "bytes": 495063,
+      "sha256": "258ac38fd0591a4f4d938c8a88262aee2b95353c119392ea13b7155476c6444d",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/embed-channel-preview.png",
+      "bytes": 605000,
+      "sha256": "fa363ccce62ac07ea334eaf2072c9106132b41d73ec13d74ccfc99b0aea144db",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/embed-channel.png",
+      "bytes": 541999,
+      "sha256": "424332808b2d1f9f19fdb2a34cb28b41563c339dc31c9a6074ea3b07f33eceb0",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/faq-management.png",
+      "bytes": 428903,
+      "sha256": "c916684e823e4503812a9326e591e87f5969b76d17068f53304e214f70ca2536",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/gallery-image-edit.png",
+      "bytes": 206760,
+      "sha256": "73e2288543d1bb14ca02b013481bdc7c1fc9d3783910c3c43e41486e1a6f7934",
+      "kind": "png",
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "public/screenshots/im-channels.png",
+      "bytes": 406018,
+      "sha256": "0cca0aefcb702e38b254be4da36df2ca02ea4c7a96e0a3f6ac0dbf51642f73a3",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/integration-cli.png",
+      "bytes": 781081,
+      "sha256": "ac443e4882badfdc5c7661df5ecbca840a352da5a82dc122be537d7e795f51d0",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/introduction-overview.png",
+      "bytes": 621399,
+      "sha256": "25114f5bda859bcb7511d847e96e49fd45fd7b6ddf17da8df352aad2f82e9aee",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/kb-activity.png",
+      "bytes": 607153,
+      "sha256": "8ebe9917e852da701b2feec4296f4194a2da41f948748153004fdc26164a3404",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/kb-batch-tag.png",
+      "bytes": 400001,
+      "sha256": "65552b7dfe361d732e813f9a6723a2f93049ae559bd88887149abeae3fb66547",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/kb-chunk-edit.png",
+      "bytes": 625093,
+      "sha256": "afa81e554c55cb33020eca0a8ec4acee0e74b63b263242c1381a701665d1a657",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/kb-document-list.png",
+      "bytes": 430376,
+      "sha256": "80f2042948d6a405b8acc900e5ae1385ba261011cadf7db698920a0e6949f41d",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/kb-document-toolbar-wrapping.png",
+      "bytes": 72953,
+      "sha256": "21c7e5882456cd552d7180473d4a0998c93629f1af9bd36abc49a2b56260bcc4",
+      "kind": "png",
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "path": "public/screenshots/kb-image-gallery-detail.png",
+      "bytes": 2853418,
+      "sha256": "0c2b8aa2b0859980c79baaf1b218d3e97f86fc72f6ed4ce34158d47a521fcda7",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/kb-image-gallery.png",
+      "bytes": 4455181,
+      "sha256": "69332698707f86f7984d24897dde32f2f1797a552a35070a14879e133afcb01a",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/kb-image-vector-settings.png",
+      "bytes": 661846,
+      "sha256": "c4c6361e16e03f2e717de5f1997c49a625f7ba6284dadfb91ea76ce9e699195b",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/kb-parse-timeline.png",
+      "bytes": 527702,
+      "sha256": "1d96f170dab2b9c0b542da44ff785abe57a766b70796a9fa667a6c18638fe85a",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/kb-reparse-settings.png",
+      "bytes": 89347,
+      "sha256": "644415f543ea267f0ce96526c17cf9f837814efb9442984eb369874aa77c7f02",
+      "kind": "png",
+      "dimensions": [
+        1160,
+        750
+      ]
+    },
+    {
+      "path": "public/screenshots/kb-settings.png",
+      "bytes": 664233,
+      "sha256": "e7df3e7063fe5548ea42387a2b010244ce3359e8f3358cd531f70ea74dbde673",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/kb-upload-tasks.png",
+      "bytes": 479628,
+      "sha256": "68fbc7dde37e5db538cbf462ab44451e51d6979320ea4b1aaf6843a09a46683d",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/local-browser-task.png",
+      "bytes": 758185,
+      "sha256": "55619995e498d934570dd05c66abf0cead00435074a1ba87ebb750580d430e7d",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/mcp-server-endpoint.png",
+      "bytes": 479197,
+      "sha256": "a84b21ece6b4a6a6bea0ef8fe72b1e85aedc822c8da6a0bea306edfe87a16df9",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/mcp-services.png",
+      "bytes": 666557,
+      "sha256": "b23eff6d2c08ce125baca095099048b00022e542b303d0c30ea5a3171d0831d4",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/model-editor-catalog.png",
+      "bytes": 630832,
+      "sha256": "a4acfff8bde6317f25c3d296d4199a58e804c25ffbc7bc3dfc2b1cbc4c546481",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/observability-langfuse.png",
+      "bytes": 1053326,
+      "sha256": "4b5e8302b2c3da51ffc25764945cfeab1c3c377dd7dacd0cb42bd833b8802e60",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/queue-dashboard.png",
+      "bytes": 568653,
+      "sha256": "3514d8a05b4a11643c0441dbfdca55fa9df0884ecf4cb6279405477fbc3f8b48",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/quickstart-chat.png",
+      "bytes": 504331,
+      "sha256": "19952c02d0efb82800350049bc332cbd5858a8f65050072b217656bcb3fd88e0",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/quickstart-document-list.png",
+      "bytes": 394508,
+      "sha256": "cde6b73e9f40f32226ca593e1579462e9ba11926eee06ae95af7de03d1390b0b",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/quickstart-init-wizard.png",
+      "bytes": 375827,
+      "sha256": "cfd3905536b7aea55e2f6d1e4bc1718a74b9cb7b650cde568edf44dd7bdbcdd4",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/quickstart-register.png",
+      "bytes": 5033943,
+      "sha256": "df15ff11e9a312fb222217ee9789f8075f1bba1a72d264386ce21e2a2a4d4ee1",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/quickstart-upload.png",
+      "bytes": 444322,
+      "sha256": "054b94e51c6ce11b6be480efed5ff946b686ba6bd4c2aa5e3b7eb3362406ed1d",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/release-v091-dictation.png",
+      "bytes": 69942,
+      "sha256": "77b1da65da19ed1cbffd75dfddfb793f7adafc21f3f336f67dcaa4b783a2892f",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/release-v091-document-progress.png",
+      "bytes": 183015,
+      "sha256": "f2b581800d71de529fd05aed672143b2a6fe659c9001a3aedb6c18140b634aff",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/release-v091-login.png",
+      "bytes": 104330,
+      "sha256": "ed7de211b5772772431d8cbabbda741fbd534e8f82f0873cab07879beebf6440",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/release-v091-search.png",
+      "bytes": 105816,
+      "sha256": "7632722b600f2e92c4ffe28bc89e90dbb96f245f0341fbcda579dcde3f59ceb3",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/release-v091-source.png",
+      "bytes": 103264,
+      "sha256": "1ff6b3816b13494419d716e856a9ce28993e3f5868e25507a4126a2158e376ca",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/release-v091-vault-fill.png",
+      "bytes": 96119,
+      "sha256": "07ce034463edcdba6c34d7fd9bf4ae107f72765da4d0606c66bfb62aefc529b8",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/release-v091-vault.png",
+      "bytes": 109575,
+      "sha256": "d25029cad6c653eec66d6c31b166228a31bf740c24af0e1ebd713a04a95b461a",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/release-v091-voice.png",
+      "bytes": 68123,
+      "sha256": "099dbba3479c1914012c26f97f8d83a281716d9454d85f3afcee67bd3e0af7c2",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/release-v093-reparse.png",
+      "bytes": 166461,
+      "sha256": "fe8c6e6fcf3c28089d3f63c533bf423e29f8cc8e4d8496b8d9d5c163ecb782f3",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/release-v093-usage.png",
+      "bytes": 168133,
+      "sha256": "44e5855589eb03c43cd1a1dac6328452e0dc83a66e4762a35d9856f4267a2b08",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/release-v093-wiki-recovery.png",
+      "bytes": 281145,
+      "sha256": "958d7415123adb44c7d4402d743b1e029fdeaa5d4c75ba367b2b78d3bc3c8f6a",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/release-v093-wiki-sources.png",
+      "bytes": 223676,
+      "sha256": "b550a9757c74063955a1688db672c8925de27a7452df59dd5d1ad83bcc6937e1",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "public/screenshots/sandbox-desktop.png",
+      "bytes": 2198836,
+      "sha256": "9697d68a9e800b1e52c79559c77be2177f07cf254edda72f8cb3acac784b91fb",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/sandbox-panel-terminal.png",
+      "bytes": 659818,
+      "sha256": "8f66df3ac52257ee6e71e1c035f2c6401913349b01fea419f24704612530248f",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/sandbox-session-skill-rollout.png",
+      "bytes": 168487,
+      "sha256": "63ef08ac15cf0db71ecc1f73f861656e7aaab231e0434704a58f6935c4319949",
+      "kind": "png",
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "public/screenshots/sandbox-user-skill-rollout.png",
+      "bytes": 170702,
+      "sha256": "0a9cb4e58680b081792fb2423d3fdcef26e05689e6eebcc2e7c388641f56a9ff",
+      "kind": "png",
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "public/screenshots/settings-members.png",
+      "bytes": 445314,
+      "sha256": "5d0200de6a2eaa31beb54a441cbd65e66c4aa86b29f0a1e69b3ce34564d8b2da",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/settings-model-governance.png",
+      "bytes": 70337,
+      "sha256": "048bd2e7ead2385788cbd5d4bcfe08af3ce141c558cda0b7361feaccf9274626",
+      "kind": "png",
+      "dimensions": [
+        993,
+        746
+      ]
+    },
+    {
+      "path": "public/screenshots/settings-models.png",
+      "bytes": 591308,
+      "sha256": "5ab5846b1824397b7096887cb4c88a14b8d00e9f346fd5716f9e9fb728b6cb54",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/settings-storage-backends.png",
+      "bytes": 378261,
+      "sha256": "05924efc39df5213b1d6161c4772b43f72dd00abc5ef3961f44880d0b8e94622",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/settings-system-admin.png",
+      "bytes": 579096,
+      "sha256": "8cc9d0aff6fbb2e4065d8fa7a817fd008612cf69fdc343ed8bf43152c2429777",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/skill-catalog.png",
+      "bytes": 359784,
+      "sha256": "eedfa58023ddd952bac3c768aa70773ff1501f091b27fb790d5a2dad93a0585d",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/skill-sandbox-chat.png",
+      "bytes": 909057,
+      "sha256": "a225acc9496719120260b3ed8e32aeb2ca904d1030e26b6d7ac2fc1147479410",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/system-admin-create-user.png",
+      "bytes": 594589,
+      "sha256": "07d692816f0624deb8ec2a8ab549d4042c8ecc64408fb6f5e2a82e7e937dd69f",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/system-model-catalog.png",
+      "bytes": 711064,
+      "sha256": "9022b6bf9041ca0cc36558004aa277d3e27540d3eddb10d77267de3e5bc08bd5",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/system-user-management.png",
+      "bytes": 574468,
+      "sha256": "44d8b909f23fa3fde86416a497dba74cefd7a7640ddcf8255cc23a852bc70269",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/toolbox.png",
+      "bytes": 359604,
+      "sha256": "4b89c938fed835eff0527edf8d211249ad3cf0d1b37ad40d19d518d43c5dfc36",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/wiki-browser.png",
+      "bytes": 552208,
+      "sha256": "0fe7be194e783f0f7f19b1f84374b0df959beb1746a5a4bda4506dc117710fe4",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/wiki-graph-groups.png",
+      "bytes": 2139996,
+      "sha256": "a33bd6b255d005761bbeffba881998f714a1155bed1e7e85e743456d5e1d31cd",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/wiki-graph.png",
+      "bytes": 1139913,
+      "sha256": "608bfa8486c55b2bd3d6690d66c800b47dfde4797c3ecfeaa5a26c373ad2e750",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/wiki-recovery.png",
+      "bytes": 88488,
+      "sha256": "302a7eaeb85527ce42690aa8fcdce087811d64fd1c82a29989c3f9a32ce204ac",
+      "kind": "png",
+      "dimensions": [
+        900,
+        900
+      ]
+    },
+    {
+      "path": "public/screenshots/wiki-revision-history.png",
+      "bytes": 686337,
+      "sha256": "98dddab1b38b5f770e60973bf9f32d5fddf6f561f6b7003e71d077ca4ac7c10c",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "public/screenshots/wiki-source-notes.png",
+      "bytes": 88485,
+      "sha256": "f2e464a665fde3f97a9a089e07359e194d98a799e9a4cc57021f7ad9a9517d74",
+      "kind": "png",
+      "dimensions": [
+        1260,
+        795
+      ]
+    },
+    {
+      "path": "public/videos/weknora-v0.9.0-en.mp4",
+      "bytes": 24185842,
+      "sha256": "d38750449839f6a3d99b75dd0373e531cd5c2d1e4108bf8ed454b617e9d2317f",
+      "kind": "mp4"
+    },
+    {
+      "path": "public/videos/weknora-v0.9.0-en.srt",
+      "bytes": 2987,
+      "sha256": "b59a77288f162af46a9437912dc4b49b0a198557b88af561c10ec3ceef61ed0b",
+      "kind": "srt"
+    },
+    {
+      "path": "public/videos/weknora-v0.9.0-poster.png",
+      "bytes": 507191,
+      "sha256": "d73f33a92c26992c6175d5a1fd7090fb8aee5eafefa8ba87dadece5205197c38",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/aistory.png",
+      "bytes": 15071,
+      "sha256": "e3a9e44ab069043021a9197e1f060333d4812915ded358e6763b8c949d487c86",
+      "kind": "png",
+      "dimensions": [
+        400,
+        170
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/biosan.png",
+      "bytes": 5013,
+      "sha256": "63d8f610840914cd405df3f181c8c6e31f4270915b46c739c3f2b28961acec89",
+      "kind": "png",
+      "dimensions": [
+        150,
+        47
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/china-publishers.png",
+      "bytes": 39282,
+      "sha256": "5d5175a7fb4ebc14efe29862668c0a6889452be2639a90fed4b99338ad671b53",
+      "kind": "png",
+      "dimensions": [
+        1452,
+        508
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/clawpro.svg",
+      "bytes": 2930,
+      "sha256": "7b80e17a2bfaac55db72d5b96262ffd0a351b3d3aabf753c399ecef77a5da0f7",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 41 40"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/evertro.png",
+      "bytes": 33012,
+      "sha256": "f3608033b11b33a38061745ed77635c539050248fadd49d845c586050cf0f4f3",
+      "kind": "png",
+      "dimensions": [
+        584,
+        160
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/jianyi-network.svg",
+      "bytes": 3493,
+      "sha256": "3dd49f39da720e820eb90f00da29633a1341026ec208581e1a66193bdaff8a6f",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 160 160"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/lighthouse.svg",
+      "bytes": 1551,
+      "sha256": "ebda649835c10a0b600c9b5ccc94a1902ecb6438dcc01b3689c48947c9fb0e23",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 48 48"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/lightspeed.png",
+      "bytes": 14094,
+      "sha256": "c336cdf7c807d00a5e4d112d646b86e0a3ba6245ab1b9285d37f9dbae3f02caf",
+      "kind": "png",
+      "dimensions": [
+        391,
+        115
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/novastar.png",
+      "bytes": 12191,
+      "sha256": "318dc9186afe50b0e332af993c69a69ad0011129ec5ff95331ade8b71a1e2f1e",
+      "kind": "png",
+      "dimensions": [
+        288,
+        54
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/shade.svg",
+      "bytes": 37046,
+      "sha256": "7876902bf39536fa63d56babd83b95ddb9323ba8fb400f4a02b4221f164d9790",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 1024 1024"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/sifary.svg",
+      "bytes": 3540,
+      "sha256": "1962221fe148c035e0bb1040f323183e4fff428d36348cd2dd76934490b2eee9",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 209.5 58.8"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/suixin-yunlian.png",
+      "bytes": 60894,
+      "sha256": "5f068547a2118da3d18adbd5cb6beacddb0c2a0f9adc4401055be16b1d0a9a3f",
+      "kind": "png",
+      "dimensions": [
+        350,
+        355
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/tencent-customer-service.png",
+      "bytes": 4655,
+      "sha256": "53abe777631dd49429f858a4a1c96132a6a78013c81fea4c36563768a14ade83",
+      "kind": "png",
+      "dimensions": [
+        432,
+        64
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/wechat-games.png",
+      "bytes": 87440,
+      "sha256": "d45ae360da6ef052607f903067886fa9d336c328aebda8c070069373a1a768d1",
+      "kind": "png",
+      "dimensions": [
+        1120,
+        486
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/xingzhiyun.png",
+      "bytes": 60237,
+      "sha256": "b23f7306dd5144693b33927a67853700029c298a47d813c4d1580115336f548b",
+      "kind": "png",
+      "dimensions": [
+        256,
+        256
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/adopters/zhida-chuangke.png",
+      "bytes": 25916,
+      "sha256": "9ec3b2267aed1de27a42c1c09e448fa1d2e04911153323adc94d247a2d1befb5",
+      "kind": "png",
+      "dimensions": [
+        300,
+        300
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brand/weknora-original.png",
+      "bytes": 115448,
+      "sha256": "10f34a9503f8ec33cb3381162aa2568edf1bd7073bfe13bbdd89a40b90b4e7e3",
+      "kind": "png",
+      "dimensions": [
+        945,
+        650
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/BROWSERSKILL-LICENSE",
+      "bytes": 1064,
+      "sha256": "45426ad9507fe1b922121f5af6a4669096e721980b4426609a4384da410f5114",
+      "kind": "license"
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/LOBE-ICONS-LICENSE",
+      "bytes": 1064,
+      "sha256": "add9d7531d1b21646317a8958e38fc727506fa39d24bdecb44154d943c82753a",
+      "kind": "license"
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/anthropic.svg",
+      "bytes": 1696,
+      "sha256": "a3101f3047a119aa11825ad9369510f0c472428c8c52d420e31bc62db44a8364",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/browserskill.png",
+      "bytes": 22494,
+      "sha256": "f2bfbb6e5d9227f54de4926ee081ecfeabdb22430c8f7162119ba422a1ad228a",
+      "kind": "png",
+      "dimensions": [
+        128,
+        128
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/chrome.svg",
+      "bytes": 2303,
+      "sha256": "1357dd965397a99cbc937ddd2345a9897d527f7229c8b0f2aeebac97680cc66d",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 63 63"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/confluence.svg",
+      "bytes": 1612,
+      "sha256": "0fbf4dda60719c2518e2943098b68767e386afee220966f5adb45248d814f9d9",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 48 48"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/deepseek-color.svg",
+      "bytes": 2164,
+      "sha256": "deba5f98a5c1796e20fcac3149bcd7eb8a32f0bdd04d048819400b1f28bd1439",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/dingtalk.svg",
+      "bytes": 672,
+      "sha256": "7f2012eadc35bb717ff902845110b8ccb07d76333741c644f6b96655b6f0f6ef",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/feishu.ico",
+      "bytes": 9662,
+      "sha256": "69da9be6053530750202e4f674d621274bd86a9fc23f44a16c5e6c7aa56dfd9e",
+      "kind": "ico",
+      "dimensions": [
+        48,
+        48
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/gemini-color.svg",
+      "bytes": 2836,
+      "sha256": "8ab0a9bafec11f7e69bcb9fc4ffd8f1bc927d1ddcbbb6ff36dee5ae8b5a9d602",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/gitlab.png",
+      "bytes": 439,
+      "sha256": "b2cf2b7804abd8bb801fc52ddfb8c092b9d1b7f077a11b99d91ea5ce2defae27",
+      "kind": "png",
+      "dimensions": [
+        32,
+        32
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/hunyuan-color.svg",
+      "bytes": 1115,
+      "sha256": "510e7bb438506b5aadfaf8b9551d1606efd5b4171161a64a64204c72a453658a",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/ima.png",
+      "bytes": 20919,
+      "sha256": "7091508aadb52d3a871dbc2ceb3620c355915e5f6a38a48cee2375687039f278",
+      "kind": "png",
+      "dimensions": [
+        160,
+        160
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/litellm.ico",
+      "bytes": 6387,
+      "sha256": "801b62bd23830c97ae24409b28e21220723cab5dd016cb4410a2d192b4507591",
+      "kind": "ico",
+      "dimensions": [
+        48,
+        48
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/mcp.svg",
+      "bytes": 978,
+      "sha256": "8670df38c9558de3cdd98d8b39ee6cbaf1c929377cffc5952e9b02f9bf9429b3",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/minimax.svg",
+      "bytes": 1570,
+      "sha256": "7f7187fa6d9b341ac5f22f6c5a970523afb439dc45566d64eb4f4b9b604d6b01",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/moonshot.svg",
+      "bytes": 776,
+      "sha256": "d0b572929a67ef1c6232ab8e373a8ecd319d7026d3a4b785094e86767fcefd56",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/notion.ico",
+      "bytes": 32038,
+      "sha256": "541fc85f92e348bcf46f70944b95fd558d16adbc5a0698eaa1239dccd8c9e455",
+      "kind": "ico",
+      "dimensions": [
+        64,
+        64
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/ollama.svg",
+      "bytes": 3290,
+      "sha256": "3a268218fb2e6e81fa31df70f70b51331625047794db81db21d35359428fae7a",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/openai.svg",
+      "bytes": 1687,
+      "sha256": "a595df6b423920c67a7f8f73c063e4bfb72d415948097b6cac063a2366bb5186",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/qwen-color.svg",
+      "bytes": 2044,
+      "sha256": "77f5768c66d08ce1d3d14e73373975c1bc0454be88c81523ddd0ffd7e2974029",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/rss.svg",
+      "bytes": 361,
+      "sha256": "2155854f52d6d502fb0294b1d6a40396e2c0953bc51f129b5a387bb1c47e67ac",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 48 48"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/seafile.png",
+      "bytes": 7568,
+      "sha256": "a430157a6961b381e9563cee04a94527c8887ae4463bae0482498d6194340565",
+      "kind": "png",
+      "dimensions": [
+        128,
+        128
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/slack.svg",
+      "bytes": 1252,
+      "sha256": "322a8feca7856681bd81e278a471ab1d1646a0286083012d94ca10509a3e3705",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 256 256"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/telegram.svg",
+      "bytes": 1177,
+      "sha256": "a7af2f7f747ab2e562a7c4966a4e24064f273161a0c778bfa411dda6dd53946e",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 256 256"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/tencent-cloud.ico",
+      "bytes": 949,
+      "sha256": "5171df10b79863d76d591705e52b93b4c5295e64d874e41fca5ecac351f5f45e",
+      "kind": "ico",
+      "dimensions": [
+        32,
+        32
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/volcengine.svg",
+      "bytes": 858,
+      "sha256": "84f9e2cd1da7e73dc6c9a0f2521745d39cae96c008752cdb1baf57a8c94393a1",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/wechat-dialog.png",
+      "bytes": 6161,
+      "sha256": "44b0329fa082c00cf1d7cbb632ab70c54da48414936bc4444bb3023dcb2e086a",
+      "kind": "png",
+      "dimensions": [
+        180,
+        180
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/wecom.svg",
+      "bytes": 1909,
+      "sha256": "6dc810ff6bce0b65cca46232dd625659bac606bd8fdcbb947dbc1a080ce550af",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 1024 1024"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/yuque.ico",
+      "bytes": 1123,
+      "sha256": "58cd41d5dfdb52c943c3ce647222e29ee3b850e78e0a4c30445b06498de8dc8c",
+      "kind": "ico",
+      "dimensions": [
+        96,
+        96
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/brands/zhipu.svg",
+      "bytes": 3597,
+      "sha256": "8174e65ff71647d5c705c920c953a82bd723d9e3e42887bdd4ffc9dfe51207a0",
+      "kind": "svg",
+      "viewBox": [
+        "0 0 24 24"
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/agent-chat.png",
+      "bytes": 616430,
+      "sha256": "8cdcfe211e10a8856dc1470210010f17e59e8fd318feb98e1ffcfec009d48ce2",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/agent-collaboration.png",
+      "bytes": 519371,
+      "sha256": "803fdbdf5ab846d9fb104290a7191959dda5d0d453acafa9ebf8838cf139c788",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/assistant-overview.png",
+      "bytes": 404727,
+      "sha256": "b0f51eb5261414a21befcd4d65653fadbb571407b65ae59172afc36fa3b6b6cf",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/assistant-permissions.png",
+      "bytes": 321457,
+      "sha256": "06293e0b042379715e240f5828209b2d811c6965ba188e43d5d12bfc09b7d2b7",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/assistant-release-guide.png",
+      "bytes": 515964,
+      "sha256": "5bb39be35e2aa4a8048ec463672237090ad752af4792736421015f37e2ca42df",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/automation-conversation.png",
+      "bytes": 220565,
+      "sha256": "8eaa59430b34e80af3cb5c818148dec845b9f96db43d089e259487d165f63cf9",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/automation-setup.png",
+      "bytes": 158679,
+      "sha256": "cfba2b2349a8b37db724dc0081cae8f1833a05260902e63f934d5ab2e38811e2",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/browser-connection.png",
+      "bytes": 552799,
+      "sha256": "9240735379f6d53ccebdfd7d338e76ee675dff2cd5db45d7c98f1e0767ad3643",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/chat-source-location.png",
+      "bytes": 1272527,
+      "sha256": "5e5d44eea67f3428a16501ddb57ddbe0a260565bfc6dbd0faaa878e87e79f292",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/chat-steer-queue.png",
+      "bytes": 634189,
+      "sha256": "ec5d2041c22bd620a6f1336c0e85dc7b2024980779fa68914c4fa9c2ed3b7e47",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/kb-image-gallery-detail.png",
+      "bytes": 2853418,
+      "sha256": "0c2b8aa2b0859980c79baaf1b218d3e97f86fc72f6ed4ce34158d47a521fcda7",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/kb-image-gallery.png",
+      "bytes": 4455181,
+      "sha256": "69332698707f86f7984d24897dde32f2f1797a552a35070a14879e133afcb01a",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/kb-image-vector-settings.png",
+      "bytes": 661846,
+      "sha256": "c4c6361e16e03f2e717de5f1997c49a625f7ba6284dadfb91ea76ce9e699195b",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/local-browser-task.png",
+      "bytes": 758185,
+      "sha256": "55619995e498d934570dd05c66abf0cead00435074a1ba87ebb750580d430e7d",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/mcp-server-endpoint.png",
+      "bytes": 479197,
+      "sha256": "a84b21ece6b4a6a6bea0ef8fe72b1e85aedc822c8da6a0bea306edfe87a16df9",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/release-v091-dictation.png",
+      "bytes": 69942,
+      "sha256": "77b1da65da19ed1cbffd75dfddfb793f7adafc21f3f336f67dcaa4b783a2892f",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/release-v091-login.png",
+      "bytes": 104330,
+      "sha256": "ed7de211b5772772431d8cbabbda741fbd534e8f82f0873cab07879beebf6440",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/release-v091-search.png",
+      "bytes": 105816,
+      "sha256": "7632722b600f2e92c4ffe28bc89e90dbb96f245f0341fbcda579dcde3f59ceb3",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/release-v091-source.png",
+      "bytes": 103264,
+      "sha256": "1ff6b3816b13494419d716e856a9ce28993e3f5868e25507a4126a2158e376ca",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/release-v091-vault-fill.png",
+      "bytes": 96119,
+      "sha256": "07ce034463edcdba6c34d7fd9bf4ae107f72765da4d0606c66bfb62aefc529b8",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/release-v091-vault.png",
+      "bytes": 109575,
+      "sha256": "d25029cad6c653eec66d6c31b166228a31bf740c24af0e1ebd713a04a95b461a",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/release-v091-voice.png",
+      "bytes": 68123,
+      "sha256": "099dbba3479c1914012c26f97f8d83a281716d9454d85f3afcee67bd3e0af7c2",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/release-v093-reparse.png",
+      "bytes": 166461,
+      "sha256": "fe8c6e6fcf3c28089d3f63c533bf423e29f8cc8e4d8496b8d9d5c163ecb782f3",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/release-v093-usage.png",
+      "bytes": 168133,
+      "sha256": "44e5855589eb03c43cd1a1dac6328452e0dc83a66e4762a35d9856f4267a2b08",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/release-v093-wiki-recovery.png",
+      "bytes": 281145,
+      "sha256": "958d7415123adb44c7d4402d743b1e029fdeaa5d4c75ba367b2b78d3bc3c8f6a",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/release-v093-wiki-sources.png",
+      "bytes": 223676,
+      "sha256": "b550a9757c74063955a1688db672c8925de27a7452df59dd5d1ad83bcc6937e1",
+      "kind": "png",
+      "dimensions": [
+        1920,
+        1056
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/sandbox-desktop.png",
+      "bytes": 2198836,
+      "sha256": "9697d68a9e800b1e52c79559c77be2177f07cf254edda72f8cb3acac784b91fb",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/sandbox-terminal.png",
+      "bytes": 659818,
+      "sha256": "8f66df3ac52257ee6e71e1c035f2c6401913349b01fea419f24704612530248f",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/skill-catalog.png",
+      "bytes": 359784,
+      "sha256": "eedfa58023ddd952bac3c768aa70773ff1501f091b27fb790d5a2dad93a0585d",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/skill-sandbox-chat.png",
+      "bytes": 909057,
+      "sha256": "a225acc9496719120260b3ed8e32aeb2ca904d1030e26b6d7ac2fc1147479410",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/wiki-browser.png",
+      "bytes": 552208,
+      "sha256": "0fe7be194e783f0f7f19b1f84374b0df959beb1746a5a4bda4506dc117710fe4",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/wiki-graph-groups.png",
+      "bytes": 2139996,
+      "sha256": "a33bd6b255d005761bbeffba881998f714a1155bed1e7e85e743456d5e1d31cd",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/wiki-graph.png",
+      "bytes": 1139913,
+      "sha256": "608bfa8486c55b2bd3d6690d66c800b47dfde4797c3ecfeaa5a26c373ad2e750",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    },
+    {
+      "path": "homepage/public/docs/_home/product/wiki-revision-history.png",
+      "bytes": 686337,
+      "sha256": "98dddab1b38b5f770e60973bf9f32d5fddf6f561f6b7003e71d077ca4ac7c10c",
+      "kind": "png",
+      "dimensions": [
+        3840,
+        2112
+      ]
+    }
+  ],
+  "brand_notes": "# Brand asset sources\n\nLogos identify supported integrations and the teams or products featured in the community showcase; their names and marks belong to their respective owners.\n\nPaths below written as `public/brand/…`, `public/brands/…` and `public/product/…` live under `public/docs/_home/`, so the site serves them from `/docs/_home/` next to the rest of the documentation.\n\n- WeKnora logo: `docs/images/logo.png` from the WeKnora repository (the README logo), copied unchanged to `public/brand/weknora-original.png`. The site preserves all lettering, graphics and proportions. CSS hides only the empty outer canvas and blends the white background into the page; dark mode uses an inverted presentation with hue rotation. The source image remains unchanged.\n- WeKnora browser icon: copied unchanged from the existing product's `frontend/public/favicon.ico` into the documentation (`/docs/favicon.ico`), which the homepage also uses. The replacement square sail SVG is no longer shipped.\n- Feishu, GitLab, Tencent IMA, Notion, Yuque, RSS, WeCom, Slack, Telegram: copied unchanged from the WeKnora frontend asset library.\n- Seafile: copied unchanged from `frontend/src/assets/img/datasource-seafile.png` to `public/brands/seafile.png`.\n- OpenAI, DeepSeek, Qwen, Hunyuan, Gemini, Ollama, MCP: static SVGs from [Lobe Icons](https://github.com/lobehub/lobe-icons), `@lobehub/icons-static-svg@1.95.0`. Upstream MIT license included with assets.\n- Confluence, DingTalk: copied unchanged from the WeKnora frontend asset library (`frontend/src/assets/img/datasource-confluence.svg`, `frontend/src/assets/img/im/dingtalk.svg`).\n- Claude (Anthropic), Zhipu, Kimi (Moonshot), Volcengine, MiniMax: copied unchanged from `internal/models/providers/assets/`, which carries the same Lobe Icons static SVGs; covered by the included Lobe Icons MIT license.\n- BrowserSkill: `frontend/src/assets/browserskill/logo.png` from the WeKnora frontend (the extension's own icon, [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)), copied unchanged to `public/brands/browserskill.png` with its MIT license as `public/brands/BROWSERSKILL-LICENSE`.\n- Chrome: [official Chrome website asset](https://www.google.com/chrome/static/images/chrome-logo-m100.svg).\n- File formats, REST API, CLI: generic interface icons, not brand logos.\n- LiteLLM: [official documentation favicon](https://docs.litellm.ai/img/favicon.ico).\n- WeChat Dialog Open Platform: [official platform icon](https://res.wx.qq.com/mmspraiweb_node/dist/static/logo/logo180.png), referenced by the platform login page and saved unchanged as `public/brands/wechat-dialog.png`.\n- Tencent Cloud: [official website icon](https://cloudcache.tencent-cloud.com/qcloud/favicon.ico), referenced by the Lighthouse product page and saved unchanged as `public/brands/tencent-cloud.ico`. Both platform icons retain their original colors in light and dark mode.\n\n## Community showcase\n\nThe first eight logos below were copied from the maintainer-supplied `素材包.zip` on 2026-10-29. Eight more brands were added from `合作素材_20261119.zip` on 2026-11-19; existing brands in that pack are not duplicated. The new logos are copied byte-for-byte. All logos are served locally from `public/docs/_home/adopters/`, preserving the original artwork and proportions; only trailing whitespace in the original Lighthouse SVG was normalized. The entire logo card keeps a white background and dark company names in both themes, so white image canvases share the same surface. Original logo colors are preserved without filters or blending; there is no separate inner backing. The section and hover details follow the site theme. `app/adopters.ts` contains concise display copy based on the supplied use cases and [the public showcase issue](https://github.com/Tencent/WeKnora/issues/4801).\n\n| Brand | Supplied file | Local file | Source |\n| --- | --- | --- | --- |\n| 赛乐医疗 / Sifary | `img/01_logo.svg` | `sifary.svg` | [Community submission](https://github.com/Tencent/WeKnora/issues/4801#issuecomment-6439352798) |\n| 出版人杂志社 / China Publishers | `img/02_logo.png` | `china-publishers.png` | [Community submission](https://github.com/Tencent/WeKnora/issues/4801#issuecomment-6440012673) |\n| 智达创客 | `img/03_logo.png` | `zhida-chuangke.png` | [Community submission](https://github.com/Tencent/WeKnora/issues/4801#issuecomment-6464362211) |\n| 腾讯云 ClawPro | `img/04_ClawPro.svg` | `clawpro.svg` | Maintainer collection |\n| 光子工作室群 | `img/05_logo.png` | `lightspeed.png` | Maintainer collection |\n| 腾讯客服 | `img/06_logo.png` | `tencent-customer-service.png` | Maintainer collection |\n| 微信游戏 | `img/07_logo.png` | `wechat-games.png` | Maintainer collection |\n| 腾讯云轻量应用服务器 | `img/08_logo.svg` | `lighthouse.svg` | Maintainer collection |\n| Shade 壹匣 | `img/09_Shade.svg` | `shade.svg` | `合作素材_20261119.zip` |\n| 随信云链 | `img/10_logo.png` | `suixin-yunlian.png` | `合作素材_20261119.zip` |\n| 检一网络科技 | `img/11_logo.svg` | `jianyi-network.svg` | `合作素材_20261119.zip` |\n| 浙江博圣生物技术股份有限公司 | `img/12_logo.png` | `biosan.png` | `合作素材_20261119.zip` |\n| 诺瓦星云科技股份有限公司 | `img/13_logo.png` | `novastar.png` | `合作素材_20261119.zip` |\n| 智述AI | `img/14_AI.png` | `aistory.png` | `合作素材_20261119.zip` |\n| 深圳盈绰数据科技集团有限公司 | `img/15_logo.png` | `evertro.png` | `合作素材_20261119.zip` |\n| 星知云 | `img/16_logo.png` | `xingzhiyun.png` | `合作素材_20261119.zip` |\n\n- The retained metadata records 智达创客 as POC according to its public submission, correcting `status: \"online\"` in the supplied JSON. ClawPro and Lighthouse are recorded as ecosystem integrations to describe their knowledge-base integration and deployment-template roles. Adoption stages are not displayed in the cards.\n- The November pack's `online` value is an editorial listing status, not a deployment stage. New brands omit the optional adoption stage unless explicitly stated; 诺瓦星云 reports production use in its supplied description.\n- The original pack's reversed settings for 赛乐医疗 and 智达创客 are corrected to match the artwork: 赛乐医疗 uses A (horizontal logo only); 智达创客, ClawPro, and Lighthouse use B (square logo beside the name). The other four original brands use A. New brands follow the November pack's A/B settings. Logos keep their original proportions in both layouts. 智达创客, 检一网络科技, and 星知云 use CSS scaling to hide only excessive blank canvas; the complete marks and original files are preserved.\n- The retained ClawPro link points to its [official product overview](https://cloud.tencent.com/document/product/213/129156), instead of the general cloud-server documentation index in the pack. Brands with a public website/product link display an external-link icon beside the hover-detail title.\n- Descriptions summarize reported use cases; they are not attributed testimonials. Long introductions in the November pack are condensed for the detail cards; blank introductions for 随信云链 and 检一网络科技 are summarized from their supplied use cases. The displayed roster is limited to the sixteen brands in the supplied packs. Issue #4801 provides source references and accepts submissions/removal requests; additional submissions are not added to the display automatically.\n\n## Product screenshots\n\n- Update reused screenshots in `../public/screenshots/`. The homepage prebuild/predev hook refreshes existing product copies, including the `sandbox-terminal.png` alias. Do not edit those copies separately.\n\n- Release highlights also reuse `chat-source-location.png`, copied unchanged from `../public/screenshots/` to `public/docs/_home/product/`. Four features use compact sidebar navigation beside the screenshot, with all descriptions expanded. Attachment reading is a secondary link; its screenshot remains in the documentation. The standalone browser section presents task execution and extension connection as two expanded items on the left, switching the corresponding screenshot on the right.\n\n- v0.8.3 gallery: `kb-image-gallery.png`, `kb-image-gallery-detail.png`, and `kb-image-vector-settings.png` are real product screenshots copied unchanged from `../public/screenshots/` to `public/docs/_home/product/`. The vector settings image shows the image-vector toggle. The gallery screenshots retain some image-load failure states from the captured interface. Screenshot contents and usage are documented in `../README.md`.\n\n- Skill catalog and sandbox terminal: copied unchanged from `../public/screenshots/skill-catalog.png` and `sandbox-panel-terminal.png` to `public/product/skill-catalog.png` and `sandbox-terminal.png`, for the skills & sandbox gallery.\n- Sandbox desktop (`public/product/sandbox-desktop.png`): the chat's sandbox panel on the 桌面 tab, showing the XFCE desktop of a desktop template. It shares the 终端与图形桌面 card with the terminal screenshot, switched inside the card.\n- The permanent local-browser section reuses `local-browser-task.png` and `browser-connection.png` with the BrowserSkill icon and GitHub link from the v0.8.2 showcase. MCP Server is described within integrations; conversation controls stay in the Agent overview. `mcp-server-endpoint.png` and `chat-steer-queue.png` remain reference assets, without separate homepage showcases.\n- Browser task (`public/product/local-browser-task.png`): a smart-reasoning chat driving the connected Chrome through BrowserSkill (GitHub release lookup, then filling the httpbin.org sample order form without submitting), with the in-chat task preview and pause / end controls.\n\n- Wiki browser: copied unchanged from `../public/screenshots/wiki-browser.png` to `public/product/wiki-browser.png`. Shows the actual Wiki directory, linked page and source references using sample company policies.\n- Wiki graph: `wiki-graph-groups.png` is a real product screenshot showing the full graph with grouped regions, theme labels and a node-type legend. It is copied unchanged from `../public/screenshots/` to `public/docs/_home/product/`.\n- Historical Wiki graph and revision history: copied unchanged from `../public/screenshots/wiki-graph.png` and `wiki-revision-history.png` to matching files in `public/product/`, the revision-history image remains in the Wiki gallery, while the old graph image is retained for reference.\n"
+}

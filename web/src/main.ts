@@ -16,7 +16,7 @@ const router=createRouter({
   if(saved)return saved
   const id=to.hash.slice(1)
   const element=document.getElementById(['workplace','governance','models'].includes(id)?'knowledge':id)
-  if(element)return {el:element,top:86}
+  if(element)return {el:element,top:86,behavior:from.path===to.path && from.matched.length && !matchMedia('(prefers-reduced-motion: reduce)').matches?'smooth':'auto'}
   return {top:0}
  }
 })

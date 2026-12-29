@@ -11,6 +11,7 @@ function switchTo(i:number){idx.value=i;selected.value=-1;asked.value='';input.v
 function submit(){if(!input.value.trim())return;let q=input.value;let i=/年假|休假/.test(q)?0:/销售|增长/.test(q)?1:/入职|新人/.test(q)?2:-1;switchTo(i<0?0:i);asked.value=q==="new"?"new ":q}
 const miss=computed(()=>asked.value&&!/年假|休假|销售|增长|入职|新人/.test(asked.value))
 async function copy(){try{await navigator.clipboard.writeText(row.value.slice(2,5).join('\n'));copied.value=true;setTimeout(()=>copied.value=false,1500)}catch{selected.value=0}}
+defineExpose({switchTo})
 </script>
 <template><div class="frame"><div class="window">
 <aside><div class="brand"><img src="/star.svg" alt="">Star AI <PanelLeft size="16"/></div>
@@ -18,7 +19,7 @@ async function copy(){try{await navigator.clipboard.writeText(row.value.slice(2,
 <RouterLink to="#workplace"><Library/>知识库</RouterLink><RouterLink to="#workplace"><UsersRound/>AI 员工</RouterLink>
 <small>最近对话</small><button v-for="(c,i) in cases" :class="{active:i===idx&&asked!=='new'}" @click="switchTo(i)"><MessageSquare/>{{c[0]}}</button></aside>
 <div class="middle"><header><button @click="switchTo((idx+1)%3)"><img src="/star.svg" alt="">知识库助手 <ChevronDown/></button><RouterLink to="#workplace" aria-label="全屏体验"><Maximize2/></RouterLink></header>
-<div class="chat"><template v-if="asked!=='new'"><div class="q">{{asked||row[1]}}</div><b><img src="/star.svg" alt="">Star AI</b>
+<div class="chat" :key="idx+asked"><template v-if="asked!=='new'"><div class="q">{{asked||row[1]}}</div><b><img src="/star.svg" alt="">Star AI</b>
 <p v-if="miss">当前演示包含年假、销售与入职三个主题，请试试右侧资料相关的问题。</p>
 <template v-else><button class="found" @click="selected=0"><BookOpen/>已检索到 3 条相关资料 <ChevronRight/></button><p>{{row[2]}} <button class="cite" @click="selected=0">1</button></p><strong>1. {{row[3]}}</strong><p>{{row[4]}} <button class="cite" @click="selected=1">2</button></p><button @click="copy" aria-label="复制答案"><Check v-if="copied"/><Copy v-else/></button></template></template>
 <template v-else><h3>想从知识库中了解什么？</h3><button v-for="(c,i) in cases" @click="switchTo(i)">{{c[1]}}</button></template></div>

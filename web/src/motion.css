@@ -1,0 +1,23 @@
+.nav{transition:box-shadow .3s,background .3s}
+.nav.raised{box-shadow:0 5px 25px #132f640d}
+.site .switcher{position:relative;display:inline-grid;grid-template-columns:repeat(4,1fr);gap:0;--inset:5px;isolation:isolate}
+.site .switcher:before{content:"";position:absolute;z-index:-1;inset:var(--inset) auto var(--inset) var(--inset);width:calc((100% - 2 * var(--inset))/4);transform:translateX(calc(100% * var(--panel)));border-radius:30px;background:#245bff}
+.site .switcher button[aria-pressed=true]{background:none;color:white}
+@media(max-width:650px){.site .switcher{--inset:3px;width:min(97%,410px)}.site .switcher button{padding-inline:0}}
+@keyframes arrival{from{opacity:.24;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes routeIn{from{opacity:.35}to{opacity:1}}
+@keyframes liftIn{from{opacity:.1;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ .site .switcher:before{transition:transform .32s cubic-bezier(.22,1,.36,1)}
+ .heroIntro>*{animation:arrival .52s cubic-bezier(.16,.85,.28,1) backwards}
+ .heroIntro h1{animation-delay:.05s}.heroIntro p{animation-delay:.1s}.heroIntro>div{animation-delay:.16s}
+ .surface,.agentPanel,.frame,.frame section button p,.frame .chat,.dropdown>div,.nav nav.open,dialog[open],details[open] p{animation:arrival .28s ease-out}
+ .docs article,.landing,.desk:not(.inline),.demo:not(.inline){animation:routeIn .23s ease-out}
+ .revealed{animation:liftIn .54s cubic-bezier(.22,1,.36,1)}
+ .site .tiles>button:hover,.site .choices button:hover{transform:translateY(-3px);box-shadow:0 10px 25px #214fad12}
+ .site button:active,.site .primary:active{transform:scale(.97)}
+ .site .bubble:hover{transform:translateY(-4px)}
+ .site .nav nav>a{background:linear-gradient(#245bff,#245bff) no-repeat center bottom/0 2px;padding-bottom:4px;margin-top:4px}
+ .site .nav nav>a:hover,.site .nav nav>a.router-link-active:not([href^="/#"]){background-size:100% 2px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

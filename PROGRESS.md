@@ -1,7 +1,8 @@
 # Star AI · 当前目标
-- v2 已切换到 Vue Router 和页内交互演示。保留独立链接，未发布 Sites。
+- v3 已在本地完成交互动效、八档响应式检查、年假入口修复与回归。待确认发布及线上复测。详见 web/ACCEPTANCE.md。
+- v2 已切换到 Vue Router 和页内交互演示。保留独立链接，已在 Sites 公开。
 
-参考站 https://enterprise.cherryai.com.cn/ 。已确认 Star AI 轻量产品官网方向。采集、需求、开发和浏览器回归见 cherry 与 web。仅私人预览，未发布 Sites。
+参考站 https://enterprise.cherryai.com.cn/ 。已确认 Star AI 轻量产品官网方向。采集、需求、开发和浏览器回归见 cherry 与 web。当前线上为 v2。
 
 ## 历史记录 · WeKnora（已停止）
 

@@ -15,8 +15,8 @@ with sync_playwright() as pw:
   for w in [320,375,390,768,1024,1280,1440,1920]:
    p.set_viewport_size(dict(width=w,height=900));p.wait_for_timeout(150)
    assert p.evaluate('document.documentElement.scrollWidth')<=w
-   p.locator('.wave').evaluate('e=>e.decode()')
-   assert p.locator('.wave').evaluate('e=>getComputedStyle(e).objectFit')=='cover'
+   p.locator('img.wave').evaluate('e=>e.decode()')
+   assert p.locator('img.wave').evaluate('e=>getComputedStyle(e).objectFit')=='cover'
    if path=='/' and w in [390,1440]:p.screenshot(path=f'tests/home{w}.png')
   print(path,'八档宽度与背景通过',flush=True)
  b.close()

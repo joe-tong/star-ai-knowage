@@ -1,0 +1,195 @@
+{
+  "site": "http://localhost:4173",
+  "results": [
+    {
+      "width": 320,
+      "motion": "reduce",
+      "scenes": [
+        "企业知识沉淀",
+        "客服",
+        "人事",
+        "销售",
+        "研发"
+      ],
+      "faq": 3,
+      "errors": [],
+      "cta": true,
+      "entry": "none",
+      "stage": "done",
+      "sceneAnimation": "none",
+      "rowAnimation": "none",
+      "faqAnimation": "none"
+    },
+    {
+      "width": 320,
+      "motion": "no-preference",
+      "scenes": [
+        "企业知识沉淀",
+        "客服",
+        "人事",
+        "销售",
+        "研发"
+      ],
+      "faq": 3,
+      "errors": [],
+      "cta": true,
+      "entry": "liftIn",
+      "stage": "done",
+      "sceneAnimation": "appear-27a0207f",
+      "rowAnimation": "appear-27a0207f",
+      "faqAnimation": "arrival"
+    },
+    {
+      "width": 1440,
+      "motion": "reduce",
+      "scenes": [
+        "企业知识沉淀",
+        "客服",
+        "人事",
+        "销售",
+        "研发"
+      ],
+      "faq": 3,
+      "errors": [],
+      "cta": true,
+      "entry": "none",
+      "stage": "done",
+      "sceneAnimation": "none",
+      "rowAnimation": "none",
+      "faqAnimation": "none"
+    },
+    {
+      "width": 1440,
+      "motion": "no-preference",
+      "scenes": [
+        "企业知识沉淀",
+        "客服",
+        "人事",
+        "销售",
+        "研发"
+      ],
+      "faq": 3,
+      "errors": [],
+      "cta": true,
+      "entry": "liftIn",
+      "stage": "done",
+      "sceneAnimation": "appear-27a0207f",
+      "rowAnimation": "appear-27a0207f",
+      "faqAnimation": "arrival"
+    },
+    {
+      "width": 390,
+      "motion": "reduce",
+      "scenes": [
+        "企业知识沉淀",
+        "客服",
+        "人事",
+        "销售",
+        "研发"
+      ],
+      "faq": 3,
+      "errors": [],
+      "cta": false,
+      "entry": "none",
+      "stage": "done",
+      "sceneAnimation": "none",
+      "rowAnimation": "none",
+      "faqAnimation": "none"
+    },
+    {
+      "width": 375,
+      "motion": "reduce",
+      "scenes": [
+        "企业知识沉淀",
+        "客服",
+        "人事",
+        "销售",
+        "研发"
+      ],
+      "faq": 3,
+      "errors": [],
+      "cta": false,
+      "entry": "none",
+      "stage": "done",
+      "sceneAnimation": "none",
+      "rowAnimation": "none",
+      "faqAnimation": "none"
+    },
+    {
+      "width": 768,
+      "motion": "reduce",
+      "scenes": [
+        "企业知识沉淀",
+        "客服",
+        "人事",
+        "销售",
+        "研发"
+      ],
+      "faq": 3,
+      "errors": [],
+      "cta": false,
+      "entry": "none",
+      "stage": "done",
+      "sceneAnimation": "none",
+      "rowAnimation": "none",
+      "faqAnimation": "none"
+    },
+    {
+      "width": 1024,
+      "motion": "reduce",
+      "scenes": [
+        "企业知识沉淀",
+        "客服",
+        "人事",
+        "销售",
+        "研发"
+      ],
+      "faq": 3,
+      "errors": [],
+      "cta": false,
+      "entry": "none",
+      "stage": "done",
+      "sceneAnimation": "none",
+      "rowAnimation": "none",
+      "faqAnimation": "none"
+    },
+    {
+      "width": 1280,
+      "motion": "reduce",
+      "scenes": [
+        "企业知识沉淀",
+        "客服",
+        "人事",
+        "销售",
+        "研发"
+      ],
+      "faq": 3,
+      "errors": [],
+      "cta": false,
+      "entry": "none",
+      "stage": "done",
+      "sceneAnimation": "none",
+      "rowAnimation": "none",
+      "faqAnimation": "none"
+    },
+    {
+      "width": 1920,
+      "motion": "reduce",
+      "scenes": [
+        "企业知识沉淀",
+        "客服",
+        "人事",
+        "销售",
+        "研发"
+      ],
+      "faq": 3,
+      "errors": [],
+      "cta": false,
+      "entry": "none",
+      "stage": "done",
+      "sceneAnimation": "none",
+      "rowAnimation": "none",
+      "faqAnimation": "none"
+    }
+  ]
+}

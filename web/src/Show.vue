@@ -15,9 +15,9 @@ async function copy(){try{await navigator.clipboard.writeText(row.value.slice(2,
 <template><div class="frame"><div class="window">
 <aside><div class="brand"><img src="/star.svg" alt="">Star AI <PanelLeft size="16"/></div>
 <button class="new" @click="switchTo(0);asked='new'"><Plus/>新建对话</button>
-<a href="/enterprise-content/client-demo.html?case=1"><Library/>知识库</a><a href="/ai-employee"><UsersRound/>AI 员工</a>
+<RouterLink to="#workplace"><Library/>知识库</RouterLink><RouterLink to="#workplace"><UsersRound/>AI 员工</RouterLink>
 <small>最近对话</small><button v-for="(c,i) in cases" :class="{active:i===idx&&asked!=='new'}" @click="switchTo(i)"><MessageSquare/>{{c[0]}}</button></aside>
-<div class="middle"><header><button @click="switchTo((idx+1)%3)"><img src="/star.svg" alt="">知识库助手 <ChevronDown/></button><a href="/enterprise-content/client-demo.html?case=1" aria-label="全屏体验"><Maximize2/></a></header>
+<div class="middle"><header><button @click="switchTo((idx+1)%3)"><img src="/star.svg" alt="">知识库助手 <ChevronDown/></button><RouterLink to="#workplace" aria-label="全屏体验"><Maximize2/></RouterLink></header>
 <div class="chat"><template v-if="asked!=='new'"><div class="q">{{asked||row[1]}}</div><b><img src="/star.svg" alt="">Star AI</b>
 <p v-if="miss">当前演示包含年假、销售与入职三个主题，请试试右侧资料相关的问题。</p>
 <template v-else><button class="found" @click="selected=0"><BookOpen/>已检索到 3 条相关资料 <ChevronRight/></button><p>{{row[2]}} <button class="cite" @click="selected=0">1</button></p><strong>1. {{row[3]}}</strong><p>{{row[4]}} <button class="cite" @click="selected=1">2</button></p><button @click="copy" aria-label="复制答案"><Check v-if="copied"/><Copy v-else/></button></template></template>

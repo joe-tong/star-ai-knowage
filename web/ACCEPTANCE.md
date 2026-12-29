@@ -1,4 +1,8 @@
-# Star AI · v1 验收记录
+# Star AI · v2 验收记录
+## v2 变更
+采用 Vue Router。工作台、知识问答、模型和组织管理可在原框内操作。v2 结果见 tests/spa.log、home.log、static.log、docs.log 和 test.log。其余历史测试和下方 Lighthouse 数据属于 v1 基线。
+
+## v1 基线
 依据 Cherry Studio 企业版的首轮公开采集，采用确认后的独立品牌、轻量化演示范围。未安装 Website Replica、UI UX Pro Max、Webapp Testing，实际使用 Vue、Playwright、axe-core、Lighthouse。预览已在云环境非回环端口核对，未验证用户客户端的云登录状态，未发布 Sites。
 
 ## 范围与差异

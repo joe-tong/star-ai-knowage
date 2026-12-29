@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref,computed,nextTick,watch } from 'vue'
 import { Sparkles, BookOpen, Layers, Languages, Palette, Code2, Clock, PanelLeft, Plus, ArrowUp, FileText, Trash2, ChevronRight, Check, X, Home } from 'lucide-vue-next'
-const props=withDefaults(defineProps<{scenario?:number}>(),{scenario:0})
+const props=withDefaults(defineProps<{scenario?:number,inline?:boolean}>(),{scenario:0})
 const cases=[
  {label:'工作助手',icon:Sparkles,title:'10 月销售经营复盘',q:'三个渠道中，哪些在增长？哪些值得继续投入？',doc:'渠道销售数据.csv',source:'渠道　　　 9 月 → 10 月（万元）\n直营　　　 40 → 50\n电商　　　 30 → 33\n分销　　　 20 → 18',answer:'10 月销售额 101 万元，较 9 月的 90 万元增长 12.2%。\n\n直营增长 25%，贡献了 10 万元增量。建议优先验证直营扩量后的获客成本。电商增长 10%，可小规模测试新活动。分销下降 10%，先复查库存和退货率。'},
  {label:'知识库',icon:BookOpen,title:'查询员工差旅制度',q:'出差回来后几天内需要报销？要准备什么材料？',doc:'员工差旅制度.pdf · 第 4 条',source:'员工须在出差结束后 10 个工作日内发起报销，附出差审批单、行程单和合规发票。',answer:'请在出差结束后 10 个工作日内提交报销申请。\n\n需要准备三份材料\n1. 出差审批单\n2. 行程单\n3. 合规发票'},
@@ -47,9 +47,10 @@ function remove(chat:Chat){
  history.value=history.value.filter(x=>x.id!==chat.id)
  if(active.value===chat)select(mode.value)
 }
+defineExpose({mode,select})
 </script>
 <template>
-<div class="desk" @keydown.esc="open=false">
+<div class="desk" :class="{inline}" @keydown.esc="open=false">
  <button v-if="open" class="veil" aria-label="关闭侧栏" @click="open=false"></button>
  <aside v-if="open">
   <div class="brand"><Sparkles :size="23"/>Star AI<button aria-label="关闭侧栏" @click="open=false"><X :size="17"/></button></div>
@@ -61,10 +62,10 @@ function remove(chat:Chat){
    <div v-for="h in history" :key="h.id"><button :aria-pressed="h.id===active.id" @click="select(h.mode,h)"><span>{{h.turns[0]?.question}}</span></button><button aria-label="删除对话" @click="remove(h)"><Trash2 :size="14"/></button></div>
    <p v-if="!history.length">暂无对话</p>
   </div>
-  <a href="/"><Home :size="16"/>返回首页</a>
+  <RouterLink v-if="!inline" to="/"><Home :size="16"/>返回首页</RouterLink>
  </aside>
- <section role="main">
-  <div class="bar"><button aria-label="切换侧栏" :aria-expanded="open" @click="open=!open"><PanelLeft :size="18"/></button>员工工作台<ChevronRight :size="14"/><b>{{current.label}}</b><a href="/">首页</a></div>
+ <section :role="inline?'region':'main'" aria-label="员工工作台">
+  <div class="bar"><button aria-label="切换侧栏" :aria-expanded="open" @click="open=!open"><PanelLeft :size="18"/></button>员工工作台<ChevronRight :size="14"/><b>{{current.label}}</b><RouterLink v-if="!inline" to="/">首页</RouterLink></div>
   <div class="stream" ref="scroll">
    <div class="wrap">
     <div class="by"><span><component :is="current.icon" :size="19"/></span>Star AI · {{current.label}}<em>本地演示</em></div>
@@ -153,4 +154,5 @@ h1{font-size:21px;margin:16px 0}
 .brief p{font-size:15px}
 .compose{padding:9px}
 }
+.desk.inline{position:relative;height:100%;inset:auto;overflow:hidden}.inline .stream{padding:20px 0}
 </style>

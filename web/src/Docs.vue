@@ -2,6 +2,8 @@
 import { computed, nextTick, onMounted, onUnmounted, ref } from 'vue'
 import { Search, ChevronRight, ChevronLeft, Menu, X, ArrowUpRight, BookOpen } from 'lucide-vue-next'
 
+import {useRouter} from 'vue-router'
+const router=useRouter()
 const root = '/docs/zh/'
 const url = (slug:string) => root + (slug ? slug + '/' : '') + (slug.startsWith('setup') ? '?docs=selfhost' : '')
 type Topic = [string,string,string,string,string,string,string, string?]
@@ -35,7 +37,7 @@ const groups=['快速开始','管理后台','客户端','方案与支持']
 function group(path:string){return path.startsWith('admin')?1:path.startsWith('client')?2:['pricing','setup','contact'].includes(path)?3:0}
 function firstResult(){
  const item=results.value[0]
- if(item && query.value.trim()) location.assign(url(item[0]))
+ if(item && query.value.trim()) router.push(url(item[0]));open.value=false
 }
 function key(e:KeyboardEvent){
  if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){
@@ -57,30 +59,30 @@ onUnmounted(()=>window.removeEventListener('keydown',key))
    <template v-for="(g,i) in groups" :key="g">
     <section v-if="results.some(t=>group(t[0])===i)">
      <b>{{g}}</b>
-     <a v-for="t in results.filter(t=>group(t[0])===i)" :key="t[0]" :href="url(t[0])" :aria-current="slug===t[0]?'page':undefined">{{t[1]}}</a>
+     <RouterLink v-for="t in results.filter(t=>group(t[0])===i)" :key="t[0]" :to="url(t[0])" :aria-current="slug===t[0]?'page':undefined">{{t[1]}}</RouterLink>
     </section>
    </template>
    <p v-if="!results.length">未找到匹配文档</p>
   </nav>
  </aside>
  <article role="main" v-if="page">
-  <div class="crumb"><a :href="root">文档</a><ChevronRight :size="14"/>{{groups[group(slug)]}}</div>
+  <div class="crumb"><RouterLink :to="root">文档</RouterLink><ChevronRight :size="14"/>{{groups[group(slug)]}}</div>
   <h1>{{page[1]}}</h1><small>产品演示指南 · 账号与部署流程仅作说明，当前体验使用本地示例。</small><p class="docIntro">{{page[2]}}</p>
   <h2 id="start">{{page[3]}}</h2><p>{{page[4]}}</p>
   <dl v-if="slug==='pricing'"><div v-for="plan in plans" :key="plan[0]"><dt>{{plan[0]}}</dt><dd>{{plan[1]}}</dd></div></dl>
   <h2 id="more">{{page[5]}}</h2><p>{{page[6]}}</p>
   <div class="links">
-   <a v-if="page[7]" :href="'/enterprise-content/'+page[7]+'-demo.html'">体验{{page[7]==='client'?'员工工作台':page[7]==='models'?'模型管理':'管理后台'}}<ArrowUpRight :size="16"/></a>
-   <a v-if="slug==='pricing'||slug==='setup'||slug==='contact'" href="/?enterprise-modal=contact">咨询方案<ArrowUpRight :size="16"/></a>
-   <a v-if="slug.startsWith('client')||slug==='quickstart'" href="/download">下载中心<ArrowUpRight :size="16"/></a>
+   <RouterLink v-if="page[7]" :to="'/enterprise-content/'+page[7]+'-demo.html'">体验{{page[7]==='client'?'员工工作台':page[7]==='models'?'模型管理':'管理后台'}}<ArrowUpRight :size="16"/></RouterLink>
+   <RouterLink v-if="slug==='pricing'||slug==='setup'||slug==='contact'" to="/?enterprise-modal=contact">咨询方案<ArrowUpRight :size="16"/></RouterLink>
+   <RouterLink v-if="slug.startsWith('client')||slug==='quickstart'" to="/download">下载中心<ArrowUpRight :size="16"/></RouterLink>
   </div>
   <div class="pager">
-   <a v-if="index>0" :href="url(topics[index-1][0])"><ChevronLeft :size="16"/>{{topics[index-1][1]}}</a>
-   <a v-if="topics[index+1]" class="next" :href="url(topics[index+1][0])">{{topics[index+1][1]}}<ChevronRight :size="16"/></a>
+   <RouterLink v-if="index>0" :to="url(topics[index-1][0])"><ChevronLeft :size="16"/>{{topics[index-1][1]}}</RouterLink>
+   <RouterLink v-if="topics[index+1]" class="next" :to="url(topics[index+1][0])">{{topics[index+1][1]}}<ChevronRight :size="16"/></RouterLink>
   </div>
  </article>
- <article role="main" v-else><h1>未找到此文档</h1><a :href="root">返回文档首页</a></article>
- <div v-if="page" class="toc" role="navigation" aria-label="本页目录"><b>本页目录</b><a href="#start">{{page[3]}}</a><a href="#more">{{page[5]}}</a></div>
+ <article role="main" v-else><h1>未找到此文档</h1><RouterLink :to="root">返回文档首页</RouterLink></article>
+ <div v-if="page" class="toc" role="navigation" aria-label="本页目录"><b>本页目录</b><RouterLink to="#start">{{page[3]}}</RouterLink><RouterLink to="#more">{{page[5]}}</RouterLink></div>
 </div>
 </template>
 

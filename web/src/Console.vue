@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import {computed, ref} from 'vue'
 import {ArrowLeft,Bot,CircleMinus,Check,Search,Sparkles} from 'lucide-vue-next'
-const props=defineProps<{mode:string}>()
+const props=defineProps<{mode:string,inline?:boolean}>()
 const isModels=computed(()=>props.mode==='models')
 const tabs=['分组权限','用量控制','用量统计','排行榜','AI 员工']
 const page=ref(0), note=ref(''), group=ref(0), query=ref('')
@@ -29,14 +29,14 @@ const workers=[
 const trial=ref(-1)
 </script>
 <template>
-<div class="demo" :class="{catalog:isModels}">
+<div class="demo" :class="{catalog:isModels,inline}">
  <aside v-if="!isModels">
-  <a class="brand" href="/">Star AI <small>Enterprise <b>Express</b></small></a>
+  <span v-if="inline" class="brand">Star AI</span><RouterLink v-else class="brand" to="/">Star AI <small>Enterprise <b>Express</b></small></RouterLink>
   <nav><button v-for="(tab,i) in tabs" :key="tab" :aria-pressed="page===i" @click="page=i;note=''">{{tab}}</button></nav>
   <small>交互演示<br>使用虚构数据</small>
  </aside>
- <main>
-  <header><strong :role="isModels || page===2 ? 'heading' : undefined" :aria-level="isModels || page===2 ? 1 : undefined">{{isModels?'模型管理':tabs[page]}}</strong><small>{{isModels?'Express':'演示环境'}}</small><a href="/"><ArrowLeft :size="15"/> {{isModels?'Star AI · ':''}}返回首页</a></header>
+ <component :is="inline?'div':'main'" class="console-body" :role="inline?'region':'main'" aria-label="演示控制台">
+  <header><strong :role="isModels || page===2 ? 'heading' : undefined" :aria-level="isModels || page===2 ? 1 : undefined">{{isModels?'模型管理':tabs[page]}}</strong><small>{{isModels?'Express':'演示环境'}}</small><RouterLink v-if="!inline" to="/"><ArrowLeft :size="15"/> {{isModels?'Star AI · ':''}}返回首页</RouterLink></header>
   <article v-if="isModels">
    <div class="row"><label class="search"><Search :size="16"/><input v-model="query" aria-label="搜索模型名称" placeholder="搜索模型名称…" type="search"></label><small>DeepSeek · 示例目录</small></div>
    <div v-if="selected.length" class="row">已选 {{selected.length}} 项<button @click="bulk(true)">启用所选</button><button @click="bulk(false)">停用所选</button></div>
@@ -82,7 +82,7 @@ const trial=ref(-1)
     <section v-for="(w,i) in workers" :key="i"><h2><Sparkles :size="17"/> {{w[0]}}</h2><p>{{w[1]}}</p><div class="row">可使用<button @click="trial=trial===i?-1:i">{{trial===i?'收起结果':'试运行'}}</button></div><p v-if="trial===i" role="status">示例结果 · {{w[2]}}</p></section>
    </template>
   </article>
- </main>
+ </component>
 </div>
 </template>
 <style scoped>
@@ -100,7 +100,7 @@ input[type=checkbox]{width:16px;height:16px;flex:none}
 button:hover,nav button[aria-pressed=true]{background:#edf2ff;color:var(--accent)}
 nav button{background:transparent;border:none;width:100%;margin-bottom:5px;padding:10px 12px}
 aside>small{margin:30px 10px}
-main{flex:1;min-width:0}
+.console-body{flex:1;min-width:0}
 header{height:65px;border-bottom:var(--line);padding:0 24px}
 header strong,header h1{margin:0;line-height:1.4;font-size:20px}
 header small{background:#eff6ff;color:var(--accent);padding:3px 8px;border-radius:8px}
@@ -148,4 +148,5 @@ header a{font-size:12px;gap:4px}
 .bars{justify-content:start;gap:8px}
 .bars div{flex:1}
 }
+.demo.inline{min-height:100%;text-align:left}.inline .brand{pointer-events:none}
 </style>

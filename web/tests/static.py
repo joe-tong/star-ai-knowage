@@ -4,7 +4,7 @@ with sync_playwright() as pw:
  b=pw.chromium.launch(executable_path='/usr/bin/chromium')
  p=b.new_page();p.set_default_timeout(12000)
  origin=sys.argv[1] if len(sys.argv)>1 else 'http://localhost:3000'
- p.goto(origin+'/');p.locator('.intro h1').wait_for()
+ p.goto(origin+'/');p.locator('.heroIntro h1').wait_for()
  p.locator('nav a[href="/ai-employee"]').click()
  p.get_by_text('差旅问答',exact=True).click()
  p.get_by_text('进入工作台').click()

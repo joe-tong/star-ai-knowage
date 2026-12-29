@@ -36,7 +36,7 @@ const trial=ref(-1)
   <small>交互演示<br>使用虚构数据</small>
  </aside>
  <main>
-  <header><strong>{{isModels?'模型管理':tabs[page]}}</strong><small>{{isModels?'Express':'演示环境'}}</small><a href="/"><ArrowLeft :size="15"/> {{isModels?'Star AI · ':''}}返回首页</a></header>
+  <header><strong :role="isModels || page===2 ? 'heading' : undefined" :aria-level="isModels || page===2 ? 1 : undefined">{{isModels?'模型管理':tabs[page]}}</strong><small>{{isModels?'Express':'演示环境'}}</small><a href="/"><ArrowLeft :size="15"/> {{isModels?'Star AI · ':''}}返回首页</a></header>
   <article v-if="isModels">
    <div class="row"><label class="search"><Search :size="16"/><input v-model="query" aria-label="搜索模型名称" placeholder="搜索模型名称…" type="search"></label><small>DeepSeek · 示例目录</small></div>
    <div v-if="selected.length" class="row">已选 {{selected.length}} 项<button @click="bulk(true)">启用所选</button><button @click="bulk(false)">停用所选</button></div>
@@ -92,7 +92,7 @@ aside{width:184px;background:#fafafa;border-right:var(--line);padding:18px 12px}
 a,button,.row,.model,header,.search,.grid label{display:flex;align-items:center;gap:9px}
 a{color:inherit;text-decoration:none}
 .brand{display:block;font-size:19px;font-weight:700;padding:0 8px 26px}
-small,code{display:block;color:#70757e;font-size:12px;font-weight:400}
+small,code{display:block;color:#505766;font-size:12px;font-weight:400}
 b,span,header a:hover{color:var(--accent)}
 button,select,input{font:inherit;background:white;color:inherit;border:var(--line);border-radius:7px;padding:7px 11px;cursor:pointer}
 input:not([type=checkbox]){width:100%;cursor:text;min-width:0}
@@ -102,7 +102,7 @@ nav button{background:transparent;border:none;width:100%;margin-bottom:5px;paddi
 aside>small{margin:30px 10px}
 main{flex:1;min-width:0}
 header{height:65px;border-bottom:var(--line);padding:0 24px}
-header strong{font-size:20px}
+header strong,header h1{margin:0;line-height:1.4;font-size:20px}
 header small{background:#eff6ff;color:var(--accent);padding:3px 8px;border-radius:8px}
 header a{margin-left:auto;font-size:13px}
 article{padding:24px}
@@ -122,13 +122,13 @@ td,th{border-bottom:var(--line);padding:12px 2px}
 .bars i{display:block;width:55%;margin:6px auto;background:var(--accent);border-radius:5px 5px 0 0}
 .catalog article{padding:4px 20px}
 .catalog header{border:0}
-.search{width:min(680px,100%);padding-left:10px;border:var(--line);border-radius:8px;color:#676f7e}
+.search{width:min(680px,100%);padding-left:10px;border:var(--line);border-radius:8px;color:#535b68}
 .search input{border:none;color:#141414}
 .catalog .row{margin-bottom:18px}
 .model{padding:14px 12px;margin:10px 0;font-size:13px;gap:13px}
 .model div{min-width:0;overflow-wrap:anywhere}
 .model button{margin-left:auto;flex:none;color:var(--accent);border-color:#bed1ff}
-.model .stop{color:#bf5300;border-color:#ffd5b0}
+.model .stop{color:#9e4400;border-color:#ffd5b0}
 .model small{margin:3px 0}
 @media(max-width:870px){
 .demo{display:block}
@@ -140,7 +140,7 @@ nav button{flex:none;width:auto;padding:7px;margin:0}
 .grid{grid-template-columns:1fr}
 article,.catalog article,section{padding:12px}
 header{padding:0 12px;height:55px}
-header strong{font-size:17px}
+header strong,header h1{margin:0;line-height:1.4;font-size:17px}
 header a{font-size:12px;gap:4px}
 .model{gap:6px;padding:12px 5px}
 .model>svg{display:none}

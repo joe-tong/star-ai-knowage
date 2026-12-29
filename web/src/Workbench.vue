@@ -63,7 +63,7 @@ function remove(chat:Chat){
   </div>
   <a href="/"><Home :size="16"/>返回首页</a>
  </aside>
- <section>
+ <section role="main">
   <div class="bar"><button aria-label="切换侧栏" :aria-expanded="open" @click="open=!open"><PanelLeft :size="18"/></button>员工工作台<ChevronRight :size="14"/><b>{{current.label}}</b><a href="/">首页</a></div>
   <div class="stream" ref="scroll">
    <div class="wrap">
@@ -107,20 +107,20 @@ aside>*{flex-shrink:0}
 .brand button,.by button,.bar a,.run{margin-left:auto}
 .new,button[aria-pressed=true]{background:#e8eeff;color:var(--blue);font-weight:600}
 .new{margin-top:16px;justify-content:center;border:1px solid #d2dfff;background:white}
-small,.intro p,.past p,.end p{color:#687487;font-size:13px}
+small,.intro p,.past p,.end p{color:#515f74;font-size:13px}
 aside small{margin:22px 10px 6px}
 .past{flex:auto;min-height:95px;overflow:auto;margin-bottom:12px}
 .past p{padding-left:10px}
 .past button:first-child{min-width:0;flex:1}
 .past span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 section{display:flex;min-width:0;flex:1;flex-direction:column;padding:0}
-.bar{padding:9px 18px;border-bottom:1px solid #edf0f5;color:#687487}
+.bar{padding:9px 18px;border-bottom:1px solid #edf0f5;color:#515f74}
 .bar b{color:#1e2431}
 .stream{overflow:auto;flex:1;padding:35px 0}
 .wrap{width:min(920px,92%);margin:auto}
 .by{font-weight:600}
 .by span{display:grid;place-items:center;background:#edf2ff;color:var(--blue);border-radius:10px;width:35px;height:35px}
-em{font:12px system-ui;color:#687487}
+em{font:12px system-ui;color:#515f74}
 h1{font-size:25px;font-weight:650;letter-spacing:0;line-height:1.4;margin:24px 0 20px;border-bottom:1px solid #e5e8ed;padding:0 0 12px}
 .brief,dialog{border:1px solid #e4e7ec;background:#fafbfc;padding:22px 24px;border-radius:16px}
 .brief p{margin:10px 0 18px;font-size:17px}

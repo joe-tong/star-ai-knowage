@@ -1,7 +1,6 @@
 # Star AI · 当前目标
 
-https://enterprise.cherryai.com.cn/ · 轻量产品介绍站。阶段一公开页面采集，详见 cherry/。暂不开发、部署或启动后台。
-已完成首轮公开采集。待确认 Star AI 展示范围。
+参考站 https://enterprise.cherryai.com.cn/ 。已确认 Star AI 轻量产品官网方向。采集、需求、开发和浏览器回归见 cherry 与 web。仅私人预览，未发布 Sites。
 
 ## 历史记录 · WeKnora（已停止）
 
